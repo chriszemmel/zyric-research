@@ -57,6 +57,22 @@ The comparison above uses the measure defined in this experiment. `weights.py` r
 
 The lead holds in every row; with a corner counted fully it shrinks to one point.
 
+`sens_check.py` goes one step further and repeats the complete search for the best 5 × 5 layout with zero flips under each setting (results in `sens_check.json`; for each row one search finds a layout at the value, a second proves that nothing lower exists):
+
+| setting | best possible | this layout | template |
+|---|---|---|---|
+| as defined above | 13.5 | 13.5 (optimal) | 19 (2 flips) |
+| corner contact counts as nothing | 12 | 12 (optimal) | 22 (2 flips) |
+| corner contact counts in full | 9 | 15 | 16 (2 flips) |
+| lost borders weigh double | 21 | 21 (optimal) | 29.5 (2 flips) |
+| false contacts weigh double | 17 | 19.5 | 27.5 (2 flips) |
+| only real borders count | 6 | 7.5 | 10.5 (2 flips) |
+| flip threshold 25 km | 14 | 13.5 (1 flip) | 19 (3 flips) |
+| flip threshold 75 km | 12.5 | 13.5 | 19 |
+| flip threshold 100 km | 11.5 | 13.5 | 19 |
+
+Scales differ from row to row; compare within a row only. Under 6 of the 8 other settings the best zero-flip layout is a different one; against the template this layout has fewer error points in every setting tried.
+
 | flip threshold | template flips | this layout's flips |
 |---|---|---|
 | 50 km (the measure) | 2 | 0 |
@@ -160,6 +176,7 @@ Truer positions cost neighbourhood: on 5 × 5 the error rises from 13.5 to 14 (X
 python3 verify.py            # scores, zero-flip proofs for all canvases and the strict north-south variants, about 13 minutes
 python3 verify.py --full     # additionally re-proves the entries with flips > 0 (slow, pure Python)
 python3 weights.py           # the comparison with the template under other weightings and flip thresholds (writes weights.json)
+python3 sens_check.py        # re-proves the best zero-flip 5 x 5 value under each of the nine settings (about 13 minutes for the slowest)
 ```
 
 Pure Python 3, no packages, shares no code with the search. It (A) re-scores every layout and the baseline, (B) proves with its own exhaustive search (different order: north to south; own bound) that no layout on the same canvas with at most the same flips has a smaller error, (C) checks that search against plain brute force over all 60,480 layouts of a six-state sub-map.

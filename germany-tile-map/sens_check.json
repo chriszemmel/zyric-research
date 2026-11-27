@@ -1,0 +1,87 @@
+{
+ "experiment": "germany-tile-map, best zero-flip 5 x 5 layout under other settings",
+ "method": "sens_check.py: for each setting, an exhaustive search finds a layout at the stated value and a second one proves that nothing below it exists (zero flips at that setting's threshold, connected, 5 x 5)",
+ "settings": [
+  {
+   "setting": "as defined",
+   "claimed_best": 13.5,
+   "found_at_claim": true,
+   "nothing_below_claim": true,
+   "confirmed": true,
+   "nodes": 565423,
+   "seconds": 127
+  },
+  {
+   "setting": "corner contact counts as nothing",
+   "claimed_best": 12,
+   "found_at_claim": true,
+   "nothing_below_claim": true,
+   "confirmed": true,
+   "nodes": 464782,
+   "seconds": 108
+  },
+  {
+   "setting": "corner contact counts in full",
+   "claimed_best": 9,
+   "found_at_claim": true,
+   "nothing_below_claim": true,
+   "confirmed": true,
+   "nodes": 82925,
+   "seconds": 25
+  },
+  {
+   "setting": "lost borders weigh double",
+   "claimed_best": 21,
+   "found_at_claim": true,
+   "nothing_below_claim": true,
+   "confirmed": true,
+   "nodes": 475398,
+   "seconds": 110
+  },
+  {
+   "setting": "false contacts weigh double",
+   "claimed_best": 17,
+   "found_at_claim": true,
+   "nothing_below_claim": true,
+   "confirmed": true,
+   "nodes": 461013,
+   "seconds": 118
+  },
+  {
+   "setting": "only real borders count",
+   "claimed_best": 6,
+   "found_at_claim": true,
+   "nothing_below_claim": true,
+   "confirmed": true,
+   "nodes": 147426,
+   "seconds": 33
+  },
+  {
+   "setting": "flip threshold 25 km",
+   "claimed_best": 14,
+   "found_at_claim": true,
+   "nothing_below_claim": true,
+   "confirmed": true,
+   "nodes": 121011,
+   "seconds": 39
+  },
+  {
+   "setting": "flip threshold 75 km",
+   "claimed_best": 12.5,
+   "found_at_claim": true,
+   "nothing_below_claim": true,
+   "confirmed": true,
+   "nodes": 2749230,
+   "seconds": 474
+  },
+  {
+   "setting": "flip threshold 100 km",
+   "claimed_best": 11.5,
+   "found_at_claim": true,
+   "nothing_below_claim": true,
+   "confirmed": true,
+   "nodes": 4731712,
+   "seconds": 763
+  }
+ ]
+}
