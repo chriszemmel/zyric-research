@@ -1,0 +1,10 @@
+{
+ "note": "Deutschlandticket rule for the regional variants. A trip counts only if its line prefix (letters of the first word of route_short_name) is in allowed_prefixes AND its operator is not in excluded_agencies. Conservative: when the ticket's validity was unclear, the train is excluded, which can only make the published times slower, never invalid.",
+ "allowed_prefixes": ["RE", "RB", "S", "RS", "IRE", "MEX", "REX", "SX", "HBX", "FEX", "A", "E", "C", "RT", "REA", "REa", "REb", "RBa", "RBb", "SAB", "SWB"],
+ "excluded_agencies": ["Flixtrain", "European Sleeper", "EUROSTAR", "WESTbahn", "Trenitalia", "PKP Intercity", "MAV", "HZZP", "ZSSK",
+   "Dänische Staatsbahnen", "DB Fernverkehr AG", "DB Fernverkehr (Codesharing)", "AUTOZUG Sylt", "MSM Partyzug", "BahnTouristikExpress",
+   "Rombs Touristik GmbH & Co", "Touristische Bahnen (diverse)", "Harzer Schmalspurbahnen", "Harzer Schmalspurbahn",
+   "Mecklenburgische Bäderbahn Molli", "Kasbachtalbahn", "Brohltalbahn", "Wanderbahn im Regental", "BayernBahn Betriebs-GmbH",
+   "Dessau-Wörlitzer Eisenbahn", "Mainschleifenbahn", "SDG Sächsische Dampfeisenbahngesellschaft mbH", "Verkehrsverbund Oberelbe",
+   "Nebenbahn Gaildorf-Untergröningen", "Sächsisch-Oberlausitzer Eisenbahngesellschaft", "Kurt Geis GmbH"]
+}

@@ -1,0 +1,440 @@
+[
+ {
+  "name": "A paper, Saturday 2026-12-05",
+  "date": "2026-12-05",
+  "rule": "alight",
+  "trains": "regional",
+  "min_transfer_s": 180,
+  "duration_s": 83820,
+  "search": {
+   "mode": "states2",
+   "transfer_s": 180,
+   "cap_s": 95000,
+   "labels": 33596193,
+   "pushes": 33596189,
+   "boardings": 194062106,
+   "seconds": 291.1
+  },
+  "legs": [
+   {
+    "trip_id": "y6m1",
+    "service_date": "2026-12-05",
+    "from_stop_id": "621b",
+    "from": "Petershagen-Lahde",
+    "dep_s": 58320,
+    "to_stop_id": "dle",
+    "to": "Nienburg(Weser)",
+    "arr_s": 60540
+   },
+   {
+    "trip_id": "ntfr",
+    "service_date": "2026-12-05",
+    "from_stop_id": "dle",
+    "from": "Nienburg(Weser)",
+    "dep_s": 60840,
+    "to_stop_id": "5p7d",
+    "to": "Bremen Hbf",
+    "arr_s": 63540
+   },
+   {
+    "trip_id": "so9d",
+    "service_date": "2026-12-05",
+    "from_stop_id": "5p7d",
+    "from": "Bremen Hbf",
+    "dep_s": 64620,
+    "to_stop_id": "cyjm",
+    "to": "Hamburg-Harburg(S)",
+    "arr_s": 69180
+   },
+   {
+    "trip_id": "khoh",
+    "service_date": "2026-12-05",
+    "from_stop_id": "cyjm",
+    "from": "Hamburg-Harburg(S)",
+    "dep_s": 69540,
+    "to_stop_id": "azd5",
+    "to": "Hamburg Hbf (S-Bahn)",
+    "arr_s": 70500
+   },
+   {
+    "trip_id": "8odj",
+    "service_date": "2026-12-05",
+    "from_stop_id": "azd5",
+    "from": "Hamburg Hbf (S-Bahn)",
+    "dep_s": 71040,
+    "to_stop_id": "6drm",
+    "to": "Reinbek",
+    "arr_s": 72540
+   },
+   {
+    "trip_id": "vr6m",
+    "service_date": "2026-12-05",
+    "from_stop_id": "6drm",
+    "from": "Reinbek",
+    "dep_s": 72840,
+    "to_stop_id": "42g5",
+    "to": "Hamburg-Bergedorf",
+    "arr_s": 73020
+   },
+   {
+    "trip_id": "try9",
+    "service_date": "2026-12-05",
+    "from_stop_id": "42g5",
+    "from": "Hamburg-Bergedorf",
+    "dep_s": 73980,
+    "to_stop_id": "135o",
+    "to": "Schwerin Hbf",
+    "arr_s": 78660
+   },
+   {
+    "trip_id": "i7nl",
+    "service_date": "2026-12-05",
+    "from_stop_id": "135o",
+    "from": "Schwerin Hbf",
+    "dep_s": 78840,
+    "to_stop_id": "br83",
+    "to": "Wittenberge Gl. 2",
+    "arr_s": 82440
+   },
+   {
+    "trip_id": "i7nl",
+    "service_date": "2026-12-05",
+    "from_stop_id": "br83",
+    "from": "Wittenberge Gl. 2",
+    "dep_s": 83100,
+    "to_stop_id": "aewg",
+    "to": "Berlin Hbf (tief) Gl. 2",
+    "arr_s": 88620
+   },
+   {
+    "trip_id": "df1r",
+    "service_date": "2026-12-06",
+    "from_stop_id": "d0ul",
+    "from": "Berlin Hbf (tief)",
+    "dep_s": 2400,
+    "to_stop_id": "dpz6",
+    "to": "Bitterfeld",
+    "arr_s": 9660
+   },
+   {
+    "trip_id": "2shq",
+    "service_date": "2026-12-06",
+    "from_stop_id": "dpz6",
+    "from": "Bitterfeld",
+    "dep_s": 9960,
+    "to_stop_id": "6fhg",
+    "to": "Leipzig Hbf",
+    "arr_s": 11700
+   },
+   {
+    "trip_id": "48ac",
+    "service_date": "2026-12-06",
+    "from_stop_id": "6fhg",
+    "from": "Leipzig Hbf",
+    "dep_s": 18360,
+    "to_stop_id": "dhhk",
+    "to": "Naumburg(Saale)Hbf",
+    "arr_s": 21300
+   },
+   {
+    "trip_id": "k5gs",
+    "service_date": "2026-12-06",
+    "from_stop_id": "dhhk",
+    "from": "Naumburg(Saale)Hbf",
+    "dep_s": 22020,
+    "to_stop_id": "6pef",
+    "to": "Weimar",
+    "arr_s": 24000
+   },
+   {
+    "trip_id": "1j76",
+    "service_date": "2026-12-06",
+    "from_stop_id": "6pef",
+    "from": "Weimar",
+    "dep_s": 24360,
+    "to_stop_id": "c0xt",
+    "to": "Hauptbahnhof",
+    "arr_s": 25200
+   },
+   {
+    "trip_id": "alsa",
+    "service_date": "2026-12-06",
+    "from_stop_id": "c0xt",
+    "from": "Hauptbahnhof",
+    "dep_s": 27300,
+    "to_stop_id": "1qdz",
+    "to": "Ebenhausen(Unterfr)",
+    "arr_s": 33120
+   },
+   {
+    "trip_id": "alsa",
+    "service_date": "2026-12-06",
+    "from_stop_id": "1qdz",
+    "from": "Ebenhausen(Unterfr)",
+    "dep_s": 33420,
+    "to_stop_id": "816t",
+    "to": "Würzburg Hbf",
+    "arr_s": 35700
+   },
+   {
+    "trip_id": "hl08",
+    "service_date": "2026-12-06",
+    "from_stop_id": "816t",
+    "from": "Würzburg Hbf",
+    "dep_s": 38220,
+    "to_stop_id": "4pwt",
+    "to": "Osterburken",
+    "arr_s": 41460
+   },
+   {
+    "trip_id": "psl4",
+    "service_date": "2026-12-06",
+    "from_stop_id": "4pwt",
+    "from": "Osterburken",
+    "dep_s": 41760,
+    "to_stop_id": "pel",
+    "to": "Hirschhorn(Neckar)",
+    "arr_s": 45300
+   },
+   {
+    "trip_id": "psoh",
+    "service_date": "2026-12-06",
+    "from_stop_id": "pel",
+    "from": "Hirschhorn(Neckar)",
+    "dep_s": 47160,
+    "to_stop_id": "9kwi",
+    "to": "Kaiserslautern Hbf",
+    "arr_s": 53940
+   },
+   {
+    "trip_id": "l60l",
+    "service_date": "2026-12-06",
+    "from_stop_id": "9kwi",
+    "from": "Kaiserslautern Hbf",
+    "dep_s": 54180,
+    "to_stop_id": "8x25",
+    "to": "Homburg(Saar)Hbf",
+    "arr_s": 55740
+   }
+  ]
+ },
+ {
+  "name": "A robust, Saturday 2026-12-05",
+  "date": "2026-12-05",
+  "rule": "alight",
+  "trains": "regional",
+  "min_transfer_s": 600,
+  "duration_s": 94260,
+  "search": {
+   "mode": "states2",
+   "transfer_s": 600,
+   "cap_s": 100000,
+   "labels": 37044725,
+   "pushes": 37044723,
+   "boardings": 235435689,
+   "seconds": 375.5
+  },
+  "legs": [
+   {
+    "trip_id": "yjhx",
+    "service_date": "2026-12-05",
+    "from_stop_id": "8x25",
+    "from": "Homburg(Saar)Hbf",
+    "dep_s": 42840,
+    "to_stop_id": "5e2l",
+    "to": "Landstuhl",
+    "arr_s": 43740
+   },
+   {
+    "trip_id": "65m6",
+    "service_date": "2026-12-05",
+    "from_stop_id": "5e2l",
+    "from": "Landstuhl",
+    "dep_s": 44340,
+    "to_stop_id": "apkc",
+    "to": "Mannheim Hbf",
+    "arr_s": 48060
+   },
+   {
+    "trip_id": "hqpc",
+    "service_date": "2026-12-05",
+    "from_stop_id": "apkc",
+    "from": "Mannheim Hbf",
+    "dep_s": 48900,
+    "to_stop_id": "1433",
+    "to": "Frankfurt(Main)Hbf",
+    "arr_s": 52800
+   },
+   {
+    "trip_id": "149du",
+    "service_date": "2026-12-05",
+    "from_stop_id": "1433",
+    "from": "Frankfurt(Main)Hbf",
+    "dep_s": 53400,
+    "to_stop_id": "8p1t",
+    "to": "Hanau Hbf",
+    "arr_s": 54540
+   },
+   {
+    "trip_id": "12y1r",
+    "service_date": "2026-12-05",
+    "from_stop_id": "8p1t",
+    "from": "Hanau Hbf",
+    "dep_s": 55440,
+    "to_stop_id": "e64o",
+    "to": "Dettingen(Main)",
+    "arr_s": 56160
+   },
+   {
+    "trip_id": "gr8o",
+    "service_date": "2026-12-05",
+    "from_stop_id": "e64o",
+    "from": "Dettingen(Main)",
+    "dep_s": 57060,
+    "to_stop_id": "1433",
+    "to": "Frankfurt(Main)Hbf",
+    "arr_s": 59340
+   },
+   {
+    "trip_id": "vbpi",
+    "service_date": "2026-12-05",
+    "from_stop_id": "1433",
+    "from": "Frankfurt(Main)Hbf",
+    "dep_s": 62400,
+    "to_stop_id": "3vv0",
+    "to": "Kassel-Wilhelmshöhe",
+    "arr_s": 69960
+   },
+   {
+    "trip_id": "rsca",
+    "service_date": "2026-12-05",
+    "from_stop_id": "3vv0",
+    "from": "Kassel-Wilhelmshöhe",
+    "dep_s": 72180,
+    "to_stop_id": "cnae",
+    "to": "Altenbeken",
+    "arr_s": 75420
+   },
+   {
+    "trip_id": "q1oz",
+    "service_date": "2026-12-05",
+    "from_stop_id": "cnae",
+    "from": "Altenbeken",
+    "dep_s": 77220,
+    "to_stop_id": "eksc",
+    "to": "Hannover Hbf",
+    "arr_s": 82980
+   },
+   {
+    "trip_id": "l2et",
+    "service_date": "2026-12-05",
+    "from_stop_id": "eksc",
+    "from": "Hannover Hbf",
+    "dep_s": 84000,
+    "to_stop_id": "5p7d",
+    "to": "Bremen Hbf",
+    "arr_s": 89220
+   },
+   {
+    "trip_id": "yt7v",
+    "service_date": "2026-12-05",
+    "from_stop_id": "5p7d",
+    "from": "Bremen Hbf",
+    "dep_s": 90840,
+    "to_stop_id": "dwsj",
+    "to": "Hamburg Hbf",
+    "arr_s": 96180
+   },
+   {
+    "trip_id": "nx4k",
+    "service_date": "2026-12-06",
+    "from_stop_id": "dwsj",
+    "from": "Hamburg Hbf",
+    "dep_s": 11160,
+    "to_stop_id": "87dt",
+    "to": "Lübeck Hbf",
+    "arr_s": 13920
+   },
+   {
+    "trip_id": "qaoa",
+    "service_date": "2026-12-06",
+    "from_stop_id": "87dt",
+    "from": "Lübeck Hbf",
+    "dep_s": 14940,
+    "to_stop_id": "dwsj",
+    "to": "Hamburg Hbf",
+    "arr_s": 17580
+   },
+   {
+    "trip_id": "5cia",
+    "service_date": "2026-12-06",
+    "from_stop_id": "dwsj",
+    "from": "Hamburg Hbf",
+    "dep_s": 19200,
+    "to_stop_id": "amv1",
+    "to": "Schwerin Mitte",
+    "arr_s": 24360
+   },
+   {
+    "trip_id": "ent6",
+    "service_date": "2026-12-06",
+    "from_stop_id": "amv1",
+    "from": "Schwerin Mitte",
+    "dep_s": 24960,
+    "to_stop_id": "br83",
+    "to": "Wittenberge Gl. 2",
+    "arr_s": 28440
+   },
+   {
+    "trip_id": "ent6",
+    "service_date": "2026-12-06",
+    "from_stop_id": "br83",
+    "from": "Wittenberge Gl. 2",
+    "dep_s": 29100,
+    "to_stop_id": "3a33",
+    "to": "Berlin Spandau Gl. 5",
+    "arr_s": 33600
+   },
+   {
+    "trip_id": "f96n",
+    "service_date": "2026-12-06",
+    "from_stop_id": "6j9c",
+    "from": "Berlin Spandau Gl. 6",
+    "dep_s": 35280,
+    "to_stop_id": "1dws",
+    "to": "Berlin-Charlottenburg Gl. 2",
+    "arr_s": 35700
+   },
+   {
+    "trip_id": "1tha",
+    "service_date": "2026-12-06",
+    "from_stop_id": "1dws",
+    "from": "Berlin-Charlottenburg Gl. 2",
+    "dep_s": 37440,
+    "to_stop_id": "9763",
+    "to": "Dessau Hbf",
+    "arr_s": 42780
+   },
+   {
+    "trip_id": "pv96",
+    "service_date": "2026-12-06",
+    "from_stop_id": "9763",
+    "from": "Dessau Hbf",
+    "dep_s": 43560,
+    "to_stop_id": "cf4e",
+    "to": "Leipzig Messe",
+    "arr_s": 46620
+   },
+   {
+    "trip_id": "2bjd",
+    "service_date": "2026-12-06",
+    "from_stop_id": "cf4e",
+    "from": "Leipzig Messe",
+    "dep_s": 48060,
+    "to_stop_id": "27nw",
+    "to": "Treben-Lehma",
+    "arr_s": 50700
+   }
+  ]
+ }
+]
