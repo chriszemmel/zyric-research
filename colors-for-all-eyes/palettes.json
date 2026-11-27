@@ -1,0 +1,419 @@
+{
+  "metric": "dE_cvd (Petroff 2021, Eq. 1): min over colour pairs and over normal vision + deutan/protan/tritan simulations (Machado et al. 2009, severity 1-100) of the CAM02-UCS distance",
+  "reported_value": "minimum of two independent implementations (colorspacious, colour-science)",
+  "petroff_best_generated_candidates": {
+    "6": 23.6,
+    "8": 19.6,
+    "10": 16.9
+  },
+  "new_palettes": {
+    "new6": {
+      "description": "6 colours, Petroff group-2 rules for 6",
+      "hex": [
+        "#537A77",
+        "#62D8BA",
+        "#B42900",
+        "#FC9200",
+        "#BB8AFF",
+        "#8406CC"
+      ],
+      "constraints": {
+        "J_min": 40.0,
+        "J_max": 80.0,
+        "dJ_min": 5.0
+      },
+      "dE_colorspacious": 29.982,
+      "dE_colour_science": 29.986,
+      "dE_reported": 29.98,
+      "worst_pair": [
+        "#537A77",
+        "#B42900"
+      ],
+      "worst_condition": "protan",
+      "worst_severity": 89,
+      "J_range": [
+        40.05,
+        80.0
+      ],
+      "dJ_min": 5.007,
+      "constraints_ok": true
+    },
+    "new8": {
+      "description": "8 colours, Petroff group-2 rules for 8",
+      "hex": [
+        "#6C00FF",
+        "#9D3388",
+        "#CF0000",
+        "#75806E",
+        "#CE5DFF",
+        "#FF8000",
+        "#A3C19A",
+        "#36DEEA"
+      ],
+      "constraints": {
+        "J_min": 40.0,
+        "J_max": 82.0,
+        "dJ_min": 4.2
+      },
+      "dE_colorspacious": 22.77,
+      "dE_colour_science": 22.78,
+      "dE_reported": 22.77,
+      "worst_pair": [
+        "#FF8000",
+        "#A3C19A"
+      ],
+      "worst_condition": "deutan",
+      "worst_severity": 73,
+      "J_range": [
+        40.29,
+        81.59
+      ],
+      "dJ_min": 4.207,
+      "constraints_ok": true
+    },
+    "new10": {
+      "description": "10 colours, Petroff group-2 rules for 10",
+      "hex": [
+        "#9B0085",
+        "#5B655B",
+        "#C60A0B",
+        "#A836FF",
+        "#C25FA2",
+        "#709D73",
+        "#FF5C00",
+        "#DE90FF",
+        "#BAC0C0",
+        "#5AEC7C"
+      ],
+      "constraints": {
+        "J_min": 40.0,
+        "J_max": 84.0,
+        "dJ_min": 3.6
+      },
+      "dE_colorspacious": 19.803,
+      "dE_colour_science": 19.826,
+      "dE_reported": 19.8,
+      "worst_pair": [
+        "#709D73",
+        "#FF5C00"
+      ],
+      "worst_condition": "protan",
+      "worst_severity": 84,
+      "J_range": [
+        40.07,
+        83.98
+      ],
+      "dJ_min": 3.603,
+      "constraints_ok": true
+    },
+    "new10_at_8_rules": {
+      "description": "10 colours under Petroff's rules for 8",
+      "hex": [
+        "#A80317",
+        "#7230FF",
+        "#AE3C8A",
+        "#668165",
+        "#F02A00",
+        "#A871FF",
+        "#D480A9",
+        "#86BA76",
+        "#3BCEF4",
+        "#D7C800"
+      ],
+      "constraints": {
+        "J_min": 40.0,
+        "J_max": 82.0,
+        "dJ_min": 4.2
+      },
+      "dE_colorspacious": 18.973,
+      "dE_colour_science": 18.829,
+      "dE_reported": 18.83,
+      "worst_pair": [
+        "#668165",
+        "#D480A9"
+      ],
+      "worst_condition": "deutan",
+      "worst_severity": 99,
+      "J_range": [
+        40.03,
+        81.92
+      ],
+      "dJ_min": 4.22,
+      "constraints_ok": true
+    }
+  },
+  "reference_palettes": {
+    "Okabe-Ito (2008)": {
+      "hex": [
+        "#E69F00",
+        "#56B4E9",
+        "#009E73",
+        "#F0E442",
+        "#0072B2",
+        "#D55E00",
+        "#CC79A7",
+        "#000000"
+      ],
+      "dE_colorspacious": 10.971,
+      "dE_colour_science": 10.971,
+      "dE_reported": 10.97,
+      "worst_pair": [
+        "#E69F00",
+        "#CC79A7"
+      ],
+      "worst_condition": "tritan",
+      "worst_severity": 100,
+      "J_range": [
+        0.0,
+        90.7
+      ],
+      "dJ_min": 0.497,
+      "constraints_ok": null
+    },
+    "Tol bright": {
+      "hex": [
+        "#4477AA",
+        "#EE6677",
+        "#228833",
+        "#CCBB44",
+        "#66CCEE",
+        "#AA3377",
+        "#BBBBBB"
+      ],
+      "dE_colorspacious": 7.369,
+      "dE_colour_science": 7.369,
+      "dE_reported": 7.37,
+      "worst_pair": [
+        "#4477AA",
+        "#228833"
+      ],
+      "worst_condition": "tritan",
+      "worst_severity": 100,
+      "J_range": [
+        46.41,
+        78.44
+      ],
+      "dJ_min": 0.049,
+      "constraints_ok": null
+    },
+    "Tol vibrant": {
+      "hex": [
+        "#EE7733",
+        "#0077BB",
+        "#33BBEE",
+        "#EE3377",
+        "#CC3311",
+        "#009988",
+        "#BBBBBB"
+      ],
+      "dE_colorspacious": 9.749,
+      "dE_colour_science": 9.749,
+      "dE_reported": 9.75,
+      "worst_pair": [
+        "#EE3377",
+        "#CC3311"
+      ],
+      "worst_condition": "tritan",
+      "worst_severity": 100,
+      "J_range": [
+        48.81,
+        78.44
+      ],
+      "dJ_min": 2.61,
+      "constraints_ok": null
+    },
+    "Tol muted": {
+      "hex": [
+        "#CC6677",
+        "#332288",
+        "#DDCC77",
+        "#117733",
+        "#88CCEE",
+        "#882255",
+        "#44AA99",
+        "#999933",
+        "#AA4499"
+      ],
+      "dE_colorspacious": 11.835,
+      "dE_colour_science": 11.836,
+      "dE_reported": 11.84,
+      "worst_pair": [
+        "#CC6677",
+        "#AA4499"
+      ],
+      "worst_condition": "tritan",
+      "worst_severity": 100,
+      "J_range": [
+        24.06,
+        84.23
+      ],
+      "dJ_min": 0.725,
+      "constraints_ok": null
+    },
+    "matplotlib tab10": {
+      "hex": [
+        "#1f77b4",
+        "#ff7f0e",
+        "#2ca02c",
+        "#d62728",
+        "#9467bd",
+        "#8c564b",
+        "#e377c2",
+        "#7f7f7f",
+        "#bcbd22",
+        "#17becf"
+      ],
+      "dE_colorspacious": 1.961,
+      "dE_colour_science": 1.984,
+      "dE_reported": 1.96,
+      "worst_pair": [
+        "#1f77b4",
+        "#9467bd"
+      ],
+      "worst_condition": "protan",
+      "worst_severity": 92,
+      "J_range": [
+        45.85,
+        76.78
+      ],
+      "dJ_min": 0.682,
+      "constraints_ok": null
+    },
+    "ColorBrewer Set1": {
+      "hex": [
+        "#e41a1c",
+        "#377eb8",
+        "#4daf4a",
+        "#984ea3",
+        "#ff7f00",
+        "#ffff33",
+        "#a65628",
+        "#f781bf",
+        "#999999"
+      ],
+      "dE_colorspacious": 3.456,
+      "dE_colour_science": 3.714,
+      "dE_reported": 3.46,
+      "worst_pair": [
+        "#e41a1c",
+        "#a65628"
+      ],
+      "worst_condition": "protan",
+      "worst_severity": 95,
+      "J_range": [
+        49.11,
+        97.52
+      ],
+      "dJ_min": 0.527,
+      "constraints_ok": null
+    },
+    "ColorBrewer Dark2": {
+      "hex": [
+        "#1b9e77",
+        "#d95f02",
+        "#7570b3",
+        "#e7298a",
+        "#66a61e",
+        "#e6ab02",
+        "#a6761d",
+        "#666666"
+      ],
+      "dE_colorspacious": 3.11,
+      "dE_colour_science": 3.12,
+      "dE_reported": 3.11,
+      "worst_pair": [
+        "#d95f02",
+        "#a6761d"
+      ],
+      "worst_condition": "protan",
+      "worst_severity": 92,
+      "J_range": [
+        45.48,
+        77.1
+      ],
+      "dJ_min": 0.528,
+      "constraints_ok": null
+    },
+    "Petroff 6": {
+      "hex": [
+        "#5790fc",
+        "#f89c20",
+        "#e42536",
+        "#964a8b",
+        "#9c9ca1",
+        "#7a21dd"
+      ],
+      "dE_colorspacious": 20.463,
+      "dE_colour_science": 20.462,
+      "dE_reported": 20.46,
+      "worst_pair": [
+        "#964a8b",
+        "#7a21dd"
+      ],
+      "worst_condition": "protan",
+      "worst_severity": 100,
+      "J_range": [
+        41.3,
+        76.44
+      ],
+      "dJ_min": 5.083,
+      "constraints_ok": null
+    },
+    "Petroff 8": {
+      "hex": [
+        "#1845fb",
+        "#ff5e02",
+        "#c91f16",
+        "#c849a9",
+        "#adad7d",
+        "#86c8dd",
+        "#578dff",
+        "#656364"
+      ],
+      "dE_colorspacious": 18.056,
+      "dE_colour_science": 18.056,
+      "dE_reported": 18.06,
+      "worst_pair": [
+        "#ff5e02",
+        "#c849a9"
+      ],
+      "worst_condition": "tritan",
+      "worst_severity": 100,
+      "J_range": [
+        40.22,
+        78.5
+      ],
+      "dJ_min": 4.236,
+      "constraints_ok": null
+    },
+    "Petroff 10": {
+      "hex": [
+        "#3f90da",
+        "#ffa90e",
+        "#bd1f01",
+        "#94a4a2",
+        "#832db6",
+        "#a96b59",
+        "#e76300",
+        "#b9ac70",
+        "#717581",
+        "#92dadd"
+      ],
+      "dE_colorspacious": 16.053,
+      "dE_colour_science": 16.065,
+      "dE_reported": 16.05,
+      "worst_pair": [
+        "#e76300",
+        "#b9ac70"
+      ],
+      "worst_condition": "deutan",
+      "worst_severity": 84,
+      "J_range": [
+        41.33,
+        83.71
+      ],
+      "dJ_min": 3.712,
+      "constraints_ok": null
+    }
+  }
+}

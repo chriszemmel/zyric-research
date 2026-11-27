@@ -1,0 +1,3 @@
+numpy>=1.24
+colorspacious==1.1.2
+colour-science>=0.4.4
