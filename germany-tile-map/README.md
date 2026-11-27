@@ -1,6 +1,6 @@
-# The best possible tile map of Germany's 16 states
+# The provably best 5 × 5 tile map of Germany's 16 states
 
-**Result in one sentence:** a 5 × 5 tile map of the German states with a neighbour error of 13.5 and no state on the wrong side of another, proven optimal by exhaustive search; the widely used geofacet template scores 19 with 2 flips under the same measure.
+**Result in one sentence:** a 5 × 5 tile map of the German states with a neighbour error of 13.5 and no state on the wrong side of another, proven optimal by exhaustive search for the measure defined here, on a 5 × 5 canvas and with zero flips; the widely used geofacet template scores 19 with 2 flips under the same measure.
 
 Category: **new record, proven** (under the measure defined here). Date: 2026-11-27.
 
@@ -40,7 +40,28 @@ Objective: minimise the error subject to flips ≤ F for a given canvas; among o
 | this work, zero flips | 13.5 | 0 | 18 / 7 / 4 | 1 / 10 |
 | this work, flips unrestricted | 11.5 | 2 | see table below | |
 
-The template's two flips are borderline: Schleswig-Holstein's centroid lies 55 km east of Hesse's and 54 km east of Baden-Württemberg's (threshold 50 km), and it is drawn one column to their left.
+The template's two flips are borderline: Schleswig-Holstein's centroid lies 55 km east of Hesse's and 54 km east of Baden-Württemberg's (threshold 50 km), and it is drawn one column to their left. With a threshold of 55 km or 60 km the template has no flips at all (`weights.json`).
+
+## Does the lead hold under other rules?
+
+The comparison above uses the measure defined in this experiment. `weights.py` re-scores the same two layouts under other weightings (results in `weights.json`; the base rule is cross-checked against `verify.py`). It searches nothing new: only under the base rule is this layout proven optimal; under the other weightings it is only better than the template, not proven best.
+
+| rule | geofacet template | this layout |
+|---|---|---|
+| base rule (corner ½, lost border 1, false edge 1, false corner ½) | 19 | 13.5 |
+| a corner does not count at all | 22 | 12 |
+| a corner counts fully, like an edge | 16 | 15 |
+| false contact weighted twice | 27.5 | 19.5 |
+| missing border weighted twice | 29.5 | 21 |
+| missing border weighted three times | 40 | 28.5 |
+
+The lead holds in every row; with a corner counted fully it shrinks to one point.
+
+| flip threshold | template flips | this layout's flips |
+|---|---|---|
+| 50 km (the measure) | 2 | 0 |
+| 55 km | 0 | 0 |
+| 60 km | 0 | 0 |
 
 ## Is 13.5 the global minimum on 5 × 5?
 
@@ -138,6 +159,7 @@ Truer positions cost neighbourhood: on 5 × 5 the error rises from 13.5 to 14 (X
 ```
 python3 verify.py            # scores, zero-flip proofs for all canvases and the strict north-south variants, about 13 minutes
 python3 verify.py --full     # additionally re-proves the entries with flips > 0 (slow, pure Python)
+python3 weights.py           # the comparison with the template under other weightings and flip thresholds (writes weights.json)
 ```
 
 Pure Python 3, no packages, shares no code with the search. It (A) re-scores every layout and the baseline, (B) proves with its own exhaustive search (different order: north to south; own bound) that no layout on the same canvas with at most the same flips has a smaller error, (C) checks that search against plain brute force over all 60,480 layouts of a six-state sub-map.
@@ -150,7 +172,8 @@ To reproduce the unrestricted 5 × 5 bound: `g++ -O2 -o bnb2 search/bnb2.cpp && 
 
 ## Limits
 
-* The measure is a choice (corner = half, 50 km margin, centroids). The proof holds for it and nothing wider.
+* The measure is a choice (corner = half, 50 km margin, centroids). The proof holds for it and nothing wider. See "Does the lead hold under other rules?" for how the comparison changes under other weightings.
+* `verify.py` shares the geography (border list and centroids) with the search. An error in these data would affect both. The 29 land borders were also counted again by hand and match.
 * A first formulation (corner contact = full contact, free canvas) produced scattered, unusable layouts and was discarded.
 * Only one published template was available as data for comparison.
 * No reader study.

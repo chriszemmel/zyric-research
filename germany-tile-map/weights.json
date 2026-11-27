@@ -1,0 +1,123 @@
+{
+ "experiment": "germany-tile-map, robustness of the comparison",
+ "note": "Only the base rule with a 50 km flip margin is the measure under which the layout is proven optimal. The other rows compare the same two layouts; they are not optimality results.",
+ "weightings": [
+  {
+   "rule_en": "base rule",
+   "rule_de": "Basisregel",
+   "weights": {
+    "nb_corner": 0.5,
+    "nb_apart": 1.0,
+    "non_edge": 1.0,
+    "non_corner": 0.5
+   },
+   "template": 19.0,
+   "this_layout": 13.5,
+   "lead": 5.5,
+   "this_layout_proven_optimal": true
+  },
+  {
+   "rule_en": "a corner does not count at all",
+   "rule_de": "Ecke zählt gar nicht",
+   "weights": {
+    "nb_corner": 1.0,
+    "nb_apart": 1.0,
+    "non_edge": 1.0,
+    "non_corner": 0.0
+   },
+   "template": 22.0,
+   "this_layout": 12.0,
+   "lead": 10.0,
+   "this_layout_proven_optimal": false
+  },
+  {
+   "rule_en": "a corner counts fully, like an edge",
+   "rule_de": "Ecke zählt voll",
+   "weights": {
+    "nb_corner": 0.0,
+    "nb_apart": 1.0,
+    "non_edge": 1.0,
+    "non_corner": 1.0
+   },
+   "template": 16.0,
+   "this_layout": 15.0,
+   "lead": 1.0,
+   "this_layout_proven_optimal": false
+  },
+  {
+   "rule_en": "false contact weighted twice",
+   "rule_de": "Falsche Berührung doppelt gewichtet",
+   "weights": {
+    "nb_corner": 0.5,
+    "nb_apart": 1.0,
+    "non_edge": 2.0,
+    "non_corner": 1.0
+   },
+   "template": 27.5,
+   "this_layout": 19.5,
+   "lead": 8.0,
+   "this_layout_proven_optimal": false
+  },
+  {
+   "rule_en": "missing border weighted twice",
+   "rule_de": "Fehlende Grenze doppelt gewichtet",
+   "weights": {
+    "nb_corner": 1.0,
+    "nb_apart": 2.0,
+    "non_edge": 1.0,
+    "non_corner": 0.5
+   },
+   "template": 29.5,
+   "this_layout": 21.0,
+   "lead": 8.5,
+   "this_layout_proven_optimal": false
+  },
+  {
+   "rule_en": "missing border weighted three times",
+   "rule_de": "Fehlende Grenze dreifach gewichtet",
+   "weights": {
+    "nb_corner": 1.5,
+    "nb_apart": 3.0,
+    "non_edge": 1.0,
+    "non_corner": 0.5
+   },
+   "template": 40.0,
+   "this_layout": 28.5,
+   "lead": 11.5,
+   "this_layout_proven_optimal": false
+  }
+ ],
+ "flip_margins": [
+  {
+   "margin_km": 50,
+   "template_flips": 2,
+   "template_flipped_pairs": [
+    [
+     "DE-BW",
+     "DE-SH",
+     "east-west",
+     53.8
+    ],
+    [
+     "DE-HE",
+     "DE-SH",
+     "east-west",
+     54.9
+    ]
+   ],
+   "this_layout_flips": 0
+  },
+  {
+   "margin_km": 55,
+   "template_flips": 0,
+   "template_flipped_pairs": [],
+   "this_layout_flips": 0
+  },
+  {
+   "margin_km": 60,
+   "template_flips": 0,
+   "template_flipped_pairs": [],
+   "this_layout_flips": 0
+  }
+ ]
+}
