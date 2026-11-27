@@ -8,6 +8,7 @@ Each entry is explained for a general audience at <https://zyric.de/research>.
 
 | Date | Entry | Classification | Folder |
 |---|---|---|---|
+| 2026-11-27 | **Germany Rail Tour**: all 16 German states by regional train (Deutschlandticket) in 23:17 scheduled, proven fastest for 5 December 2026 under the stated rules; the best earlier plans of the same timetable year take 23:53 | New record, on paper | [`germany-rail-tour/`](germany-rail-tour/) |
 | 2026-11-27 | **Bridge Days 2027**: with 28 vacation days, 57 to 60 days off in breaks of nine days or more in every German state, solved exactly and proven; the figure usually quoted is 54 | New record, proven | [`bridge-days/`](bridge-days/) |
 | 2026-11-27 | **Colors for All Eyes**: chart palettes that stay distinguishable with color vision deficiency, up to 27 % better than the best known candidates under exactly the same rules | New record, narrowly defined | [`colors-for-all-eyes/`](colors-for-all-eyes/) |
 | 2026-11-27 | **The Provably Best 5 × 5 Tile Map of Germany**: a 5 × 5 tile map of the 16 states with neighbour error 13.5 and no flips, proven optimal under the measure defined there (5 × 5, zero flips); the geofacet template scores 19, and stays behind under other weightings too | New record, proven | [`germany-tile-map/`](germany-tile-map/) |
@@ -30,4 +31,4 @@ Folder names match the pages on zyric.de: `colors-for-all-eyes/` is explained at
 
 ## License
 
-Code: MIT, see [`LICENSE`](LICENSE) and each folder's `LICENSE`. Results and data may be used freely, except where a folder's `DATA_LICENSE.md` says otherwise (word lists derived from Wiktionary and wordfreq are CC BY-SA 4.0); a link back is appreciated.
+Code: MIT, see [`LICENSE`](LICENSE) and each folder's `LICENSE`. Results and data may be used freely, except where a folder's `DATA_LICENSE.md` says otherwise (word lists derived from Wiktionary and wordfreq are CC BY-SA 4.0; the rail tour results are derived from timetable data under CC BY 4.0, see `germany-rail-tour/README.md`); a link back is appreciated.
