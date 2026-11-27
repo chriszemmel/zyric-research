@@ -1,0 +1,6526 @@
+{
+ "experiment": "pokemon-type-coverage",
+ "source": "PokeAPI CSV data, https://github.com/PokeAPI/pokeapi (data/v2/csv)",
+ "names_de": {
+  "normal": "Normal",
+  "fighting": "Kampf",
+  "flying": "Flug",
+  "poison": "Gift",
+  "ground": "Boden",
+  "rock": "Gestein",
+  "bug": "Käfer",
+  "ghost": "Geist",
+  "steel": "Stahl",
+  "fire": "Feuer",
+  "water": "Wasser",
+  "grass": "Pflanze",
+  "electric": "Elektro",
+  "psychic": "Psycho",
+  "ice": "Eis",
+  "dragon": "Drache",
+  "dark": "Unlicht",
+  "fairy": "Fee"
+ },
+ "charts": {
+  "gen1": {
+   "generation": 1,
+   "types": [
+    "normal",
+    "fighting",
+    "flying",
+    "poison",
+    "ground",
+    "rock",
+    "bug",
+    "ghost",
+    "fire",
+    "water",
+    "grass",
+    "electric",
+    "psychic",
+    "ice",
+    "dragon"
+   ],
+   "attacks": [
+    "normal",
+    "fighting",
+    "flying",
+    "poison",
+    "ground",
+    "rock",
+    "bug",
+    "ghost",
+    "fire",
+    "water",
+    "grass",
+    "electric",
+    "psychic",
+    "ice",
+    "dragon"
+   ],
+   "n_single": 15,
+   "n_pairs": 105,
+   "n_existing_typings": 33,
+   "n_pokemon_counted": 151,
+   "chart_percent": {
+    "normal": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 100,
+     "poison": 100,
+     "ground": 100,
+     "rock": 50,
+     "bug": 100,
+     "ghost": 0,
+     "fire": 100,
+     "water": 100,
+     "grass": 100,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 100
+    },
+    "fighting": {
+     "normal": 200,
+     "fighting": 100,
+     "flying": 50,
+     "poison": 50,
+     "ground": 100,
+     "rock": 200,
+     "bug": 50,
+     "ghost": 0,
+     "fire": 100,
+     "water": 100,
+     "grass": 100,
+     "electric": 100,
+     "psychic": 50,
+     "ice": 200,
+     "dragon": 100
+    },
+    "flying": {
+     "normal": 100,
+     "fighting": 200,
+     "flying": 100,
+     "poison": 100,
+     "ground": 100,
+     "rock": 50,
+     "bug": 200,
+     "ghost": 100,
+     "fire": 100,
+     "water": 100,
+     "grass": 200,
+     "electric": 50,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 100
+    },
+    "poison": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 100,
+     "poison": 50,
+     "ground": 50,
+     "rock": 50,
+     "bug": 200,
+     "ghost": 50,
+     "fire": 100,
+     "water": 100,
+     "grass": 200,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 100
+    },
+    "ground": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 0,
+     "poison": 200,
+     "ground": 100,
+     "rock": 200,
+     "bug": 50,
+     "ghost": 100,
+     "fire": 200,
+     "water": 100,
+     "grass": 50,
+     "electric": 200,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 100
+    },
+    "rock": {
+     "normal": 100,
+     "fighting": 50,
+     "flying": 200,
+     "poison": 100,
+     "ground": 50,
+     "rock": 100,
+     "bug": 200,
+     "ghost": 100,
+     "fire": 200,
+     "water": 100,
+     "grass": 100,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 200,
+     "dragon": 100
+    },
+    "bug": {
+     "normal": 100,
+     "fighting": 50,
+     "flying": 50,
+     "poison": 200,
+     "ground": 100,
+     "rock": 100,
+     "bug": 100,
+     "ghost": 50,
+     "fire": 50,
+     "water": 100,
+     "grass": 200,
+     "electric": 100,
+     "psychic": 200,
+     "ice": 100,
+     "dragon": 100
+    },
+    "ghost": {
+     "normal": 0,
+     "fighting": 100,
+     "flying": 100,
+     "poison": 100,
+     "ground": 100,
+     "rock": 100,
+     "bug": 100,
+     "ghost": 200,
+     "fire": 100,
+     "water": 100,
+     "grass": 100,
+     "electric": 100,
+     "psychic": 0,
+     "ice": 100,
+     "dragon": 100
+    },
+    "fire": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 100,
+     "poison": 100,
+     "ground": 100,
+     "rock": 50,
+     "bug": 200,
+     "ghost": 100,
+     "fire": 50,
+     "water": 50,
+     "grass": 200,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 200,
+     "dragon": 50
+    },
+    "water": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 100,
+     "poison": 100,
+     "ground": 200,
+     "rock": 200,
+     "bug": 100,
+     "ghost": 100,
+     "fire": 200,
+     "water": 50,
+     "grass": 50,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 50
+    },
+    "grass": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 50,
+     "poison": 50,
+     "ground": 200,
+     "rock": 200,
+     "bug": 50,
+     "ghost": 100,
+     "fire": 50,
+     "water": 200,
+     "grass": 50,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 50
+    },
+    "electric": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 200,
+     "poison": 100,
+     "ground": 0,
+     "rock": 100,
+     "bug": 100,
+     "ghost": 100,
+     "fire": 100,
+     "water": 200,
+     "grass": 50,
+     "electric": 50,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 50
+    },
+    "psychic": {
+     "normal": 100,
+     "fighting": 200,
+     "flying": 100,
+     "poison": 200,
+     "ground": 100,
+     "rock": 100,
+     "bug": 100,
+     "ghost": 100,
+     "fire": 100,
+     "water": 100,
+     "grass": 100,
+     "electric": 100,
+     "psychic": 50,
+     "ice": 100,
+     "dragon": 100
+    },
+    "ice": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 200,
+     "poison": 100,
+     "ground": 200,
+     "rock": 100,
+     "bug": 100,
+     "ghost": 100,
+     "fire": 100,
+     "water": 50,
+     "grass": 200,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 50,
+     "dragon": 200
+    },
+    "dragon": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 100,
+     "poison": 100,
+     "ground": 100,
+     "rock": 100,
+     "bug": 100,
+     "ghost": 100,
+     "fire": 100,
+     "water": 100,
+     "grass": 100,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 200
+    }
+   },
+   "questions": {
+    "single types | super-effective": {
+     "targets": 15,
+     "minimum": 7,
+     "n_optimal_sets": 2,
+     "optimal_sets": [
+      [
+       "fighting",
+       "flying",
+       "ground",
+       "bug",
+       "ghost",
+       "grass",
+       "ice"
+      ],
+      [
+       "fighting",
+       "flying",
+       "ground",
+       "bug",
+       "ghost",
+       "electric",
+       "ice"
+      ]
+     ],
+     "cannot_be_hit": [],
+     "disjoint_witness": [
+      {
+       "typing": [
+        "normal"
+       ],
+       "hit_by": [
+        "fighting"
+       ]
+      },
+      {
+       "typing": [
+        "ghost"
+       ],
+       "hit_by": [
+        "ghost"
+       ]
+      },
+      {
+       "typing": [
+        "electric"
+       ],
+       "hit_by": [
+        "ground"
+       ]
+      },
+      {
+       "typing": [
+        "psychic"
+       ],
+       "hit_by": [
+        "bug"
+       ]
+      },
+      {
+       "typing": [
+        "fighting"
+       ],
+       "hit_by": [
+        "flying",
+        "psychic"
+       ]
+      },
+      {
+       "typing": [
+        "water"
+       ],
+       "hit_by": [
+        "electric",
+        "grass"
+       ]
+      },
+      {
+       "typing": [
+        "dragon"
+       ],
+       "hit_by": [
+        "dragon",
+        "ice"
+       ]
+      }
+     ],
+     "witness_proves_minimum": true
+    },
+    "single types | at least neutral": {
+     "targets": 15,
+     "minimum": 1,
+     "n_optimal_sets": 1,
+     "optimal_sets": [
+      [
+       "dragon"
+      ]
+     ],
+     "cannot_be_hit": []
+    },
+    "all single and dual typings | super-effective": {
+     "targets": 120,
+     "minimum": null,
+     "n_optimal_sets": 0,
+     "optimal_sets": [],
+     "cannot_be_hit": [
+      [
+       "normal",
+       "ghost"
+      ],
+      [
+       "ghost",
+       "psychic"
+      ]
+     ]
+    },
+    "all single and dual typings | at least neutral": {
+     "targets": 120,
+     "minimum": 1,
+     "n_optimal_sets": 1,
+     "optimal_sets": [
+      [
+       "dragon"
+      ]
+     ],
+     "cannot_be_hit": []
+    },
+    "typings that exist among Pokémon | super-effective": {
+     "targets": 33,
+     "minimum": 6,
+     "n_optimal_sets": 1,
+     "optimal_sets": [
+      [
+       "fighting",
+       "flying",
+       "ground",
+       "bug",
+       "electric",
+       "ice"
+      ]
+     ],
+     "cannot_be_hit": [],
+     "disjoint_witness": [
+      {
+       "typing": [
+        "normal"
+       ],
+       "hit_by": [
+        "fighting"
+       ]
+      },
+      {
+       "typing": [
+        "electric"
+       ],
+       "hit_by": [
+        "ground"
+       ]
+      },
+      {
+       "typing": [
+        "psychic"
+       ],
+       "hit_by": [
+        "bug"
+       ]
+      },
+      {
+       "typing": [
+        "fighting"
+       ],
+       "hit_by": [
+        "flying",
+        "psychic"
+       ]
+      },
+      {
+       "typing": [
+        "flying",
+        "water"
+       ],
+       "hit_by": [
+        "electric",
+        "rock"
+       ]
+      },
+      {
+       "typing": [
+        "dragon"
+       ],
+       "hit_by": [
+        "dragon",
+        "ice"
+       ]
+      }
+     ],
+     "witness_proves_minimum": true
+    },
+    "typings that exist among Pokémon | at least neutral": {
+     "targets": 33,
+     "minimum": 1,
+     "n_optimal_sets": 1,
+     "optimal_sets": [
+      [
+       "dragon"
+      ]
+     ],
+     "cannot_be_hit": []
+    }
+   },
+   "best_k": {
+    "all single and dual typings": {
+     "1": {
+      "hit": 46,
+      "of": 120,
+      "n_best_sets": 2,
+      "best_sets": [
+       [
+        "rock"
+       ],
+       [
+        "ice"
+       ]
+      ]
+     },
+     "2": {
+      "hit": 80,
+      "of": 120,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "ground",
+        "ice"
+       ]
+      ]
+     },
+     "3": {
+      "hit": 99,
+      "of": 120,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "ground",
+        "rock",
+        "ice"
+       ]
+      ]
+     },
+     "4": {
+      "hit": 107,
+      "of": 120,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "flying",
+        "ground",
+        "rock",
+        "ice"
+       ]
+      ]
+     },
+     "5": {
+      "hit": 113,
+      "of": 120,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "flying",
+        "ground",
+        "rock",
+        "grass",
+        "ice"
+       ]
+      ]
+     },
+     "6": {
+      "hit": 115,
+      "of": 120,
+      "n_best_sets": 2,
+      "best_sets": [
+       [
+        "flying",
+        "ground",
+        "rock",
+        "bug",
+        "grass",
+        "ice"
+       ],
+       [
+        "flying",
+        "ground",
+        "rock",
+        "bug",
+        "grass",
+        "dragon"
+       ]
+      ]
+     }
+    },
+    "typings that exist among Pokémon": {
+     "1": {
+      "hit": 15,
+      "of": 33,
+      "n_best_sets": 2,
+      "best_sets": [
+       [
+        "rock"
+       ],
+       [
+        "ice"
+       ]
+      ]
+     },
+     "2": {
+      "hit": 23,
+      "of": 33,
+      "n_best_sets": 2,
+      "best_sets": [
+       [
+        "rock",
+        "bug"
+       ],
+       [
+        "electric",
+        "ice"
+       ]
+      ]
+     },
+     "3": {
+      "hit": 28,
+      "of": 33,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "rock",
+        "bug",
+        "grass"
+       ]
+      ]
+     },
+     "4": {
+      "hit": 30,
+      "of": 33,
+      "n_best_sets": 10,
+      "best_sets": [
+       [
+        "flying",
+        "ground",
+        "rock",
+        "grass"
+       ],
+       [
+        "flying",
+        "ground",
+        "electric",
+        "ice"
+       ],
+       [
+        "ground",
+        "rock",
+        "bug",
+        "grass"
+       ],
+       [
+        "ground",
+        "rock",
+        "grass",
+        "ice"
+       ],
+       [
+        "ground",
+        "rock",
+        "electric",
+        "ice"
+       ],
+       [
+        "ground",
+        "bug",
+        "electric",
+        "ice"
+       ],
+       [
+        "ground",
+        "fire",
+        "electric",
+        "ice"
+       ],
+       [
+        "rock",
+        "bug",
+        "grass",
+        "psychic"
+       ],
+       [
+        "rock",
+        "grass",
+        "psychic",
+        "ice"
+       ],
+       [
+        "rock",
+        "electric",
+        "psychic",
+        "ice"
+       ]
+      ]
+     },
+     "5": {
+      "hit": 32,
+      "of": 33,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "flying",
+        "ground",
+        "bug",
+        "electric",
+        "ice"
+       ]
+      ]
+     },
+     "6": {
+      "hit": 33,
+      "of": 33,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "fighting",
+        "flying",
+        "ground",
+        "bug",
+        "electric",
+        "ice"
+       ]
+      ]
+     }
+    },
+    "Pokémon (each form counted once)": {
+     "1": {
+      "hit": 48,
+      "of": 151,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "electric"
+       ]
+      ]
+     },
+     "2": {
+      "hit": 88,
+      "of": 151,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "bug",
+        "electric"
+       ]
+      ]
+     },
+     "3": {
+      "hit": 116,
+      "of": 151,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "flying",
+        "ground",
+        "electric"
+       ]
+      ]
+     },
+     "4": {
+      "hit": 132,
+      "of": 151,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "fighting",
+        "flying",
+        "ground",
+        "electric"
+       ]
+      ]
+     },
+     "5": {
+      "hit": 142,
+      "of": 151,
+      "n_best_sets": 2,
+      "best_sets": [
+       [
+        "fighting",
+        "flying",
+        "ground",
+        "electric",
+        "ice"
+       ],
+       [
+        "fighting",
+        "ground",
+        "rock",
+        "bug",
+        "grass"
+       ]
+      ]
+     },
+     "6": {
+      "hit": 151,
+      "of": 151,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "fighting",
+        "flying",
+        "ground",
+        "bug",
+        "electric",
+        "ice"
+       ]
+      ]
+     }
+    }
+   },
+   "existing_typings": [
+    {
+     "types": [
+      "normal"
+     ],
+     "pokemon": 16
+    },
+    {
+     "types": [
+      "normal",
+      "flying"
+     ],
+     "pokemon": 8
+    },
+    {
+     "types": [
+      "fighting"
+     ],
+     "pokemon": 7
+    },
+    {
+     "types": [
+      "fighting",
+      "water"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "flying",
+      "poison"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "flying",
+      "rock"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "flying",
+      "bug"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "flying",
+      "fire"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "flying",
+      "water"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "flying",
+      "electric"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "flying",
+      "ice"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "flying",
+      "dragon"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "poison"
+     ],
+     "pokemon": 10
+    },
+    {
+     "types": [
+      "poison",
+      "ground"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "poison",
+      "bug"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "poison",
+      "ghost"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "poison",
+      "water"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "poison",
+      "grass"
+     ],
+     "pokemon": 9
+    },
+    {
+     "types": [
+      "ground"
+     ],
+     "pokemon": 6
+    },
+    {
+     "types": [
+      "ground",
+      "rock"
+     ],
+     "pokemon": 6
+    },
+    {
+     "types": [
+      "rock",
+      "water"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "bug"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "bug",
+      "grass"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "fire"
+     ],
+     "pokemon": 10
+    },
+    {
+     "types": [
+      "water"
+     ],
+     "pokemon": 18
+    },
+    {
+     "types": [
+      "water",
+      "psychic"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "water",
+      "ice"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "grass"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "grass",
+      "psychic"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "electric"
+     ],
+     "pokemon": 8
+    },
+    {
+     "types": [
+      "psychic"
+     ],
+     "pokemon": 8
+    },
+    {
+     "types": [
+      "psychic",
+      "ice"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "dragon"
+     ],
+     "pokemon": 2
+    }
+   ]
+  },
+  "gen2-5": {
+   "generation": 5,
+   "types": [
+    "normal",
+    "fighting",
+    "flying",
+    "poison",
+    "ground",
+    "rock",
+    "bug",
+    "ghost",
+    "steel",
+    "fire",
+    "water",
+    "grass",
+    "electric",
+    "psychic",
+    "ice",
+    "dragon",
+    "dark"
+   ],
+   "attacks": [
+    "normal",
+    "fighting",
+    "flying",
+    "poison",
+    "ground",
+    "rock",
+    "bug",
+    "ghost",
+    "steel",
+    "fire",
+    "water",
+    "grass",
+    "electric",
+    "psychic",
+    "ice",
+    "dragon",
+    "dark"
+   ],
+   "n_single": 17,
+   "n_pairs": 136,
+   "n_existing_typings": 106,
+   "n_pokemon_counted": 649,
+   "chart_percent": {
+    "normal": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 100,
+     "poison": 100,
+     "ground": 100,
+     "rock": 50,
+     "bug": 100,
+     "ghost": 0,
+     "steel": 50,
+     "fire": 100,
+     "water": 100,
+     "grass": 100,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 100,
+     "dark": 100
+    },
+    "fighting": {
+     "normal": 200,
+     "fighting": 100,
+     "flying": 50,
+     "poison": 50,
+     "ground": 100,
+     "rock": 200,
+     "bug": 50,
+     "ghost": 0,
+     "steel": 200,
+     "fire": 100,
+     "water": 100,
+     "grass": 100,
+     "electric": 100,
+     "psychic": 50,
+     "ice": 200,
+     "dragon": 100,
+     "dark": 200
+    },
+    "flying": {
+     "normal": 100,
+     "fighting": 200,
+     "flying": 100,
+     "poison": 100,
+     "ground": 100,
+     "rock": 50,
+     "bug": 200,
+     "ghost": 100,
+     "steel": 50,
+     "fire": 100,
+     "water": 100,
+     "grass": 200,
+     "electric": 50,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 100,
+     "dark": 100
+    },
+    "poison": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 100,
+     "poison": 50,
+     "ground": 50,
+     "rock": 50,
+     "bug": 100,
+     "ghost": 50,
+     "steel": 0,
+     "fire": 100,
+     "water": 100,
+     "grass": 200,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 100,
+     "dark": 100
+    },
+    "ground": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 0,
+     "poison": 200,
+     "ground": 100,
+     "rock": 200,
+     "bug": 50,
+     "ghost": 100,
+     "steel": 200,
+     "fire": 200,
+     "water": 100,
+     "grass": 50,
+     "electric": 200,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 100,
+     "dark": 100
+    },
+    "rock": {
+     "normal": 100,
+     "fighting": 50,
+     "flying": 200,
+     "poison": 100,
+     "ground": 50,
+     "rock": 100,
+     "bug": 200,
+     "ghost": 100,
+     "steel": 50,
+     "fire": 200,
+     "water": 100,
+     "grass": 100,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 200,
+     "dragon": 100,
+     "dark": 100
+    },
+    "bug": {
+     "normal": 100,
+     "fighting": 50,
+     "flying": 50,
+     "poison": 50,
+     "ground": 100,
+     "rock": 100,
+     "bug": 100,
+     "ghost": 50,
+     "steel": 50,
+     "fire": 50,
+     "water": 100,
+     "grass": 200,
+     "electric": 100,
+     "psychic": 200,
+     "ice": 100,
+     "dragon": 100,
+     "dark": 200
+    },
+    "ghost": {
+     "normal": 0,
+     "fighting": 100,
+     "flying": 100,
+     "poison": 100,
+     "ground": 100,
+     "rock": 100,
+     "bug": 100,
+     "ghost": 200,
+     "steel": 50,
+     "fire": 100,
+     "water": 100,
+     "grass": 100,
+     "electric": 100,
+     "psychic": 200,
+     "ice": 100,
+     "dragon": 100,
+     "dark": 50
+    },
+    "steel": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 100,
+     "poison": 100,
+     "ground": 100,
+     "rock": 200,
+     "bug": 100,
+     "ghost": 100,
+     "steel": 50,
+     "fire": 50,
+     "water": 50,
+     "grass": 100,
+     "electric": 50,
+     "psychic": 100,
+     "ice": 200,
+     "dragon": 100,
+     "dark": 100
+    },
+    "fire": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 100,
+     "poison": 100,
+     "ground": 100,
+     "rock": 50,
+     "bug": 200,
+     "ghost": 100,
+     "steel": 200,
+     "fire": 50,
+     "water": 50,
+     "grass": 200,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 200,
+     "dragon": 50,
+     "dark": 100
+    },
+    "water": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 100,
+     "poison": 100,
+     "ground": 200,
+     "rock": 200,
+     "bug": 100,
+     "ghost": 100,
+     "steel": 100,
+     "fire": 200,
+     "water": 50,
+     "grass": 50,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 50,
+     "dark": 100
+    },
+    "grass": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 50,
+     "poison": 50,
+     "ground": 200,
+     "rock": 200,
+     "bug": 50,
+     "ghost": 100,
+     "steel": 50,
+     "fire": 50,
+     "water": 200,
+     "grass": 50,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 50,
+     "dark": 100
+    },
+    "electric": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 200,
+     "poison": 100,
+     "ground": 0,
+     "rock": 100,
+     "bug": 100,
+     "ghost": 100,
+     "steel": 100,
+     "fire": 100,
+     "water": 200,
+     "grass": 50,
+     "electric": 50,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 50,
+     "dark": 100
+    },
+    "psychic": {
+     "normal": 100,
+     "fighting": 200,
+     "flying": 100,
+     "poison": 200,
+     "ground": 100,
+     "rock": 100,
+     "bug": 100,
+     "ghost": 100,
+     "steel": 50,
+     "fire": 100,
+     "water": 100,
+     "grass": 100,
+     "electric": 100,
+     "psychic": 50,
+     "ice": 100,
+     "dragon": 100,
+     "dark": 0
+    },
+    "ice": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 200,
+     "poison": 100,
+     "ground": 200,
+     "rock": 100,
+     "bug": 100,
+     "ghost": 100,
+     "steel": 50,
+     "fire": 50,
+     "water": 50,
+     "grass": 200,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 50,
+     "dragon": 200,
+     "dark": 100
+    },
+    "dragon": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 100,
+     "poison": 100,
+     "ground": 100,
+     "rock": 100,
+     "bug": 100,
+     "ghost": 100,
+     "steel": 50,
+     "fire": 100,
+     "water": 100,
+     "grass": 100,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 200,
+     "dark": 100
+    },
+    "dark": {
+     "normal": 100,
+     "fighting": 50,
+     "flying": 100,
+     "poison": 100,
+     "ground": 100,
+     "rock": 100,
+     "bug": 100,
+     "ghost": 200,
+     "steel": 50,
+     "fire": 100,
+     "water": 100,
+     "grass": 100,
+     "electric": 100,
+     "psychic": 200,
+     "ice": 100,
+     "dragon": 100,
+     "dark": 50
+    }
+   },
+   "questions": {
+    "single types | super-effective": {
+     "targets": 17,
+     "minimum": 6,
+     "n_optimal_sets": 4,
+     "optimal_sets": [
+      [
+       "fighting",
+       "flying",
+       "ground",
+       "ghost",
+       "grass",
+       "ice"
+      ],
+      [
+       "fighting",
+       "flying",
+       "ground",
+       "ghost",
+       "electric",
+       "ice"
+      ],
+      [
+       "fighting",
+       "flying",
+       "ground",
+       "grass",
+       "ice",
+       "dark"
+      ],
+      [
+       "fighting",
+       "flying",
+       "ground",
+       "electric",
+       "ice",
+       "dark"
+      ]
+     ],
+     "cannot_be_hit": [],
+     "disjoint_witness": [
+      {
+       "typing": [
+        "normal"
+       ],
+       "hit_by": [
+        "fighting"
+       ]
+      },
+      {
+       "typing": [
+        "electric"
+       ],
+       "hit_by": [
+        "ground"
+       ]
+      },
+      {
+       "typing": [
+        "fighting"
+       ],
+       "hit_by": [
+        "flying",
+        "psychic"
+       ]
+      },
+      {
+       "typing": [
+        "ghost"
+       ],
+       "hit_by": [
+        "dark",
+        "ghost"
+       ]
+      },
+      {
+       "typing": [
+        "water"
+       ],
+       "hit_by": [
+        "electric",
+        "grass"
+       ]
+      },
+      {
+       "typing": [
+        "dragon"
+       ],
+       "hit_by": [
+        "dragon",
+        "ice"
+       ]
+      }
+     ],
+     "witness_proves_minimum": true
+    },
+    "single types | at least neutral": {
+     "targets": 17,
+     "minimum": 2,
+     "n_optimal_sets": 42,
+     "optimal_sets": [
+      [
+       "normal",
+       "ground"
+      ],
+      [
+       "normal",
+       "water"
+      ],
+      [
+       "normal",
+       "electric"
+      ],
+      [
+       "fighting",
+       "flying"
+      ],
+      [
+       "fighting",
+       "rock"
+      ],
+      [
+       "fighting",
+       "ghost"
+      ],
+      [
+       "fighting",
+       "steel"
+      ],
+      [
+       "fighting",
+       "fire"
+      ],
+      [
+       "fighting",
+       "water"
+      ],
+      [
+       "fighting",
+       "electric"
+      ],
+      [
+       "fighting",
+       "ice"
+      ],
+      [
+       "fighting",
+       "dragon"
+      ],
+      [
+       "fighting",
+       "dark"
+      ],
+      [
+       "flying",
+       "ground"
+      ],
+      [
+       "flying",
+       "water"
+      ],
+      [
+       "poison",
+       "ground"
+      ],
+      [
+       "poison",
+       "water"
+      ],
+      [
+       "ground",
+       "rock"
+      ],
+      [
+       "ground",
+       "ghost"
+      ],
+      [
+       "ground",
+       "steel"
+      ],
+      [
+       "ground",
+       "fire"
+      ],
+      [
+       "ground",
+       "psychic"
+      ],
+      [
+       "ground",
+       "ice"
+      ],
+      [
+       "ground",
+       "dragon"
+      ],
+      [
+       "ground",
+       "dark"
+      ],
+      [
+       "rock",
+       "fire"
+      ],
+      [
+       "rock",
+       "water"
+      ],
+      [
+       "bug",
+       "water"
+      ],
+      [
+       "bug",
+       "electric"
+      ],
+      [
+       "ghost",
+       "fire"
+      ],
+      [
+       "ghost",
+       "water"
+      ],
+      [
+       "ghost",
+       "electric"
+      ],
+      [
+       "fire",
+       "psychic"
+      ],
+      [
+       "fire",
+       "dragon"
+      ],
+      [
+       "fire",
+       "dark"
+      ],
+      [
+       "water",
+       "psychic"
+      ],
+      [
+       "water",
+       "dragon"
+      ],
+      [
+       "water",
+       "dark"
+      ],
+      [
+       "electric",
+       "psychic"
+      ],
+      [
+       "electric",
+       "ice"
+      ],
+      [
+       "electric",
+       "dragon"
+      ],
+      [
+       "electric",
+       "dark"
+      ]
+     ],
+     "cannot_be_hit": []
+    },
+    "all single and dual typings | super-effective": {
+     "targets": 153,
+     "minimum": null,
+     "n_optimal_sets": 0,
+     "optimal_sets": [],
+     "cannot_be_hit": [
+      [
+       "ghost",
+       "dark"
+      ]
+     ]
+    },
+    "all single and dual typings | at least neutral": {
+     "targets": 153,
+     "minimum": 2,
+     "n_optimal_sets": 1,
+     "optimal_sets": [
+      [
+       "fire",
+       "dragon"
+      ]
+     ],
+     "cannot_be_hit": []
+    },
+    "typings that exist among Pokémon | super-effective": {
+     "targets": 106,
+     "minimum": null,
+     "n_optimal_sets": 0,
+     "optimal_sets": [],
+     "cannot_be_hit": [
+      [
+       "ghost",
+       "dark"
+      ]
+     ]
+    },
+    "typings that exist among Pokémon | at least neutral": {
+     "targets": 106,
+     "minimum": 2,
+     "n_optimal_sets": 3,
+     "optimal_sets": [
+      [
+       "fighting",
+       "ghost"
+      ],
+      [
+       "fighting",
+       "dragon"
+      ],
+      [
+       "fire",
+       "dragon"
+      ]
+     ],
+     "cannot_be_hit": []
+    }
+   },
+   "best_k": {
+    "all single and dual typings": {
+     "1": {
+      "hit": 60,
+      "of": 153,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "ground"
+       ]
+      ]
+     },
+     "2": {
+      "hit": 100,
+      "of": 153,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "ground",
+        "ice"
+       ]
+      ]
+     },
+     "3": {
+      "hit": 123,
+      "of": 153,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "ground",
+        "rock",
+        "ice"
+       ]
+      ]
+     },
+     "4": {
+      "hit": 133,
+      "of": 153,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "fighting",
+        "ground",
+        "rock",
+        "ice"
+       ]
+      ]
+     },
+     "5": {
+      "hit": 141,
+      "of": 153,
+      "n_best_sets": 2,
+      "best_sets": [
+       [
+        "fighting",
+        "flying",
+        "ground",
+        "rock",
+        "dark"
+       ],
+       [
+        "fighting",
+        "flying",
+        "ground",
+        "ice",
+        "dark"
+       ]
+      ]
+     },
+     "6": {
+      "hit": 146,
+      "of": 153,
+      "n_best_sets": 2,
+      "best_sets": [
+       [
+        "fighting",
+        "flying",
+        "ground",
+        "rock",
+        "ice",
+        "dark"
+       ],
+       [
+        "fighting",
+        "flying",
+        "ground",
+        "electric",
+        "ice",
+        "dark"
+       ]
+      ]
+     }
+    },
+    "typings that exist among Pokémon": {
+     "1": {
+      "hit": 35,
+      "of": 106,
+      "n_best_sets": 3,
+      "best_sets": [
+       [
+        "ground"
+       ],
+       [
+        "rock"
+       ],
+       [
+        "ice"
+       ]
+      ]
+     },
+     "2": {
+      "hit": 66,
+      "of": 106,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "ground",
+        "ice"
+       ]
+      ]
+     },
+     "3": {
+      "hit": 83,
+      "of": 106,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "ground",
+        "rock",
+        "ice"
+       ]
+      ]
+     },
+     "4": {
+      "hit": 91,
+      "of": 106,
+      "n_best_sets": 2,
+      "best_sets": [
+       [
+        "ground",
+        "rock",
+        "grass",
+        "ice"
+       ],
+       [
+        "ground",
+        "fire",
+        "electric",
+        "ice"
+       ]
+      ]
+     },
+     "5": {
+      "hit": 96,
+      "of": 106,
+      "n_best_sets": 3,
+      "best_sets": [
+       [
+        "fighting",
+        "flying",
+        "ground",
+        "rock",
+        "dark"
+       ],
+       [
+        "flying",
+        "ground",
+        "rock",
+        "grass",
+        "ice"
+       ],
+       [
+        "flying",
+        "ground",
+        "fire",
+        "electric",
+        "ice"
+       ]
+      ]
+     },
+     "6": {
+      "hit": 100,
+      "of": 106,
+      "n_best_sets": 2,
+      "best_sets": [
+       [
+        "fighting",
+        "flying",
+        "ground",
+        "rock",
+        "ice",
+        "dark"
+       ],
+       [
+        "fighting",
+        "flying",
+        "ground",
+        "electric",
+        "ice",
+        "dark"
+       ]
+      ]
+     }
+    },
+    "Pokémon (each form counted once)": {
+     "1": {
+      "hit": 186,
+      "of": 649,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "ice"
+       ]
+      ]
+     },
+     "2": {
+      "hit": 340,
+      "of": 649,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "fighting",
+        "ice"
+       ]
+      ]
+     },
+     "3": {
+      "hit": 442,
+      "of": 649,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "fighting",
+        "ground",
+        "ice"
+       ]
+      ]
+     },
+     "4": {
+      "hit": 532,
+      "of": 649,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "fighting",
+        "flying",
+        "ground",
+        "electric"
+       ]
+      ]
+     },
+     "5": {
+      "hit": 588,
+      "of": 649,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "fighting",
+        "flying",
+        "ground",
+        "electric",
+        "dark"
+       ]
+      ]
+     },
+     "6": {
+      "hit": 624,
+      "of": 649,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "fighting",
+        "flying",
+        "ground",
+        "electric",
+        "ice",
+        "dark"
+       ]
+      ]
+     }
+    }
+   },
+   "existing_typings": [
+    {
+     "types": [
+      "normal"
+     ],
+     "pokemon": 68
+    },
+    {
+     "types": [
+      "normal",
+      "flying"
+     ],
+     "pokemon": 24
+    },
+    {
+     "types": [
+      "normal",
+      "water"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "normal",
+      "grass"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "normal",
+      "psychic"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "fighting"
+     ],
+     "pokemon": 19
+    },
+    {
+     "types": [
+      "fighting",
+      "poison"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "fighting",
+      "rock"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "fighting",
+      "bug"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "fighting",
+      "steel"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "fighting",
+      "fire"
+     ],
+     "pokemon": 6
+    },
+    {
+     "types": [
+      "fighting",
+      "water"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "fighting",
+      "grass"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "fighting",
+      "psychic"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "fighting",
+      "dark"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "flying"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "flying",
+      "poison"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "flying",
+      "ground"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "flying",
+      "rock"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "flying",
+      "bug"
+     ],
+     "pokemon": 12
+    },
+    {
+     "types": [
+      "flying",
+      "ghost"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "flying",
+      "steel"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "flying",
+      "fire"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "flying",
+      "water"
+     ],
+     "pokemon": 7
+    },
+    {
+     "types": [
+      "flying",
+      "grass"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "flying",
+      "electric"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "flying",
+      "psychic"
+     ],
+     "pokemon": 6
+    },
+    {
+     "types": [
+      "flying",
+      "ice"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "flying",
+      "dragon"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "flying",
+      "dark"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "poison"
+     ],
+     "pokemon": 15
+    },
+    {
+     "types": [
+      "poison",
+      "ground"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "poison",
+      "bug"
+     ],
+     "pokemon": 12
+    },
+    {
+     "types": [
+      "poison",
+      "ghost"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "poison",
+      "water"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "poison",
+      "grass"
+     ],
+     "pokemon": 14
+    },
+    {
+     "types": [
+      "poison",
+      "dark"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "ground"
+     ],
+     "pokemon": 13
+    },
+    {
+     "types": [
+      "ground",
+      "rock"
+     ],
+     "pokemon": 9
+    },
+    {
+     "types": [
+      "ground",
+      "bug"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "ground",
+      "ghost"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "ground",
+      "steel"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "ground",
+      "fire"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "ground",
+      "water"
+     ],
+     "pokemon": 9
+    },
+    {
+     "types": [
+      "ground",
+      "grass"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "ground",
+      "electric"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "ground",
+      "psychic"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "ground",
+      "ice"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "ground",
+      "dragon"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "ground",
+      "dark"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "rock"
+     ],
+     "pokemon": 9
+    },
+    {
+     "types": [
+      "rock",
+      "bug"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "rock",
+      "steel"
+     ],
+     "pokemon": 6
+    },
+    {
+     "types": [
+      "rock",
+      "fire"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "rock",
+      "water"
+     ],
+     "pokemon": 8
+    },
+    {
+     "types": [
+      "rock",
+      "grass"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "rock",
+      "psychic"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "rock",
+      "dark"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "bug"
+     ],
+     "pokemon": 15
+    },
+    {
+     "types": [
+      "bug",
+      "ghost"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "bug",
+      "steel"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "bug",
+      "fire"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "bug",
+      "water"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "bug",
+      "grass"
+     ],
+     "pokemon": 6
+    },
+    {
+     "types": [
+      "bug",
+      "electric"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "ghost"
+     ],
+     "pokemon": 9
+    },
+    {
+     "types": [
+      "ghost",
+      "fire"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "ghost",
+      "water"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "ghost",
+      "electric"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "ghost",
+      "ice"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "ghost",
+      "dragon"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "ghost",
+      "dark"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "steel"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "steel",
+      "fire"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "steel",
+      "water"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "steel",
+      "grass"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "steel",
+      "electric"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "steel",
+      "psychic"
+     ],
+     "pokemon": 6
+    },
+    {
+     "types": [
+      "steel",
+      "dragon"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "steel",
+      "dark"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "fire"
+     ],
+     "pokemon": 26
+    },
+    {
+     "types": [
+      "fire",
+      "psychic"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "fire",
+      "dragon"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "fire",
+      "dark"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "water"
+     ],
+     "pokemon": 55
+    },
+    {
+     "types": [
+      "water",
+      "grass"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "water",
+      "electric"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "water",
+      "psychic"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "water",
+      "ice"
+     ],
+     "pokemon": 6
+    },
+    {
+     "types": [
+      "water",
+      "dragon"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "water",
+      "dark"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "grass"
+     ],
+     "pokemon": 31
+    },
+    {
+     "types": [
+      "grass",
+      "psychic"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "grass",
+      "ice"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "grass",
+      "dark"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "electric"
+     ],
+     "pokemon": 26
+    },
+    {
+     "types": [
+      "electric",
+      "dragon"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "psychic"
+     ],
+     "pokemon": 35
+    },
+    {
+     "types": [
+      "psychic",
+      "ice"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "psychic",
+      "dragon"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "ice"
+     ],
+     "pokemon": 10
+    },
+    {
+     "types": [
+      "ice",
+      "dragon"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "ice",
+      "dark"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "dragon"
+     ],
+     "pokemon": 8
+    },
+    {
+     "types": [
+      "dragon",
+      "dark"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "dark"
+     ],
+     "pokemon": 9
+    }
+   ]
+  },
+  "gen6+": {
+   "generation": 9,
+   "types": [
+    "normal",
+    "fighting",
+    "flying",
+    "poison",
+    "ground",
+    "rock",
+    "bug",
+    "ghost",
+    "steel",
+    "fire",
+    "water",
+    "grass",
+    "electric",
+    "psychic",
+    "ice",
+    "dragon",
+    "dark",
+    "fairy"
+   ],
+   "attacks": [
+    "normal",
+    "fighting",
+    "flying",
+    "poison",
+    "ground",
+    "rock",
+    "bug",
+    "ghost",
+    "steel",
+    "fire",
+    "water",
+    "grass",
+    "electric",
+    "psychic",
+    "ice",
+    "dragon",
+    "dark",
+    "fairy"
+   ],
+   "n_single": 18,
+   "n_pairs": 153,
+   "n_existing_typings": 162,
+   "n_pokemon_counted": 1351,
+   "chart_percent": {
+    "normal": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 100,
+     "poison": 100,
+     "ground": 100,
+     "rock": 50,
+     "bug": 100,
+     "ghost": 0,
+     "steel": 50,
+     "fire": 100,
+     "water": 100,
+     "grass": 100,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 100,
+     "dark": 100,
+     "fairy": 100
+    },
+    "fighting": {
+     "normal": 200,
+     "fighting": 100,
+     "flying": 50,
+     "poison": 50,
+     "ground": 100,
+     "rock": 200,
+     "bug": 50,
+     "ghost": 0,
+     "steel": 200,
+     "fire": 100,
+     "water": 100,
+     "grass": 100,
+     "electric": 100,
+     "psychic": 50,
+     "ice": 200,
+     "dragon": 100,
+     "dark": 200,
+     "fairy": 50
+    },
+    "flying": {
+     "normal": 100,
+     "fighting": 200,
+     "flying": 100,
+     "poison": 100,
+     "ground": 100,
+     "rock": 50,
+     "bug": 200,
+     "ghost": 100,
+     "steel": 50,
+     "fire": 100,
+     "water": 100,
+     "grass": 200,
+     "electric": 50,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 100,
+     "dark": 100,
+     "fairy": 100
+    },
+    "poison": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 100,
+     "poison": 50,
+     "ground": 50,
+     "rock": 50,
+     "bug": 100,
+     "ghost": 50,
+     "steel": 0,
+     "fire": 100,
+     "water": 100,
+     "grass": 200,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 100,
+     "dark": 100,
+     "fairy": 200
+    },
+    "ground": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 0,
+     "poison": 200,
+     "ground": 100,
+     "rock": 200,
+     "bug": 50,
+     "ghost": 100,
+     "steel": 200,
+     "fire": 200,
+     "water": 100,
+     "grass": 50,
+     "electric": 200,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 100,
+     "dark": 100,
+     "fairy": 100
+    },
+    "rock": {
+     "normal": 100,
+     "fighting": 50,
+     "flying": 200,
+     "poison": 100,
+     "ground": 50,
+     "rock": 100,
+     "bug": 200,
+     "ghost": 100,
+     "steel": 50,
+     "fire": 200,
+     "water": 100,
+     "grass": 100,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 200,
+     "dragon": 100,
+     "dark": 100,
+     "fairy": 100
+    },
+    "bug": {
+     "normal": 100,
+     "fighting": 50,
+     "flying": 50,
+     "poison": 50,
+     "ground": 100,
+     "rock": 100,
+     "bug": 100,
+     "ghost": 50,
+     "steel": 50,
+     "fire": 50,
+     "water": 100,
+     "grass": 200,
+     "electric": 100,
+     "psychic": 200,
+     "ice": 100,
+     "dragon": 100,
+     "dark": 200,
+     "fairy": 50
+    },
+    "ghost": {
+     "normal": 0,
+     "fighting": 100,
+     "flying": 100,
+     "poison": 100,
+     "ground": 100,
+     "rock": 100,
+     "bug": 100,
+     "ghost": 200,
+     "steel": 100,
+     "fire": 100,
+     "water": 100,
+     "grass": 100,
+     "electric": 100,
+     "psychic": 200,
+     "ice": 100,
+     "dragon": 100,
+     "dark": 50,
+     "fairy": 100
+    },
+    "steel": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 100,
+     "poison": 100,
+     "ground": 100,
+     "rock": 200,
+     "bug": 100,
+     "ghost": 100,
+     "steel": 50,
+     "fire": 50,
+     "water": 50,
+     "grass": 100,
+     "electric": 50,
+     "psychic": 100,
+     "ice": 200,
+     "dragon": 100,
+     "dark": 100,
+     "fairy": 200
+    },
+    "fire": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 100,
+     "poison": 100,
+     "ground": 100,
+     "rock": 50,
+     "bug": 200,
+     "ghost": 100,
+     "steel": 200,
+     "fire": 50,
+     "water": 50,
+     "grass": 200,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 200,
+     "dragon": 50,
+     "dark": 100,
+     "fairy": 100
+    },
+    "water": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 100,
+     "poison": 100,
+     "ground": 200,
+     "rock": 200,
+     "bug": 100,
+     "ghost": 100,
+     "steel": 100,
+     "fire": 200,
+     "water": 50,
+     "grass": 50,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 50,
+     "dark": 100,
+     "fairy": 100
+    },
+    "grass": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 50,
+     "poison": 50,
+     "ground": 200,
+     "rock": 200,
+     "bug": 50,
+     "ghost": 100,
+     "steel": 50,
+     "fire": 50,
+     "water": 200,
+     "grass": 50,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 50,
+     "dark": 100,
+     "fairy": 100
+    },
+    "electric": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 200,
+     "poison": 100,
+     "ground": 0,
+     "rock": 100,
+     "bug": 100,
+     "ghost": 100,
+     "steel": 100,
+     "fire": 100,
+     "water": 200,
+     "grass": 50,
+     "electric": 50,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 50,
+     "dark": 100,
+     "fairy": 100
+    },
+    "psychic": {
+     "normal": 100,
+     "fighting": 200,
+     "flying": 100,
+     "poison": 200,
+     "ground": 100,
+     "rock": 100,
+     "bug": 100,
+     "ghost": 100,
+     "steel": 50,
+     "fire": 100,
+     "water": 100,
+     "grass": 100,
+     "electric": 100,
+     "psychic": 50,
+     "ice": 100,
+     "dragon": 100,
+     "dark": 0,
+     "fairy": 100
+    },
+    "ice": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 200,
+     "poison": 100,
+     "ground": 200,
+     "rock": 100,
+     "bug": 100,
+     "ghost": 100,
+     "steel": 50,
+     "fire": 50,
+     "water": 50,
+     "grass": 200,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 50,
+     "dragon": 200,
+     "dark": 100,
+     "fairy": 100
+    },
+    "dragon": {
+     "normal": 100,
+     "fighting": 100,
+     "flying": 100,
+     "poison": 100,
+     "ground": 100,
+     "rock": 100,
+     "bug": 100,
+     "ghost": 100,
+     "steel": 50,
+     "fire": 100,
+     "water": 100,
+     "grass": 100,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 200,
+     "dark": 100,
+     "fairy": 0
+    },
+    "dark": {
+     "normal": 100,
+     "fighting": 50,
+     "flying": 100,
+     "poison": 100,
+     "ground": 100,
+     "rock": 100,
+     "bug": 100,
+     "ghost": 200,
+     "steel": 100,
+     "fire": 100,
+     "water": 100,
+     "grass": 100,
+     "electric": 100,
+     "psychic": 200,
+     "ice": 100,
+     "dragon": 100,
+     "dark": 50,
+     "fairy": 50
+    },
+    "fairy": {
+     "normal": 100,
+     "fighting": 200,
+     "flying": 100,
+     "poison": 50,
+     "ground": 100,
+     "rock": 100,
+     "bug": 100,
+     "ghost": 100,
+     "steel": 50,
+     "fire": 50,
+     "water": 100,
+     "grass": 100,
+     "electric": 100,
+     "psychic": 100,
+     "ice": 100,
+     "dragon": 200,
+     "dark": 200,
+     "fairy": 100
+    }
+   },
+   "questions": {
+    "single types | super-effective": {
+     "targets": 18,
+     "minimum": 7,
+     "n_optimal_sets": 10,
+     "optimal_sets": [
+      [
+       "fighting",
+       "flying",
+       "poison",
+       "ground",
+       "ghost",
+       "grass",
+       "ice"
+      ],
+      [
+       "fighting",
+       "flying",
+       "poison",
+       "ground",
+       "ghost",
+       "electric",
+       "ice"
+      ],
+      [
+       "fighting",
+       "flying",
+       "poison",
+       "ground",
+       "grass",
+       "ice",
+       "dark"
+      ],
+      [
+       "fighting",
+       "flying",
+       "poison",
+       "ground",
+       "electric",
+       "ice",
+       "dark"
+      ],
+      [
+       "fighting",
+       "flying",
+       "ground",
+       "ghost",
+       "steel",
+       "grass",
+       "ice"
+      ],
+      [
+       "fighting",
+       "flying",
+       "ground",
+       "ghost",
+       "steel",
+       "electric",
+       "ice"
+      ],
+      [
+       "fighting",
+       "flying",
+       "ground",
+       "steel",
+       "grass",
+       "ice",
+       "dark"
+      ],
+      [
+       "fighting",
+       "flying",
+       "ground",
+       "steel",
+       "electric",
+       "ice",
+       "dark"
+      ],
+      [
+       "fighting",
+       "poison",
+       "ground",
+       "rock",
+       "ghost",
+       "grass",
+       "fairy"
+      ],
+      [
+       "fighting",
+       "poison",
+       "ground",
+       "rock",
+       "grass",
+       "dark",
+       "fairy"
+      ]
+     ],
+     "cannot_be_hit": [],
+     "disjoint_witness": [
+      {
+       "typing": [
+        "normal"
+       ],
+       "hit_by": [
+        "fighting"
+       ]
+      },
+      {
+       "typing": [
+        "electric"
+       ],
+       "hit_by": [
+        "ground"
+       ]
+      },
+      {
+       "typing": [
+        "ghost"
+       ],
+       "hit_by": [
+        "dark",
+        "ghost"
+       ]
+      },
+      {
+       "typing": [
+        "water"
+       ],
+       "hit_by": [
+        "electric",
+        "grass"
+       ]
+      },
+      {
+       "typing": [
+        "fairy"
+       ],
+       "hit_by": [
+        "poison",
+        "steel"
+       ]
+      },
+      {
+       "typing": [
+        "bug"
+       ],
+       "hit_by": [
+        "fire",
+        "flying",
+        "rock"
+       ]
+      },
+      {
+       "typing": [
+        "dragon"
+       ],
+       "hit_by": [
+        "dragon",
+        "fairy",
+        "ice"
+       ]
+      }
+     ],
+     "witness_proves_minimum": true
+    },
+    "single types | at least neutral": {
+     "targets": 18,
+     "minimum": 2,
+     "n_optimal_sets": 60,
+     "optimal_sets": [
+      [
+       "normal",
+       "ground"
+      ],
+      [
+       "normal",
+       "ghost"
+      ],
+      [
+       "normal",
+       "water"
+      ],
+      [
+       "normal",
+       "electric"
+      ],
+      [
+       "normal",
+       "dark"
+      ],
+      [
+       "fighting",
+       "flying"
+      ],
+      [
+       "fighting",
+       "rock"
+      ],
+      [
+       "fighting",
+       "ghost"
+      ],
+      [
+       "fighting",
+       "steel"
+      ],
+      [
+       "fighting",
+       "fire"
+      ],
+      [
+       "fighting",
+       "water"
+      ],
+      [
+       "fighting",
+       "electric"
+      ],
+      [
+       "fighting",
+       "ice"
+      ],
+      [
+       "flying",
+       "ground"
+      ],
+      [
+       "flying",
+       "ghost"
+      ],
+      [
+       "flying",
+       "water"
+      ],
+      [
+       "flying",
+       "dark"
+      ],
+      [
+       "poison",
+       "ground"
+      ],
+      [
+       "poison",
+       "ghost"
+      ],
+      [
+       "poison",
+       "water"
+      ],
+      [
+       "poison",
+       "dark"
+      ],
+      [
+       "ground",
+       "rock"
+      ],
+      [
+       "ground",
+       "ghost"
+      ],
+      [
+       "ground",
+       "steel"
+      ],
+      [
+       "ground",
+       "fire"
+      ],
+      [
+       "ground",
+       "psychic"
+      ],
+      [
+       "ground",
+       "ice"
+      ],
+      [
+       "ground",
+       "dragon"
+      ],
+      [
+       "ground",
+       "dark"
+      ],
+      [
+       "ground",
+       "fairy"
+      ],
+      [
+       "rock",
+       "ghost"
+      ],
+      [
+       "rock",
+       "fire"
+      ],
+      [
+       "rock",
+       "water"
+      ],
+      [
+       "bug",
+       "ghost"
+      ],
+      [
+       "bug",
+       "water"
+      ],
+      [
+       "bug",
+       "electric"
+      ],
+      [
+       "ghost",
+       "steel"
+      ],
+      [
+       "ghost",
+       "fire"
+      ],
+      [
+       "ghost",
+       "water"
+      ],
+      [
+       "ghost",
+       "grass"
+      ],
+      [
+       "ghost",
+       "electric"
+      ],
+      [
+       "ghost",
+       "ice"
+      ],
+      [
+       "ghost",
+       "dragon"
+      ],
+      [
+       "ghost",
+       "fairy"
+      ],
+      [
+       "steel",
+       "dark"
+      ],
+      [
+       "fire",
+       "psychic"
+      ],
+      [
+       "fire",
+       "dragon"
+      ],
+      [
+       "fire",
+       "dark"
+      ],
+      [
+       "water",
+       "psychic"
+      ],
+      [
+       "water",
+       "dragon"
+      ],
+      [
+       "water",
+       "dark"
+      ],
+      [
+       "water",
+       "fairy"
+      ],
+      [
+       "grass",
+       "dark"
+      ],
+      [
+       "electric",
+       "psychic"
+      ],
+      [
+       "electric",
+       "ice"
+      ],
+      [
+       "electric",
+       "dragon"
+      ],
+      [
+       "electric",
+       "dark"
+      ],
+      [
+       "electric",
+       "fairy"
+      ],
+      [
+       "ice",
+       "dark"
+      ],
+      [
+       "dark",
+       "fairy"
+      ]
+     ],
+     "cannot_be_hit": []
+    },
+    "all single and dual typings | super-effective": {
+     "targets": 171,
+     "minimum": 10,
+     "n_optimal_sets": 9,
+     "optimal_sets": [
+      [
+       "fighting",
+       "flying",
+       "ground",
+       "rock",
+       "steel",
+       "fire",
+       "water",
+       "grass",
+       "dark",
+       "fairy"
+      ],
+      [
+       "fighting",
+       "flying",
+       "ground",
+       "rock",
+       "steel",
+       "fire",
+       "grass",
+       "ice",
+       "dark",
+       "fairy"
+      ],
+      [
+       "fighting",
+       "flying",
+       "ground",
+       "steel",
+       "fire",
+       "grass",
+       "electric",
+       "ice",
+       "dark",
+       "fairy"
+      ],
+      [
+       "fighting",
+       "poison",
+       "ground",
+       "rock",
+       "ghost",
+       "fire",
+       "water",
+       "grass",
+       "dark",
+       "fairy"
+      ],
+      [
+       "fighting",
+       "poison",
+       "ground",
+       "rock",
+       "ghost",
+       "fire",
+       "grass",
+       "ice",
+       "dark",
+       "fairy"
+      ],
+      [
+       "fighting",
+       "poison",
+       "ground",
+       "rock",
+       "steel",
+       "fire",
+       "water",
+       "grass",
+       "dark",
+       "fairy"
+      ],
+      [
+       "fighting",
+       "poison",
+       "ground",
+       "rock",
+       "steel",
+       "fire",
+       "grass",
+       "ice",
+       "dark",
+       "fairy"
+      ],
+      [
+       "fighting",
+       "ground",
+       "rock",
+       "bug",
+       "steel",
+       "fire",
+       "water",
+       "grass",
+       "dark",
+       "fairy"
+      ],
+      [
+       "fighting",
+       "ground",
+       "rock",
+       "bug",
+       "steel",
+       "fire",
+       "grass",
+       "ice",
+       "dark",
+       "fairy"
+      ]
+     ],
+     "cannot_be_hit": [],
+     "disjoint_witness": [
+      {
+       "typing": [
+        "normal"
+       ],
+       "hit_by": [
+        "fighting"
+       ]
+      },
+      {
+       "typing": [
+        "electric"
+       ],
+       "hit_by": [
+        "ground"
+       ]
+      },
+      {
+       "typing": [
+        "normal",
+        "ghost"
+       ],
+       "hit_by": [
+        "dark"
+       ]
+      },
+      {
+       "typing": [
+        "ground",
+        "water"
+       ],
+       "hit_by": [
+        "grass"
+       ]
+      },
+      {
+       "typing": [
+        "bug",
+        "steel"
+       ],
+       "hit_by": [
+        "fire"
+       ]
+      },
+      {
+       "typing": [
+        "ghost",
+        "dark"
+       ],
+       "hit_by": [
+        "fairy"
+       ]
+      },
+      {
+       "typing": [
+        "flying",
+        "ground"
+       ],
+       "hit_by": [
+        "ice",
+        "water"
+       ]
+      },
+      {
+       "typing": [
+        "flying",
+        "water"
+       ],
+       "hit_by": [
+        "electric",
+        "rock"
+       ]
+      },
+      {
+       "typing": [
+        "ghost",
+        "fairy"
+       ],
+       "hit_by": [
+        "ghost",
+        "steel"
+       ]
+      },
+      {
+       "typing": [
+        "water",
+        "grass"
+       ],
+       "hit_by": [
+        "bug",
+        "flying",
+        "poison"
+       ]
+      }
+     ],
+     "witness_proves_minimum": true
+    },
+    "all single and dual typings | at least neutral": {
+     "targets": 171,
+     "minimum": 3,
+     "n_optimal_sets": 97,
+     "optimal_sets": [
+      [
+       "normal",
+       "fighting",
+       "dark"
+      ],
+      [
+       "normal",
+       "ground",
+       "rock"
+      ],
+      [
+       "normal",
+       "ground",
+       "ghost"
+      ],
+      [
+       "normal",
+       "ground",
+       "ice"
+      ],
+      [
+       "normal",
+       "ground",
+       "dark"
+      ],
+      [
+       "normal",
+       "ghost",
+       "water"
+      ],
+      [
+       "normal",
+       "ghost",
+       "electric"
+      ],
+      [
+       "normal",
+       "water",
+       "dark"
+      ],
+      [
+       "normal",
+       "electric",
+       "dark"
+      ],
+      [
+       "fighting",
+       "flying",
+       "ghost"
+      ],
+      [
+       "fighting",
+       "flying",
+       "water"
+      ],
+      [
+       "fighting",
+       "ground",
+       "rock"
+      ],
+      [
+       "fighting",
+       "ground",
+       "ghost"
+      ],
+      [
+       "fighting",
+       "rock",
+       "ghost"
+      ],
+      [
+       "fighting",
+       "rock",
+       "fire"
+      ],
+      [
+       "fighting",
+       "rock",
+       "water"
+      ],
+      [
+       "fighting",
+       "ghost",
+       "steel"
+      ],
+      [
+       "fighting",
+       "ghost",
+       "fire"
+      ],
+      [
+       "fighting",
+       "ghost",
+       "water"
+      ],
+      [
+       "fighting",
+       "ghost",
+       "grass"
+      ],
+      [
+       "fighting",
+       "ghost",
+       "electric"
+      ],
+      [
+       "fighting",
+       "ghost",
+       "psychic"
+      ],
+      [
+       "fighting",
+       "ghost",
+       "ice"
+      ],
+      [
+       "fighting",
+       "ghost",
+       "dragon"
+      ],
+      [
+       "fighting",
+       "ghost",
+       "dark"
+      ],
+      [
+       "fighting",
+       "ghost",
+       "fairy"
+      ],
+      [
+       "fighting",
+       "steel",
+       "dark"
+      ],
+      [
+       "fighting",
+       "electric",
+       "ice"
+      ],
+      [
+       "fighting",
+       "psychic",
+       "dark"
+      ],
+      [
+       "flying",
+       "ground",
+       "rock"
+      ],
+      [
+       "flying",
+       "ground",
+       "ghost"
+      ],
+      [
+       "flying",
+       "ground",
+       "water"
+      ],
+      [
+       "flying",
+       "ground",
+       "electric"
+      ],
+      [
+       "flying",
+       "ground",
+       "ice"
+      ],
+      [
+       "flying",
+       "ground",
+       "dark"
+      ],
+      [
+       "flying",
+       "ghost",
+       "water"
+      ],
+      [
+       "flying",
+       "water",
+       "dark"
+      ],
+      [
+       "poison",
+       "ground",
+       "rock"
+      ],
+      [
+       "poison",
+       "ground",
+       "ghost"
+      ],
+      [
+       "poison",
+       "ground",
+       "water"
+      ],
+      [
+       "poison",
+       "ground",
+       "ice"
+      ],
+      [
+       "poison",
+       "ground",
+       "dark"
+      ],
+      [
+       "poison",
+       "ghost",
+       "water"
+      ],
+      [
+       "poison",
+       "fire",
+       "dragon"
+      ],
+      [
+       "poison",
+       "water",
+       "dark"
+      ],
+      [
+       "ground",
+       "rock",
+       "bug"
+      ],
+      [
+       "ground",
+       "rock",
+       "ghost"
+      ],
+      [
+       "ground",
+       "rock",
+       "steel"
+      ],
+      [
+       "ground",
+       "rock",
+       "fire"
+      ],
+      [
+       "ground",
+       "rock",
+       "psychic"
+      ],
+      [
+       "ground",
+       "rock",
+       "ice"
+      ],
+      [
+       "ground",
+       "rock",
+       "dragon"
+      ],
+      [
+       "ground",
+       "rock",
+       "fairy"
+      ],
+      [
+       "ground",
+       "bug",
+       "ice"
+      ],
+      [
+       "ground",
+       "ghost",
+       "steel"
+      ],
+      [
+       "ground",
+       "ghost",
+       "fire"
+      ],
+      [
+       "ground",
+       "ghost",
+       "ice"
+      ],
+      [
+       "ground",
+       "ghost",
+       "dragon"
+      ],
+      [
+       "ground",
+       "ghost",
+       "fairy"
+      ],
+      [
+       "ground",
+       "steel",
+       "electric"
+      ],
+      [
+       "ground",
+       "steel",
+       "dark"
+      ],
+      [
+       "ground",
+       "fire",
+       "electric"
+      ],
+      [
+       "ground",
+       "fire",
+       "psychic"
+      ],
+      [
+       "ground",
+       "fire",
+       "ice"
+      ],
+      [
+       "ground",
+       "fire",
+       "dragon"
+      ],
+      [
+       "ground",
+       "fire",
+       "dark"
+      ],
+      [
+       "ground",
+       "water",
+       "fairy"
+      ],
+      [
+       "ground",
+       "electric",
+       "ice"
+      ],
+      [
+       "ground",
+       "electric",
+       "fairy"
+      ],
+      [
+       "ground",
+       "psychic",
+       "ice"
+      ],
+      [
+       "ground",
+       "ice",
+       "dragon"
+      ],
+      [
+       "ground",
+       "ice",
+       "dark"
+      ],
+      [
+       "ground",
+       "ice",
+       "fairy"
+      ],
+      [
+       "ground",
+       "dark",
+       "fairy"
+      ],
+      [
+       "rock",
+       "ghost",
+       "fire"
+      ],
+      [
+       "rock",
+       "ghost",
+       "water"
+      ],
+      [
+       "rock",
+       "fire",
+       "psychic"
+      ],
+      [
+       "rock",
+       "fire",
+       "dragon"
+      ],
+      [
+       "rock",
+       "fire",
+       "fairy"
+      ],
+      [
+       "bug",
+       "ghost",
+       "water"
+      ],
+      [
+       "bug",
+       "ghost",
+       "electric"
+      ],
+      [
+       "bug",
+       "fire",
+       "psychic"
+      ],
+      [
+       "ghost",
+       "fire",
+       "dragon"
+      ],
+      [
+       "ghost",
+       "water",
+       "dragon"
+      ],
+      [
+       "ghost",
+       "water",
+       "fairy"
+      ],
+      [
+       "ghost",
+       "electric",
+       "ice"
+      ],
+      [
+       "ghost",
+       "electric",
+       "dragon"
+      ],
+      [
+       "ghost",
+       "electric",
+       "fairy"
+      ],
+      [
+       "ghost",
+       "dark",
+       "fairy"
+      ],
+      [
+       "steel",
+       "fire",
+       "dragon"
+      ],
+      [
+       "steel",
+       "dark",
+       "fairy"
+      ],
+      [
+       "fire",
+       "psychic",
+       "dragon"
+      ],
+      [
+       "water",
+       "grass",
+       "ice"
+      ],
+      [
+       "water",
+       "electric",
+       "ice"
+      ],
+      [
+       "water",
+       "dark",
+       "fairy"
+      ],
+      [
+       "electric",
+       "ice",
+       "dark"
+      ],
+      [
+       "electric",
+       "dark",
+       "fairy"
+      ]
+     ],
+     "cannot_be_hit": []
+    },
+    "typings that exist among Pokémon | super-effective": {
+     "targets": 162,
+     "minimum": 10,
+     "n_optimal_sets": 9,
+     "optimal_sets": [
+      [
+       "fighting",
+       "flying",
+       "ground",
+       "rock",
+       "steel",
+       "fire",
+       "water",
+       "grass",
+       "dark",
+       "fairy"
+      ],
+      [
+       "fighting",
+       "flying",
+       "ground",
+       "rock",
+       "steel",
+       "fire",
+       "grass",
+       "ice",
+       "dark",
+       "fairy"
+      ],
+      [
+       "fighting",
+       "flying",
+       "ground",
+       "steel",
+       "fire",
+       "grass",
+       "electric",
+       "ice",
+       "dark",
+       "fairy"
+      ],
+      [
+       "fighting",
+       "poison",
+       "ground",
+       "rock",
+       "ghost",
+       "fire",
+       "water",
+       "grass",
+       "dark",
+       "fairy"
+      ],
+      [
+       "fighting",
+       "poison",
+       "ground",
+       "rock",
+       "ghost",
+       "fire",
+       "grass",
+       "ice",
+       "dark",
+       "fairy"
+      ],
+      [
+       "fighting",
+       "poison",
+       "ground",
+       "rock",
+       "steel",
+       "fire",
+       "water",
+       "grass",
+       "dark",
+       "fairy"
+      ],
+      [
+       "fighting",
+       "poison",
+       "ground",
+       "rock",
+       "steel",
+       "fire",
+       "grass",
+       "ice",
+       "dark",
+       "fairy"
+      ],
+      [
+       "fighting",
+       "ground",
+       "rock",
+       "bug",
+       "steel",
+       "fire",
+       "water",
+       "grass",
+       "dark",
+       "fairy"
+      ],
+      [
+       "fighting",
+       "ground",
+       "rock",
+       "bug",
+       "steel",
+       "fire",
+       "grass",
+       "ice",
+       "dark",
+       "fairy"
+      ]
+     ],
+     "cannot_be_hit": [],
+     "disjoint_witness": [
+      {
+       "typing": [
+        "normal"
+       ],
+       "hit_by": [
+        "fighting"
+       ]
+      },
+      {
+       "typing": [
+        "normal",
+        "ghost"
+       ],
+       "hit_by": [
+        "dark"
+       ]
+      },
+      {
+       "typing": [
+        "poison",
+        "dark"
+       ],
+       "hit_by": [
+        "ground"
+       ]
+      },
+      {
+       "typing": [
+        "ground",
+        "water"
+       ],
+       "hit_by": [
+        "grass"
+       ]
+      },
+      {
+       "typing": [
+        "bug",
+        "steel"
+       ],
+       "hit_by": [
+        "fire"
+       ]
+      },
+      {
+       "typing": [
+        "ghost",
+        "dark"
+       ],
+       "hit_by": [
+        "fairy"
+       ]
+      },
+      {
+       "typing": [
+        "flying",
+        "ground"
+       ],
+       "hit_by": [
+        "ice",
+        "water"
+       ]
+      },
+      {
+       "typing": [
+        "flying",
+        "water"
+       ],
+       "hit_by": [
+        "electric",
+        "rock"
+       ]
+      },
+      {
+       "typing": [
+        "ghost",
+        "fairy"
+       ],
+       "hit_by": [
+        "ghost",
+        "steel"
+       ]
+      },
+      {
+       "typing": [
+        "water",
+        "grass"
+       ],
+       "hit_by": [
+        "bug",
+        "flying",
+        "poison"
+       ]
+      }
+     ],
+     "witness_proves_minimum": true
+    },
+    "typings that exist among Pokémon | at least neutral": {
+     "targets": 162,
+     "minimum": 3,
+     "n_optimal_sets": 107,
+     "optimal_sets": [
+      [
+       "normal",
+       "fighting",
+       "dark"
+      ],
+      [
+       "normal",
+       "ground",
+       "rock"
+      ],
+      [
+       "normal",
+       "ground",
+       "ghost"
+      ],
+      [
+       "normal",
+       "ground",
+       "ice"
+      ],
+      [
+       "normal",
+       "ground",
+       "dark"
+      ],
+      [
+       "normal",
+       "ghost",
+       "water"
+      ],
+      [
+       "normal",
+       "ghost",
+       "electric"
+      ],
+      [
+       "normal",
+       "ghost",
+       "fairy"
+      ],
+      [
+       "normal",
+       "water",
+       "dark"
+      ],
+      [
+       "normal",
+       "electric",
+       "dark"
+      ],
+      [
+       "fighting",
+       "flying",
+       "ghost"
+      ],
+      [
+       "fighting",
+       "flying",
+       "fire"
+      ],
+      [
+       "fighting",
+       "flying",
+       "water"
+      ],
+      [
+       "fighting",
+       "ground",
+       "rock"
+      ],
+      [
+       "fighting",
+       "ground",
+       "ghost"
+      ],
+      [
+       "fighting",
+       "rock",
+       "ghost"
+      ],
+      [
+       "fighting",
+       "rock",
+       "fire"
+      ],
+      [
+       "fighting",
+       "rock",
+       "water"
+      ],
+      [
+       "fighting",
+       "ghost",
+       "steel"
+      ],
+      [
+       "fighting",
+       "ghost",
+       "fire"
+      ],
+      [
+       "fighting",
+       "ghost",
+       "water"
+      ],
+      [
+       "fighting",
+       "ghost",
+       "grass"
+      ],
+      [
+       "fighting",
+       "ghost",
+       "electric"
+      ],
+      [
+       "fighting",
+       "ghost",
+       "psychic"
+      ],
+      [
+       "fighting",
+       "ghost",
+       "ice"
+      ],
+      [
+       "fighting",
+       "ghost",
+       "dragon"
+      ],
+      [
+       "fighting",
+       "ghost",
+       "dark"
+      ],
+      [
+       "fighting",
+       "ghost",
+       "fairy"
+      ],
+      [
+       "fighting",
+       "steel",
+       "dark"
+      ],
+      [
+       "fighting",
+       "electric",
+       "ice"
+      ],
+      [
+       "fighting",
+       "psychic",
+       "dark"
+      ],
+      [
+       "flying",
+       "ground",
+       "rock"
+      ],
+      [
+       "flying",
+       "ground",
+       "ghost"
+      ],
+      [
+       "flying",
+       "ground",
+       "water"
+      ],
+      [
+       "flying",
+       "ground",
+       "electric"
+      ],
+      [
+       "flying",
+       "ground",
+       "ice"
+      ],
+      [
+       "flying",
+       "ground",
+       "dark"
+      ],
+      [
+       "flying",
+       "bug",
+       "ghost"
+      ],
+      [
+       "flying",
+       "ghost",
+       "water"
+      ],
+      [
+       "flying",
+       "ghost",
+       "fairy"
+      ],
+      [
+       "flying",
+       "water",
+       "dark"
+      ],
+      [
+       "poison",
+       "ground",
+       "rock"
+      ],
+      [
+       "poison",
+       "ground",
+       "ghost"
+      ],
+      [
+       "poison",
+       "ground",
+       "water"
+      ],
+      [
+       "poison",
+       "ground",
+       "ice"
+      ],
+      [
+       "poison",
+       "ground",
+       "dark"
+      ],
+      [
+       "poison",
+       "ghost",
+       "water"
+      ],
+      [
+       "poison",
+       "fire",
+       "dragon"
+      ],
+      [
+       "poison",
+       "water",
+       "dark"
+      ],
+      [
+       "ground",
+       "rock",
+       "bug"
+      ],
+      [
+       "ground",
+       "rock",
+       "ghost"
+      ],
+      [
+       "ground",
+       "rock",
+       "steel"
+      ],
+      [
+       "ground",
+       "rock",
+       "fire"
+      ],
+      [
+       "ground",
+       "rock",
+       "psychic"
+      ],
+      [
+       "ground",
+       "rock",
+       "ice"
+      ],
+      [
+       "ground",
+       "rock",
+       "dragon"
+      ],
+      [
+       "ground",
+       "rock",
+       "fairy"
+      ],
+      [
+       "ground",
+       "bug",
+       "ice"
+      ],
+      [
+       "ground",
+       "ghost",
+       "steel"
+      ],
+      [
+       "ground",
+       "ghost",
+       "fire"
+      ],
+      [
+       "ground",
+       "ghost",
+       "ice"
+      ],
+      [
+       "ground",
+       "ghost",
+       "dragon"
+      ],
+      [
+       "ground",
+       "ghost",
+       "fairy"
+      ],
+      [
+       "ground",
+       "steel",
+       "electric"
+      ],
+      [
+       "ground",
+       "steel",
+       "dark"
+      ],
+      [
+       "ground",
+       "fire",
+       "electric"
+      ],
+      [
+       "ground",
+       "fire",
+       "psychic"
+      ],
+      [
+       "ground",
+       "fire",
+       "ice"
+      ],
+      [
+       "ground",
+       "fire",
+       "dragon"
+      ],
+      [
+       "ground",
+       "fire",
+       "dark"
+      ],
+      [
+       "ground",
+       "water",
+       "fairy"
+      ],
+      [
+       "ground",
+       "electric",
+       "ice"
+      ],
+      [
+       "ground",
+       "electric",
+       "fairy"
+      ],
+      [
+       "ground",
+       "psychic",
+       "ice"
+      ],
+      [
+       "ground",
+       "ice",
+       "dragon"
+      ],
+      [
+       "ground",
+       "ice",
+       "dark"
+      ],
+      [
+       "ground",
+       "ice",
+       "fairy"
+      ],
+      [
+       "ground",
+       "dark",
+       "fairy"
+      ],
+      [
+       "rock",
+       "ghost",
+       "fire"
+      ],
+      [
+       "rock",
+       "ghost",
+       "water"
+      ],
+      [
+       "rock",
+       "ghost",
+       "fairy"
+      ],
+      [
+       "rock",
+       "fire",
+       "psychic"
+      ],
+      [
+       "rock",
+       "fire",
+       "dragon"
+      ],
+      [
+       "rock",
+       "fire",
+       "fairy"
+      ],
+      [
+       "bug",
+       "ghost",
+       "water"
+      ],
+      [
+       "bug",
+       "ghost",
+       "electric"
+      ],
+      [
+       "bug",
+       "ghost",
+       "psychic"
+      ],
+      [
+       "bug",
+       "fire",
+       "psychic"
+      ],
+      [
+       "ghost",
+       "fire",
+       "dragon"
+      ],
+      [
+       "ghost",
+       "water",
+       "dragon"
+      ],
+      [
+       "ghost",
+       "water",
+       "fairy"
+      ],
+      [
+       "ghost",
+       "electric",
+       "ice"
+      ],
+      [
+       "ghost",
+       "electric",
+       "dragon"
+      ],
+      [
+       "ghost",
+       "electric",
+       "fairy"
+      ],
+      [
+       "ghost",
+       "psychic",
+       "fairy"
+      ],
+      [
+       "ghost",
+       "dragon",
+       "fairy"
+      ],
+      [
+       "ghost",
+       "dark",
+       "fairy"
+      ],
+      [
+       "steel",
+       "fire",
+       "dragon"
+      ],
+      [
+       "steel",
+       "dark",
+       "fairy"
+      ],
+      [
+       "fire",
+       "psychic",
+       "dragon"
+      ],
+      [
+       "fire",
+       "dragon",
+       "fairy"
+      ],
+      [
+       "fire",
+       "dark",
+       "fairy"
+      ],
+      [
+       "water",
+       "grass",
+       "ice"
+      ],
+      [
+       "water",
+       "electric",
+       "ice"
+      ],
+      [
+       "water",
+       "dark",
+       "fairy"
+      ],
+      [
+       "electric",
+       "ice",
+       "dark"
+      ],
+      [
+       "electric",
+       "dark",
+       "fairy"
+      ]
+     ],
+     "cannot_be_hit": []
+    }
+   },
+   "best_k": {
+    "all single and dual typings": {
+     "1": {
+      "hit": 65,
+      "of": 171,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "ground"
+       ]
+      ]
+     },
+     "2": {
+      "hit": 109,
+      "of": 171,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "ground",
+        "ice"
+       ]
+      ]
+     },
+     "3": {
+      "hit": 134,
+      "of": 171,
+      "n_best_sets": 2,
+      "best_sets": [
+       [
+        "ground",
+        "rock",
+        "ice"
+       ],
+       [
+        "ground",
+        "rock",
+        "fairy"
+       ]
+      ]
+     },
+     "4": {
+      "hit": 150,
+      "of": 171,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "ground",
+        "rock",
+        "ice",
+        "fairy"
+       ]
+      ]
+     },
+     "5": {
+      "hit": 158,
+      "of": 171,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "ground",
+        "rock",
+        "fire",
+        "grass",
+        "fairy"
+       ]
+      ]
+     },
+     "6": {
+      "hit": 163,
+      "of": 171,
+      "n_best_sets": 3,
+      "best_sets": [
+       [
+        "ground",
+        "rock",
+        "ghost",
+        "fire",
+        "grass",
+        "fairy"
+       ],
+       [
+        "ground",
+        "rock",
+        "steel",
+        "fire",
+        "grass",
+        "fairy"
+       ],
+       [
+        "ground",
+        "rock",
+        "fire",
+        "grass",
+        "dark",
+        "fairy"
+       ]
+      ]
+     }
+    },
+    "typings that exist among Pokémon": {
+     "1": {
+      "hit": 60,
+      "of": 162,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "ground"
+       ]
+      ]
+     },
+     "2": {
+      "hit": 102,
+      "of": 162,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "ground",
+        "ice"
+       ]
+      ]
+     },
+     "3": {
+      "hit": 126,
+      "of": 162,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "ground",
+        "rock",
+        "fairy"
+       ]
+      ]
+     },
+     "4": {
+      "hit": 141,
+      "of": 162,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "ground",
+        "rock",
+        "ice",
+        "fairy"
+       ]
+      ]
+     },
+     "5": {
+      "hit": 149,
+      "of": 162,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "ground",
+        "rock",
+        "fire",
+        "grass",
+        "fairy"
+       ]
+      ]
+     },
+     "6": {
+      "hit": 154,
+      "of": 162,
+      "n_best_sets": 3,
+      "best_sets": [
+       [
+        "ground",
+        "rock",
+        "ghost",
+        "fire",
+        "grass",
+        "fairy"
+       ],
+       [
+        "ground",
+        "rock",
+        "steel",
+        "fire",
+        "grass",
+        "fairy"
+       ],
+       [
+        "ground",
+        "rock",
+        "fire",
+        "grass",
+        "dark",
+        "fairy"
+       ]
+      ]
+     }
+    },
+    "Pokémon (each form counted once)": {
+     "1": {
+      "hit": 386,
+      "of": 1351,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "ice"
+       ]
+      ]
+     },
+     "2": {
+      "hit": 738,
+      "of": 1351,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "ground",
+        "ice"
+       ]
+      ]
+     },
+     "3": {
+      "hit": 920,
+      "of": 1351,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "fighting",
+        "ground",
+        "ice"
+       ]
+      ]
+     },
+     "4": {
+      "hit": 1076,
+      "of": 1351,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "fighting",
+        "flying",
+        "ground",
+        "electric"
+       ]
+      ]
+     },
+     "5": {
+      "hit": 1190,
+      "of": 1351,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "fighting",
+        "flying",
+        "ground",
+        "ghost",
+        "electric"
+       ]
+      ]
+     },
+     "6": {
+      "hit": 1259,
+      "of": 1351,
+      "n_best_sets": 1,
+      "best_sets": [
+       [
+        "fighting",
+        "flying",
+        "ground",
+        "ghost",
+        "electric",
+        "ice"
+       ]
+      ]
+     }
+    }
+   },
+   "existing_typings": [
+    {
+     "types": [
+      "normal"
+     ],
+     "pokemon": 86
+    },
+    {
+     "types": [
+      "normal",
+      "fighting"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "normal",
+      "flying"
+     ],
+     "pokemon": 31
+    },
+    {
+     "types": [
+      "normal",
+      "poison"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "normal",
+      "ground"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "normal",
+      "ghost"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "normal",
+      "fire"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "normal",
+      "water"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "normal",
+      "grass"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "normal",
+      "electric"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "normal",
+      "psychic"
+     ],
+     "pokemon": 7
+    },
+    {
+     "types": [
+      "normal",
+      "dragon"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "normal",
+      "dark"
+     ],
+     "pokemon": 6
+    },
+    {
+     "types": [
+      "normal",
+      "fairy"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "fighting"
+     ],
+     "pokemon": 32
+    },
+    {
+     "types": [
+      "fighting",
+      "flying"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "fighting",
+      "poison"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "fighting",
+      "ground"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "fighting",
+      "rock"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "fighting",
+      "bug"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "fighting",
+      "ghost"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "fighting",
+      "steel"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "fighting",
+      "fire"
+     ],
+     "pokemon": 9
+    },
+    {
+     "types": [
+      "fighting",
+      "water"
+     ],
+     "pokemon": 7
+    },
+    {
+     "types": [
+      "fighting",
+      "grass"
+     ],
+     "pokemon": 6
+    },
+    {
+     "types": [
+      "fighting",
+      "electric"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "fighting",
+      "psychic"
+     ],
+     "pokemon": 6
+    },
+    {
+     "types": [
+      "fighting",
+      "ice"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "fighting",
+      "dragon"
+     ],
+     "pokemon": 8
+    },
+    {
+     "types": [
+      "fighting",
+      "dark"
+     ],
+     "pokemon": 6
+    },
+    {
+     "types": [
+      "fighting",
+      "fairy"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "flying"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "flying",
+      "poison"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "flying",
+      "ground"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "flying",
+      "rock"
+     ],
+     "pokemon": 18
+    },
+    {
+     "types": [
+      "flying",
+      "bug"
+     ],
+     "pokemon": 15
+    },
+    {
+     "types": [
+      "flying",
+      "ghost"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "flying",
+      "steel"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "flying",
+      "fire"
+     ],
+     "pokemon": 8
+    },
+    {
+     "types": [
+      "flying",
+      "water"
+     ],
+     "pokemon": 10
+    },
+    {
+     "types": [
+      "flying",
+      "grass"
+     ],
+     "pokemon": 7
+    },
+    {
+     "types": [
+      "flying",
+      "electric"
+     ],
+     "pokemon": 8
+    },
+    {
+     "types": [
+      "flying",
+      "psychic"
+     ],
+     "pokemon": 9
+    },
+    {
+     "types": [
+      "flying",
+      "ice"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "flying",
+      "dragon"
+     ],
+     "pokemon": 9
+    },
+    {
+     "types": [
+      "flying",
+      "dark"
+     ],
+     "pokemon": 8
+    },
+    {
+     "types": [
+      "flying",
+      "fairy"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "poison"
+     ],
+     "pokemon": 17
+    },
+    {
+     "types": [
+      "poison",
+      "ground"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "poison",
+      "rock"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "poison",
+      "bug"
+     ],
+     "pokemon": 14
+    },
+    {
+     "types": [
+      "poison",
+      "ghost"
+     ],
+     "pokemon": 6
+    },
+    {
+     "types": [
+      "poison",
+      "steel"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "poison",
+      "fire"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "poison",
+      "water"
+     ],
+     "pokemon": 6
+    },
+    {
+     "types": [
+      "poison",
+      "grass"
+     ],
+     "pokemon": 17
+    },
+    {
+     "types": [
+      "poison",
+      "electric"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "poison",
+      "psychic"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "poison",
+      "dragon"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "poison",
+      "dark"
+     ],
+     "pokemon": 7
+    },
+    {
+     "types": [
+      "poison",
+      "fairy"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "ground"
+     ],
+     "pokemon": 18
+    },
+    {
+     "types": [
+      "ground",
+      "rock"
+     ],
+     "pokemon": 9
+    },
+    {
+     "types": [
+      "ground",
+      "bug"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "ground",
+      "ghost"
+     ],
+     "pokemon": 7
+    },
+    {
+     "types": [
+      "ground",
+      "steel"
+     ],
+     "pokemon": 8
+    },
+    {
+     "types": [
+      "ground",
+      "fire"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "ground",
+      "water"
+     ],
+     "pokemon": 10
+    },
+    {
+     "types": [
+      "ground",
+      "grass"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "ground",
+      "electric"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "ground",
+      "psychic"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "ground",
+      "ice"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "ground",
+      "dragon"
+     ],
+     "pokemon": 12
+    },
+    {
+     "types": [
+      "ground",
+      "dark"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "rock"
+     ],
+     "pokemon": 20
+    },
+    {
+     "types": [
+      "rock",
+      "bug"
+     ],
+     "pokemon": 6
+    },
+    {
+     "types": [
+      "rock",
+      "steel"
+     ],
+     "pokemon": 7
+    },
+    {
+     "types": [
+      "rock",
+      "fire"
+     ],
+     "pokemon": 6
+    },
+    {
+     "types": [
+      "rock",
+      "water"
+     ],
+     "pokemon": 12
+    },
+    {
+     "types": [
+      "rock",
+      "grass"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "rock",
+      "electric"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "rock",
+      "psychic"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "rock",
+      "ice"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "rock",
+      "dragon"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "rock",
+      "dark"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "rock",
+      "fairy"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "bug"
+     ],
+     "pokemon": 23
+    },
+    {
+     "types": [
+      "bug",
+      "ghost"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "bug",
+      "steel"
+     ],
+     "pokemon": 8
+    },
+    {
+     "types": [
+      "bug",
+      "fire"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "bug",
+      "water"
+     ],
+     "pokemon": 6
+    },
+    {
+     "types": [
+      "bug",
+      "grass"
+     ],
+     "pokemon": 6
+    },
+    {
+     "types": [
+      "bug",
+      "electric"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "bug",
+      "psychic"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "bug",
+      "ice"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "bug",
+      "dark"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "bug",
+      "fairy"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "ghost"
+     ],
+     "pokemon": 19
+    },
+    {
+     "types": [
+      "ghost",
+      "steel"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "ghost",
+      "fire"
+     ],
+     "pokemon": 10
+    },
+    {
+     "types": [
+      "ghost",
+      "water"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "ghost",
+      "grass"
+     ],
+     "pokemon": 16
+    },
+    {
+     "types": [
+      "ghost",
+      "electric"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "ghost",
+      "psychic"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "ghost",
+      "ice"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "ghost",
+      "dragon"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "ghost",
+      "dark"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "ghost",
+      "fairy"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "steel"
+     ],
+     "pokemon": 14
+    },
+    {
+     "types": [
+      "steel",
+      "fire"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "steel",
+      "water"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "steel",
+      "grass"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "steel",
+      "electric"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "steel",
+      "psychic"
+     ],
+     "pokemon": 11
+    },
+    {
+     "types": [
+      "steel",
+      "ice"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "steel",
+      "dragon"
+     ],
+     "pokemon": 7
+    },
+    {
+     "types": [
+      "steel",
+      "dark"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "steel",
+      "fairy"
+     ],
+     "pokemon": 11
+    },
+    {
+     "types": [
+      "fire"
+     ],
+     "pokemon": 38
+    },
+    {
+     "types": [
+      "fire",
+      "water"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "fire",
+      "grass"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "fire",
+      "electric"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "fire",
+      "psychic"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "fire",
+      "ice"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "fire",
+      "dragon"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "fire",
+      "dark"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "water"
+     ],
+     "pokemon": 84
+    },
+    {
+     "types": [
+      "water",
+      "grass"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "water",
+      "electric"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "water",
+      "psychic"
+     ],
+     "pokemon": 8
+    },
+    {
+     "types": [
+      "water",
+      "ice"
+     ],
+     "pokemon": 9
+    },
+    {
+     "types": [
+      "water",
+      "dragon"
+     ],
+     "pokemon": 12
+    },
+    {
+     "types": [
+      "water",
+      "dark"
+     ],
+     "pokemon": 10
+    },
+    {
+     "types": [
+      "water",
+      "fairy"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "grass"
+     ],
+     "pokemon": 49
+    },
+    {
+     "types": [
+      "grass",
+      "electric"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "grass",
+      "psychic"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "grass",
+      "ice"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "grass",
+      "dragon"
+     ],
+     "pokemon": 9
+    },
+    {
+     "types": [
+      "grass",
+      "dark"
+     ],
+     "pokemon": 8
+    },
+    {
+     "types": [
+      "grass",
+      "fairy"
+     ],
+     "pokemon": 6
+    },
+    {
+     "types": [
+      "electric"
+     ],
+     "pokemon": 56
+    },
+    {
+     "types": [
+      "electric",
+      "psychic"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "electric",
+      "ice"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "electric",
+      "dragon"
+     ],
+     "pokemon": 9
+    },
+    {
+     "types": [
+      "electric",
+      "dark"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "electric",
+      "fairy"
+     ],
+     "pokemon": 2
+    },
+    {
+     "types": [
+      "psychic"
+     ],
+     "pokemon": 49
+    },
+    {
+     "types": [
+      "psychic",
+      "ice"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "psychic",
+      "dragon"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "psychic",
+      "dark"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "psychic",
+      "fairy"
+     ],
+     "pokemon": 11
+    },
+    {
+     "types": [
+      "ice"
+     ],
+     "pokemon": 22
+    },
+    {
+     "types": [
+      "ice",
+      "dragon"
+     ],
+     "pokemon": 7
+    },
+    {
+     "types": [
+      "ice",
+      "dark"
+     ],
+     "pokemon": 3
+    },
+    {
+     "types": [
+      "ice",
+      "fairy"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "dragon"
+     ],
+     "pokemon": 14
+    },
+    {
+     "types": [
+      "dragon",
+      "dark"
+     ],
+     "pokemon": 5
+    },
+    {
+     "types": [
+      "dragon",
+      "fairy"
+     ],
+     "pokemon": 1
+    },
+    {
+     "types": [
+      "dark"
+     ],
+     "pokemon": 17
+    },
+    {
+     "types": [
+      "dark",
+      "fairy"
+     ],
+     "pokemon": 4
+    },
+    {
+     "types": [
+      "fairy"
+     ],
+     "pokemon": 24
+    }
+   ]
+  }
+ },
+ "with_freeze_dry": {
+  "single types | super-effective": {
+   "targets": 18,
+   "minimum": 6,
+   "n_optimal_sets": 4,
+   "optimal_sets": [
+    [
+     "fighting",
+     "flying",
+     "poison",
+     "ground",
+     "ghost",
+     "freeze-dry (ice move, super-effective on water)"
+    ],
+    [
+     "fighting",
+     "flying",
+     "poison",
+     "ground",
+     "dark",
+     "freeze-dry (ice move, super-effective on water)"
+    ],
+    [
+     "fighting",
+     "flying",
+     "ground",
+     "ghost",
+     "steel",
+     "freeze-dry (ice move, super-effective on water)"
+    ],
+    [
+     "fighting",
+     "flying",
+     "ground",
+     "steel",
+     "dark",
+     "freeze-dry (ice move, super-effective on water)"
+    ]
+   ],
+   "cannot_be_hit": []
+  },
+  "all single and dual typings | super-effective": {
+   "targets": 171,
+   "minimum": 8,
+   "n_optimal_sets": 1,
+   "optimal_sets": [
+    [
+     "fighting",
+     "ground",
+     "rock",
+     "steel",
+     "fire",
+     "dark",
+     "fairy",
+     "freeze-dry (ice move, super-effective on water)"
+    ]
+   ],
+   "cannot_be_hit": []
+  },
+  "typings that exist among Pokémon | super-effective": {
+   "targets": 162,
+   "minimum": 8,
+   "n_optimal_sets": 1,
+   "optimal_sets": [
+    [
+     "fighting",
+     "ground",
+     "rock",
+     "steel",
+     "fire",
+     "dark",
+     "fairy",
+     "freeze-dry (ice move, super-effective on water)"
+    ]
+   ],
+   "cannot_be_hit": []
+  }
+ }
+}

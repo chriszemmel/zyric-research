@@ -1,0 +1,7881 @@
+{
+ "corpora": {
+  "de": {
+   "News (10kGNAD, Austrian newspaper articles)": {
+    "characters": 26616044,
+    "words": 3702055
+   },
+   "Parliament (Europarl sample)": {
+    "characters": 3617261,
+    "words": 487579
+   },
+   "Tweets (GermEval 2018)": {
+    "characters": 608965,
+    "words": 90424
+   },
+   "Fiction (Kafka, Die Verwandlung, 1915)": {
+    "characters": 121426,
+    "words": 19242
+   },
+   "Legal (Universal Declaration of Human Rights)": {
+    "characters": 11936,
+    "words": 1610
+   }
+  },
+  "en": {
+   "Mixed prose (Brown corpus, 500 texts)": {
+    "characters": 6127073,
+    "words": 1023444
+   },
+   "Parliament (Europarl sample)": {
+    "characters": 3059826,
+    "words": 499978
+   },
+   "Web and chat (NLTK webtext)": {
+    "characters": 1709975,
+    "words": 306843
+   },
+   "Fiction (Austen, Emma, 1815)": {
+    "characters": 880781,
+    "words": 161975
+   },
+   "Legal (Universal Declaration of Human Rights)": {
+    "characters": 10637,
+    "words": 1723
+   }
+  }
+ },
+ "tables": {
+  "de_safe": [
+   {
+    "n": 25,
+    "optimal_weight": 313129080025,
+    "greedy_weight": 284607320029,
+    "optimal_saving_rate": 0.05347497392940046,
+    "greedy_saving_rate": 0.04934719381364223,
+    "optimal_net_rate": 0.05259810667558963,
+    "greedy_net_rate": 0.04780714131697278,
+    "real_text": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "characters": 26616044,
+      "words": 3702055,
+      "shortcut_uses": 809416,
+      "saved_keystrokes": 1108906,
+      "saving_share_of_all_keystrokes": 0.04166306608149581,
+      "misfires": 1059,
+      "misfires_per_10k_words": 2.860573384241995,
+      "misfires_in_capitals": 730,
+      "net_saving_share_if_misfire_costs_10": 0.04126518576539774,
+      "worst_misfires": [
+       [
+        "em",
+        "einem",
+        344
+       ],
+       [
+        "it",
+        "ist",
+        298
+       ],
+       [
+        "en",
+        "ein",
+        89
+       ],
+       [
+        "ac",
+        "auch",
+        88
+       ],
+       [
+        "di",
+        "die",
+        75
+       ],
+       [
+        "dr",
+        "der",
+        56
+       ],
+       [
+        "ei",
+        "einen",
+        29
+       ],
+       [
+        "sd",
+        "sind",
+        25
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3617261,
+      "words": 487579,
+      "shortcut_uses": 124587,
+      "saved_keystrokes": 166873,
+      "saving_share_of_all_keystrokes": 0.04613241897667876,
+      "misfires": 18,
+      "misfires_per_10k_words": 0.3691709446058998,
+      "misfires_in_capitals": 13,
+      "net_saving_share_if_misfire_costs_10": 0.046082657568806897,
+      "worst_misfires": [
+       [
+        "en",
+        "ein",
+        12
+       ],
+       [
+        "it",
+        "ist",
+        4
+       ],
+       [
+        "di",
+        "die",
+        1
+       ],
+       [
+        "dr",
+        "der",
+        1
+       ]
+      ]
+     },
+     "Tweets (GermEval 2018)": {
+      "characters": 608965,
+      "words": 90424,
+      "shortcut_uses": 19929,
+      "saved_keystrokes": 28520,
+      "saving_share_of_all_keystrokes": 0.04683356186316127,
+      "misfires": 31,
+      "misfires_per_10k_words": 3.4282933734406793,
+      "misfires_in_capitals": 5,
+      "net_saving_share_if_misfire_costs_10": 0.046324501408126904,
+      "worst_misfires": [
+       [
+        "dr",
+        "der",
+        18
+       ],
+       [
+        "en",
+        "ein",
+        8
+       ],
+       [
+        "em",
+        "einem",
+        2
+       ],
+       [
+        "ei",
+        "einen",
+        1
+       ],
+       [
+        "nt",
+        "nicht",
+        1
+       ],
+       [
+        "dn",
+        "den",
+        1
+       ]
+      ]
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "characters": 121426,
+      "words": 19242,
+      "shortcut_uses": 4179,
+      "saved_keystrokes": 5968,
+      "saving_share_of_all_keystrokes": 0.04914927610231746,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.04914927610231746,
+      "worst_misfires": []
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 11936,
+      "words": 1610,
+      "shortcut_uses": 403,
+      "saved_keystrokes": 529,
+      "saving_share_of_all_keystrokes": 0.04431970509383378,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.04431970509383378,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "saving_share_of_all_keystrokes": 0.03781516141166583,
+      "misfires_per_10k_words": 4.4785936459614994,
+      "net_saving_share_if_misfire_costs_10": 0.03719222886767094
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.04087927301900526,
+      "misfires_per_10k_words": 1.497193275346149,
+      "net_saving_share_if_misfire_costs_10": 0.040677462864858245
+     },
+     "Tweets (GermEval 2018)": {
+      "saving_share_of_all_keystrokes": 0.04092517632376245,
+      "misfires_per_10k_words": 7.851897726267363,
+      "net_saving_share_if_misfire_costs_10": 0.03975926366868375
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "saving_share_of_all_keystrokes": 0.048531615963632174,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.048531615963632174
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.035439008042895445,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.035439008042895445
+     }
+    }
+   },
+   {
+    "n": 50,
+    "optimal_weight": 440798030048,
+    "greedy_weight": 416979930054,
+    "optimal_saving_rate": 0.0751994096954239,
+    "greedy_saving_rate": 0.07208492005650531,
+    "optimal_net_rate": 0.074043400262696,
+    "greedy_net_rate": 0.0700425359398747,
+    "real_text": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "characters": 26616044,
+      "words": 3702055,
+      "shortcut_uses": 1023855,
+      "saved_keystrokes": 1508409,
+      "saving_share_of_all_keystrokes": 0.05667292254250857,
+      "misfires": 1376,
+      "misfires_per_10k_words": 3.7168545578064074,
+      "misfires_in_capitals": 863,
+      "net_saving_share_if_misfire_costs_10": 0.05615594113084574,
+      "worst_misfires": [
+       [
+        "em",
+        "einem",
+        344
+       ],
+       [
+        "it",
+        "ist",
+        298
+       ],
+       [
+        "en",
+        "ein",
+        89
+       ],
+       [
+        "ac",
+        "auch",
+        88
+       ],
+       [
+        "as",
+        "als",
+        86
+       ],
+       [
+        "di",
+        "die",
+        75
+       ],
+       [
+        "dr",
+        "der",
+        56
+       ],
+       [
+        "we",
+        "werden",
+        49
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3617261,
+      "words": 487579,
+      "shortcut_uses": 150271,
+      "saved_keystrokes": 215070,
+      "saving_share_of_all_keystrokes": 0.05945658883890325,
+      "misfires": 20,
+      "misfires_per_10k_words": 0.4101899384509997,
+      "misfires_in_capitals": 13,
+      "net_saving_share_if_misfire_costs_10": 0.05940129838571229,
+      "worst_misfires": [
+       [
+        "en",
+        "ein",
+        12
+       ],
+       [
+        "it",
+        "ist",
+        4
+       ],
+       [
+        "as",
+        "als",
+        2
+       ],
+       [
+        "di",
+        "die",
+        1
+       ],
+       [
+        "dr",
+        "der",
+        1
+       ]
+      ]
+     },
+     "Tweets (GermEval 2018)": {
+      "characters": 608965,
+      "words": 90424,
+      "shortcut_uses": 26096,
+      "saved_keystrokes": 42543,
+      "saving_share_of_all_keystrokes": 0.06986115786621563,
+      "misfires": 39,
+      "misfires_per_10k_words": 4.313014244006016,
+      "misfires_in_capitals": 9,
+      "net_saving_share_if_misfire_costs_10": 0.0692207269711724,
+      "worst_misfires": [
+       [
+        "dr",
+        "der",
+        18
+       ],
+       [
+        "en",
+        "ein",
+        8
+       ],
+       [
+        "dm",
+        "dem",
+        3
+       ],
+       [
+        "we",
+        "werden",
+        2
+       ],
+       [
+        "as",
+        "als",
+        2
+       ],
+       [
+        "em",
+        "einem",
+        2
+       ],
+       [
+        "ei",
+        "einen",
+        1
+       ],
+       [
+        "nt",
+        "nicht",
+        1
+       ]
+      ]
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "characters": 121426,
+      "words": 19242,
+      "shortcut_uses": 5432,
+      "saved_keystrokes": 8270,
+      "saving_share_of_all_keystrokes": 0.06810732462569796,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.06810732462569796,
+      "worst_misfires": []
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 11936,
+      "words": 1610,
+      "shortcut_uses": 498,
+      "saved_keystrokes": 732,
+      "saving_share_of_all_keystrokes": 0.061327077747989275,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.061327077747989275,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "saving_share_of_all_keystrokes": 0.05474690378479988,
+      "misfires_per_10k_words": 6.453172629796153,
+      "net_saving_share_if_misfire_costs_10": 0.053849324865859104
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.05976870344716624,
+      "misfires_per_10k_words": 1.743307238416749,
+      "net_saving_share_if_misfire_costs_10": 0.059533719021104645
+     },
+     "Tweets (GermEval 2018)": {
+      "saving_share_of_all_keystrokes": 0.06360956705229365,
+      "misfires_per_10k_words": 10.506060337963373,
+      "net_saving_share_if_misfire_costs_10": 0.062049543077188345
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "saving_share_of_all_keystrokes": 0.06539785548399848,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.06539785548399848
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.05772453083109919,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.05772453083109919
+     }
+    }
+   },
+   {
+    "n": 100,
+    "optimal_weight": 583986580092,
+    "greedy_weight": 545826130105,
+    "optimal_saving_rate": 0.0998966811110286,
+    "greedy_saving_rate": 0.0944765472881381,
+    "optimal_net_rate": 0.09809561102390349,
+    "greedy_net_rate": 0.09168557903361851,
+    "real_text": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "characters": 26616044,
+      "words": 3702055,
+      "shortcut_uses": 1214690,
+      "saved_keystrokes": 1981011,
+      "saving_share_of_all_keystrokes": 0.0744292051816566,
+      "misfires": 2067,
+      "misfires_per_10k_words": 5.5833854440304105,
+      "misfires_in_capitals": 1257,
+      "net_saving_share_if_misfire_costs_10": 0.07365260592445669,
+      "worst_misfires": [
+       [
+        "em",
+        "einem",
+        344
+       ],
+       [
+        "it",
+        "ist",
+        298
+       ],
+       [
+        "sr",
+        "sehr",
+        164
+       ],
+       [
+        "en",
+        "ein",
+        89
+       ],
+       [
+        "ac",
+        "auch",
+        88
+       ],
+       [
+        "as",
+        "als",
+        86
+       ],
+       [
+        "di",
+        "die",
+        75
+       ],
+       [
+        "se",
+        "seine",
+        69
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3617261,
+      "words": 487579,
+      "shortcut_uses": 177512,
+      "saved_keystrokes": 286442,
+      "saving_share_of_all_keystrokes": 0.0791875399646307,
+      "misfires": 44,
+      "misfires_per_10k_words": 0.9024178645921994,
+      "misfires_in_capitals": 24,
+      "net_saving_share_if_misfire_costs_10": 0.07906590096761057,
+      "worst_misfires": [
+       [
+        "en",
+        "ein",
+        12
+       ],
+       [
+        "ad",
+        "anderen",
+        8
+       ],
+       [
+        "gd",
+        "gerade",
+        6
+       ],
+       [
+        "it",
+        "ist",
+        4
+       ],
+       [
+        "gi",
+        "gibt",
+        4
+       ],
+       [
+        "se",
+        "seine",
+        3
+       ],
+       [
+        "as",
+        "als",
+        2
+       ],
+       [
+        "mr",
+        "mehr",
+        2
+       ]
+      ]
+     },
+     "Tweets (GermEval 2018)": {
+      "characters": 608965,
+      "words": 90424,
+      "shortcut_uses": 32866,
+      "saved_keystrokes": 58579,
+      "saving_share_of_all_keystrokes": 0.09619436256599312,
+      "misfires": 70,
+      "misfires_per_10k_words": 7.7413076174466955,
+      "misfires_in_capitals": 12,
+      "net_saving_share_if_misfire_costs_10": 0.09504487121591552,
+      "worst_misfires": [
+       [
+        "dr",
+        "der",
+        18
+       ],
+       [
+        "en",
+        "ein",
+        8
+       ],
+       [
+        "nu",
+        "nur",
+        6
+       ],
+       [
+        "dt",
+        "damit",
+        5
+       ],
+       [
+        "ar",
+        "aber",
+        4
+       ],
+       [
+        "hr",
+        "hier",
+        3
+       ],
+       [
+        "au",
+        "aus",
+        3
+       ],
+       [
+        "dm",
+        "dem",
+        3
+       ]
+      ]
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "characters": 121426,
+      "words": 19242,
+      "shortcut_uses": 6958,
+      "saved_keystrokes": 11892,
+      "saving_share_of_all_keystrokes": 0.09793619158993955,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.09793619158993955,
+      "worst_misfires": []
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 11936,
+      "words": 1610,
+      "shortcut_uses": 596,
+      "saved_keystrokes": 953,
+      "saving_share_of_all_keystrokes": 0.07984249329758714,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.07984249329758714,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "saving_share_of_all_keystrokes": 0.06944330269366852,
+      "misfires_per_10k_words": 11.012802348965643,
+      "net_saving_share_if_misfire_costs_10": 0.06791151983367626
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.07491690536016063,
+      "misfires_per_10k_words": 3.035405544537398,
+      "net_saving_share_if_misfire_costs_10": 0.0745077560065475
+     },
+     "Tweets (GermEval 2018)": {
+      "saving_share_of_all_keystrokes": 0.08514610856124737,
+      "misfires_per_10k_words": 17.030876758382732,
+      "net_saving_share_if_misfire_costs_10": 0.08261722759107666
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "saving_share_of_all_keystrokes": 0.08979131322780953,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.08979131322780953
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.07406166219839141,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.07406166219839141
+     }
+    }
+   },
+   {
+    "n": 200,
+    "optimal_weight": 742144070162,
+    "greedy_weight": 702660490171,
+    "optimal_saving_rate": 0.12801051975974717,
+    "greedy_saving_rate": 0.12187109173863418,
+    "optimal_net_rate": 0.1246622414070142,
+    "greedy_net_rate": 0.1180299556008726,
+    "real_text": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "characters": 26616044,
+      "words": 3702055,
+      "shortcut_uses": 1421276,
+      "saved_keystrokes": 2549001,
+      "saving_share_of_all_keystrokes": 0.09576934122892192,
+      "misfires": 4840,
+      "misfires_per_10k_words": 13.073819810888818,
+      "misfires_in_capitals": 2311,
+      "net_saving_share_if_misfire_costs_10": 0.09395088917045674,
+      "worst_misfires": [
+       [
+        "de",
+        "des",
+        862
+       ],
+       [
+        "al",
+        "alles",
+        643
+       ],
+       [
+        "wm",
+        "warum",
+        443
+       ],
+       [
+        "em",
+        "einem",
+        344
+       ],
+       [
+        "it",
+        "ist",
+        298
+       ],
+       [
+        "vr",
+        "vor",
+        246
+       ],
+       [
+        "sr",
+        "sehr",
+        164
+       ],
+       [
+        "en",
+        "ein",
+        89
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3617261,
+      "words": 487579,
+      "shortcut_uses": 212040,
+      "saved_keystrokes": 377974,
+      "saving_share_of_all_keystrokes": 0.10449176877200733,
+      "misfires": 147,
+      "misfires_per_10k_words": 3.014896047614848,
+      "misfires_in_capitals": 77,
+      "net_saving_share_if_misfire_costs_10": 0.10408538394105374,
+      "worst_misfires": [
+       [
+        "de",
+        "des",
+        65
+       ],
+       [
+        "eg",
+        "einige",
+        31
+       ],
+       [
+        "en",
+        "ein",
+        12
+       ],
+       [
+        "ad",
+        "anderen",
+        8
+       ],
+       [
+        "gd",
+        "gerade",
+        6
+       ],
+       [
+        "al",
+        "alles",
+        5
+       ],
+       [
+        "it",
+        "ist",
+        4
+       ],
+       [
+        "gi",
+        "gibt",
+        4
+       ]
+      ]
+     },
+     "Tweets (GermEval 2018)": {
+      "characters": 608965,
+      "words": 90424,
+      "shortcut_uses": 38609,
+      "saved_keystrokes": 73483,
+      "saving_share_of_all_keystrokes": 0.12066867553964514,
+      "misfires": 280,
+      "misfires_per_10k_words": 30.965230469786782,
+      "misfires_in_capitals": 65,
+      "net_saving_share_if_misfire_costs_10": 0.11607071013933477,
+      "worst_misfires": [
+       [
+        "gt",
+        "geht",
+        67
+       ],
+       [
+        "de",
+        "des",
+        43
+       ],
+       [
+        "gg",
+        "gegen",
+        22
+       ],
+       [
+        "ml",
+        "mal",
+        20
+       ],
+       [
+        "dr",
+        "der",
+        18
+       ],
+       [
+        "od",
+        "oder",
+        10
+       ],
+       [
+        "en",
+        "ein",
+        8
+       ],
+       [
+        "ao",
+        "also",
+        7
+       ]
+      ]
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "characters": 121426,
+      "words": 19242,
+      "shortcut_uses": 8141,
+      "saved_keystrokes": 15190,
+      "saving_share_of_all_keystrokes": 0.1250967667550607,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.1250967667550607,
+      "worst_misfires": []
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 11936,
+      "words": 1610,
+      "shortcut_uses": 743,
+      "saved_keystrokes": 1426,
+      "saving_share_of_all_keystrokes": 0.11947050938337801,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.11947050938337801,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "saving_share_of_all_keystrokes": 0.08945720859193049,
+      "misfires_per_10k_words": 14.559481153035273,
+      "net_saving_share_if_misfire_costs_10": 0.08743211425409426
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.09665407057992222,
+      "misfires_per_10k_words": 3.425085986065848,
+      "net_saving_share_if_misfire_costs_10": 0.09619239529577767
+     },
+     "Tweets (GermEval 2018)": {
+      "saving_share_of_all_keystrokes": 0.11732037144991912,
+      "misfires_per_10k_words": 30.191099708042113,
+      "net_saving_share_if_misfire_costs_10": 0.11283735518461652
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "saving_share_of_all_keystrokes": 0.11806367664256419,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.11806367664256419
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.1089142091152815,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.1089142091152815
+     }
+    }
+   },
+   {
+    "n": 300,
+    "optimal_weight": 844160670205,
+    "greedy_weight": 799484680239,
+    "optimal_saving_rate": 0.14567053756027673,
+    "greedy_saving_rate": 0.13874266306496547,
+    "optimal_net_rate": 0.1417985610662453,
+    "greedy_net_rate": 0.13429407605368252,
+    "real_text": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "characters": 26616044,
+      "words": 3702055,
+      "shortcut_uses": 1520875,
+      "saved_keystrokes": 2948175,
+      "saving_share_of_all_keystrokes": 0.11076683672449594,
+      "misfires": 5413,
+      "misfires_per_10k_words": 14.621608809161398,
+      "misfires_in_capitals": 2782,
+      "net_saving_share_if_misfire_costs_10": 0.10873310098224966,
+      "worst_misfires": [
+       [
+        "de",
+        "des",
+        862
+       ],
+       [
+        "al",
+        "alles",
+        643
+       ],
+       [
+        "wm",
+        "warum",
+        443
+       ],
+       [
+        "em",
+        "einem",
+        344
+       ],
+       [
+        "it",
+        "ist",
+        298
+       ],
+       [
+        "vr",
+        "vor",
+        246
+       ],
+       [
+        "gb",
+        "geben",
+        232
+       ],
+       [
+        "sr",
+        "sehr",
+        164
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3617261,
+      "words": 487579,
+      "shortcut_uses": 230159,
+      "saved_keystrokes": 460866,
+      "saving_share_of_all_keystrokes": 0.1274074500015343,
+      "misfires": 158,
+      "misfires_per_10k_words": 3.240500513762898,
+      "misfires_in_capitals": 87,
+      "net_saving_share_if_misfire_costs_10": 0.12697065542132568,
+      "worst_misfires": [
+       [
+        "de",
+        "des",
+        65
+       ],
+       [
+        "eg",
+        "einige",
+        31
+       ],
+       [
+        "en",
+        "ein",
+        12
+       ],
+       [
+        "pt",
+        "passiert",
+        9
+       ],
+       [
+        "ad",
+        "anderen",
+        8
+       ],
+       [
+        "gd",
+        "gerade",
+        6
+       ],
+       [
+        "al",
+        "alles",
+        5
+       ],
+       [
+        "it",
+        "ist",
+        4
+       ]
+      ]
+     },
+     "Tweets (GermEval 2018)": {
+      "characters": 608965,
+      "words": 90424,
+      "shortcut_uses": 41684,
+      "saved_keystrokes": 83040,
+      "saving_share_of_all_keystrokes": 0.13636251672920446,
+      "misfires": 313,
+      "misfires_per_10k_words": 34.614704060868796,
+      "misfires_in_capitals": 83,
+      "net_saving_share_if_misfire_costs_10": 0.13122264826385752,
+      "worst_misfires": [
+       [
+        "gt",
+        "geht",
+        67
+       ],
+       [
+        "de",
+        "des",
+        43
+       ],
+       [
+        "gg",
+        "gegen",
+        22
+       ],
+       [
+        "ml",
+        "mal",
+        20
+       ],
+       [
+        "dr",
+        "der",
+        18
+       ],
+       [
+        "ru",
+        "richtung",
+        11
+       ],
+       [
+        "od",
+        "oder",
+        10
+       ],
+       [
+        "en",
+        "ein",
+        8
+       ]
+      ]
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "characters": 121426,
+      "words": 19242,
+      "shortcut_uses": 8650,
+      "saved_keystrokes": 16765,
+      "saving_share_of_all_keystrokes": 0.13806762966745179,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.13806762966745179,
+      "worst_misfires": []
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 11936,
+      "words": 1610,
+      "shortcut_uses": 767,
+      "saved_keystrokes": 1560,
+      "saving_share_of_all_keystrokes": 0.1306970509383378,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.1306970509383378,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "saving_share_of_all_keystrokes": 0.1017510340755373,
+      "misfires_per_10k_words": 16.579980578354455,
+      "net_saving_share_if_misfire_costs_10": 0.09944490623775644
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.11074539548017133,
+      "misfires_per_10k_words": 4.245465862967848,
+      "net_saving_share_if_misfire_costs_10": 0.11017313928964484
+     },
+     "Tweets (GermEval 2018)": {
+      "saving_share_of_all_keystrokes": 0.13240826648493756,
+      "misfires_per_10k_words": 34.946474387330795,
+      "net_saving_share_if_misfire_costs_10": 0.1272191341045873
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "saving_share_of_all_keystrokes": 0.1361487655032695,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.1361487655032695
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.11645442359249329,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.11645442359249329
+     }
+    }
+   },
+   {
+    "n": 500,
+    "optimal_weight": 979510450304,
+    "greedy_weight": 922167230371,
+    "optimal_saving_rate": 0.1691357955344313,
+    "greedy_saving_rate": 0.15997867560699255,
+    "optimal_net_rate": 0.1645340481917387,
+    "greedy_net_rate": 0.15490177512824105,
+    "real_text": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "characters": 26616044,
+      "words": 3702055,
+      "shortcut_uses": 1666030,
+      "saved_keystrokes": 3534400,
+      "saving_share_of_all_keystrokes": 0.1327920858561851,
+      "misfires": 6851,
+      "misfires_per_10k_words": 18.505937918264316,
+      "misfires_in_capitals": 3653,
+      "net_saving_share_if_misfire_costs_10": 0.13021807448169231,
+      "worst_misfires": [
+       [
+        "de",
+        "des",
+        862
+       ],
+       [
+        "al",
+        "alles",
+        643
+       ],
+       [
+        "wm",
+        "warum",
+        443
+       ],
+       [
+        "un",
+        "uns",
+        438
+       ],
+       [
+        "em",
+        "einem",
+        344
+       ],
+       [
+        "it",
+        "ist",
+        298
+       ],
+       [
+        "vr",
+        "vor",
+        246
+       ],
+       [
+        "gb",
+        "geben",
+        232
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3617261,
+      "words": 487579,
+      "shortcut_uses": 252241,
+      "saved_keystrokes": 558955,
+      "saving_share_of_all_keystrokes": 0.1545243763167767,
+      "misfires": 224,
+      "misfires_per_10k_words": 4.594127310651197,
+      "misfires_in_capitals": 142,
+      "net_saving_share_if_misfire_costs_10": 0.1539051232410379,
+      "worst_misfires": [
+       [
+        "de",
+        "des",
+        65
+       ],
+       [
+        "un",
+        "uns",
+        48
+       ],
+       [
+        "eg",
+        "einige",
+        31
+       ],
+       [
+        "en",
+        "ein",
+        12
+       ],
+       [
+        "pt",
+        "passiert",
+        9
+       ],
+       [
+        "el",
+        "eigentlich",
+        9
+       ],
+       [
+        "ad",
+        "anderen",
+        8
+       ],
+       [
+        "gd",
+        "gerade",
+        6
+       ]
+      ]
+     },
+     "Tweets (GermEval 2018)": {
+      "characters": 608965,
+      "words": 90424,
+      "shortcut_uses": 45668,
+      "saved_keystrokes": 97832,
+      "saving_share_of_all_keystrokes": 0.16065291108684407,
+      "misfires": 358,
+      "misfires_per_10k_words": 39.591258957798814,
+      "misfires_in_capitals": 106,
+      "net_saving_share_if_misfire_costs_10": 0.15477408389644726,
+      "worst_misfires": [
+       [
+        "gt",
+        "geht",
+        67
+       ],
+       [
+        "de",
+        "des",
+        43
+       ],
+       [
+        "gg",
+        "gegen",
+        22
+       ],
+       [
+        "ml",
+        "mal",
+        20
+       ],
+       [
+        "dr",
+        "der",
+        18
+       ],
+       [
+        "pl",
+        "platz",
+        14
+       ],
+       [
+        "ru",
+        "richtung",
+        11
+       ],
+       [
+        "od",
+        "oder",
+        10
+       ]
+      ]
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "characters": 121426,
+      "words": 19242,
+      "shortcut_uses": 9445,
+      "saved_keystrokes": 19044,
+      "saving_share_of_all_keystrokes": 0.15683626241496879,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.15683626241496879,
+      "worst_misfires": []
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 11936,
+      "words": 1610,
+      "shortcut_uses": 849,
+      "saved_keystrokes": 1998,
+      "saving_share_of_all_keystrokes": 0.16739276139410186,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.16739276139410186,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "saving_share_of_all_keystrokes": 0.12152407021869967,
+      "misfires_per_10k_words": 19.0920988478021,
+      "net_saving_share_if_misfire_costs_10": 0.11886852907216414
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.12902552511416787,
+      "misfires_per_10k_words": 4.614636807573747,
+      "net_saving_share_if_misfire_costs_10": 0.12840350751576954
+     },
+     "Tweets (GermEval 2018)": {
+      "saving_share_of_all_keystrokes": 0.15155879237723022,
+      "misfires_per_10k_words": 37.600636999026804,
+      "net_saving_share_if_misfire_costs_10": 0.14597554867685336
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "saving_share_of_all_keystrokes": 0.15916690000494127,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.15916690000494127
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.14443699731903487,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.14443699731903487
+     }
+    }
+   },
+   {
+    "n": 1000,
+    "optimal_weight": 1179169760566,
+    "greedy_weight": 1116243090672,
+    "optimal_saving_rate": 0.20326048345093883,
+    "greedy_saving_rate": 0.19324903022281342,
+    "optimal_net_rate": 0.19807197985287545,
+    "greedy_net_rate": 0.18750182232742418,
+    "real_text": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "characters": 26616044,
+      "words": 3702055,
+      "shortcut_uses": 1862345,
+      "saved_keystrokes": 4382570,
+      "saving_share_of_all_keystrokes": 0.1646589553278466,
+      "misfires": 7587,
+      "misfires_per_10k_words": 20.494022914300302,
+      "misfires_in_capitals": 4287,
+      "net_saving_share_if_misfire_costs_10": 0.16180841901223186,
+      "worst_misfires": [
+       [
+        "de",
+        "des",
+        862
+       ],
+       [
+        "al",
+        "alles",
+        643
+       ],
+       [
+        "wm",
+        "warum",
+        443
+       ],
+       [
+        "un",
+        "uns",
+        438
+       ],
+       [
+        "em",
+        "einem",
+        344
+       ],
+       [
+        "it",
+        "ist",
+        298
+       ],
+       [
+        "vr",
+        "vor",
+        246
+       ],
+       [
+        "gb",
+        "geben",
+        232
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3617261,
+      "words": 487579,
+      "shortcut_uses": 278298,
+      "saved_keystrokes": 685233,
+      "saving_share_of_all_keystrokes": 0.18943421555701953,
+      "misfires": 236,
+      "misfires_per_10k_words": 4.840241273721797,
+      "misfires_in_capitals": 154,
+      "net_saving_share_if_misfire_costs_10": 0.18878178820936614,
+      "worst_misfires": [
+       [
+        "de",
+        "des",
+        65
+       ],
+       [
+        "un",
+        "uns",
+        48
+       ],
+       [
+        "eg",
+        "eigentlich",
+        31
+       ],
+       [
+        "en",
+        "ein",
+        12
+       ],
+       [
+        "pt",
+        "passiert",
+        9
+       ],
+       [
+        "el",
+        "einmal",
+        9
+       ],
+       [
+        "ad",
+        "anderen",
+        8
+       ],
+       [
+        "ep",
+        "europa",
+        7
+       ]
+      ]
+     },
+     "Tweets (GermEval 2018)": {
+      "characters": 608965,
+      "words": 90424,
+      "shortcut_uses": 50056,
+      "saved_keystrokes": 114803,
+      "saving_share_of_all_keystrokes": 0.1885215078042252,
+      "misfires": 394,
+      "misfires_per_10k_words": 43.57250287534283,
+      "misfires_in_capitals": 135,
+      "net_saving_share_if_misfire_costs_10": 0.18205151363378846,
+      "worst_misfires": [
+       [
+        "gt",
+        "gut",
+        67
+       ],
+       [
+        "de",
+        "des",
+        43
+       ],
+       [
+        "gg",
+        "gegen",
+        22
+       ],
+       [
+        "ml",
+        "mal",
+        20
+       ],
+       [
+        "dr",
+        "der",
+        18
+       ],
+       [
+        "pl",
+        "platz",
+        14
+       ],
+       [
+        "ru",
+        "richtung",
+        11
+       ],
+       [
+        "od",
+        "oder",
+        10
+       ]
+      ]
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "characters": 121426,
+      "words": 19242,
+      "shortcut_uses": 10571,
+      "saved_keystrokes": 23335,
+      "saving_share_of_all_keystrokes": 0.19217465781628318,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.19217465781628318,
+      "worst_misfires": []
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 11936,
+      "words": 1610,
+      "shortcut_uses": 966,
+      "saved_keystrokes": 2513,
+      "saving_share_of_all_keystrokes": 0.21053954423592494,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.21053954423592494,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "saving_share_of_all_keystrokes": 0.15256703813684708,
+      "misfires_per_10k_words": 21.407029339110306,
+      "net_saving_share_if_misfire_costs_10": 0.14958951074772794
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.166521851754684,
+      "misfires_per_10k_words": 5.270940709095346,
+      "net_saving_share_if_misfire_costs_10": 0.1658113694311801
+     },
+     "Tweets (GermEval 2018)": {
+      "saving_share_of_all_keystrokes": 0.18269851305083215,
+      "misfires_per_10k_words": 43.79368309298416,
+      "net_saving_share_if_misfire_costs_10": 0.1761956762703932
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "saving_share_of_all_keystrokes": 0.18718396389570602,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.18718396389570602
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.17878686327077747,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.17878686327077747
+     }
+    }
+   },
+   {
+    "n": 2000,
+    "optimal_weight": 1400899511055,
+    "greedy_weight": 1340574731206,
+    "optimal_saving_rate": 0.24095990461071087,
+    "greedy_saving_rate": 0.23145835703121875,
+    "optimal_net_rate": 0.2353172112560138,
+    "greedy_net_rate": 0.22518410827617724,
+    "real_text": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "characters": 26616044,
+      "words": 3702055,
+      "shortcut_uses": 2106432,
+      "saved_keystrokes": 5447469,
+      "saving_share_of_all_keystrokes": 0.20466862017510942,
+      "misfires": 8026,
+      "misfires_per_10k_words": 21.679850785577198,
+      "misfires_in_capitals": 4614,
+      "net_saving_share_if_misfire_costs_10": 0.20165314574923307,
+      "worst_misfires": [
+       [
+        "de",
+        "des",
+        862
+       ],
+       [
+        "al",
+        "alles",
+        643
+       ],
+       [
+        "wm",
+        "warum",
+        443
+       ],
+       [
+        "un",
+        "uns",
+        438
+       ],
+       [
+        "em",
+        "einem",
+        344
+       ],
+       [
+        "it",
+        "ist",
+        298
+       ],
+       [
+        "vr",
+        "vor",
+        246
+       ],
+       [
+        "gb",
+        "geben",
+        232
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3617261,
+      "words": 487579,
+      "shortcut_uses": 316086,
+      "saved_keystrokes": 874819,
+      "saving_share_of_all_keystrokes": 0.2418456948503301,
+      "misfires": 281,
+      "misfires_per_10k_words": 5.763168635236546,
+      "misfires_in_capitals": 196,
+      "net_saving_share_if_misfire_costs_10": 0.24106886398299707,
+      "worst_misfires": [
+       [
+        "de",
+        "des",
+        65
+       ],
+       [
+        "un",
+        "uns",
+        48
+       ],
+       [
+        "eg",
+        "eigentlich",
+        31
+       ],
+       [
+        "pse",
+        "preise",
+        25
+       ],
+       [
+        "gue",
+        "gutes",
+        13
+       ],
+       [
+        "en",
+        "ein",
+        12
+       ],
+       [
+        "pt",
+        "passiert",
+        9
+       ],
+       [
+        "el",
+        "einmal",
+        9
+       ]
+      ]
+     },
+     "Tweets (GermEval 2018)": {
+      "characters": 608965,
+      "words": 90424,
+      "shortcut_uses": 55327,
+      "saved_keystrokes": 135438,
+      "saving_share_of_all_keystrokes": 0.22240687067401246,
+      "misfires": 406,
+      "misfires_per_10k_words": 44.89958418119083,
+      "misfires_in_capitals": 138,
+      "net_saving_share_if_misfire_costs_10": 0.21573982084356244,
+      "worst_misfires": [
+       [
+        "gt",
+        "gut",
+        67
+       ],
+       [
+        "de",
+        "des",
+        43
+       ],
+       [
+        "gg",
+        "gegen",
+        22
+       ],
+       [
+        "ml",
+        "mal",
+        20
+       ],
+       [
+        "dr",
+        "der",
+        18
+       ],
+       [
+        "pl",
+        "platz",
+        14
+       ],
+       [
+        "ru",
+        "rund",
+        11
+       ],
+       [
+        "od",
+        "oder",
+        10
+       ]
+      ]
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "characters": 121426,
+      "words": 19242,
+      "shortcut_uses": 11509,
+      "saved_keystrokes": 26648,
+      "saving_share_of_all_keystrokes": 0.21945876500914138,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.21945876500914138,
+      "worst_misfires": []
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 11936,
+      "words": 1610,
+      "shortcut_uses": 1095,
+      "saved_keystrokes": 3229,
+      "saving_share_of_all_keystrokes": 0.27052613941018766,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.27052613941018766,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "saving_share_of_all_keystrokes": 0.19072094260138733,
+      "misfires_per_10k_words": 23.51126604007774,
+      "net_saving_share_if_misfire_costs_10": 0.18745073460203177
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.21701392296547029,
+      "misfires_per_10k_words": 6.563039015215995,
+      "net_saving_share_if_misfire_costs_10": 0.21612927571441487
+     },
+     "Tweets (GermEval 2018)": {
+      "saving_share_of_all_keystrokes": 0.21610437381458705,
+      "misfires_per_10k_words": 50.98204016632752,
+      "net_saving_share_if_misfire_costs_10": 0.20853415220907606
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "saving_share_of_all_keystrokes": 0.21758107818753808,
+      "misfires_per_10k_words": 2.598482486228043,
+      "net_saving_share_if_misfire_costs_10": 0.2171693047617479
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.23977882037533513,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.23977882037533513
+     }
+    }
+   }
+  ],
+  "de_short": [
+   {
+    "n": 25,
+    "optimal_weight": 414314540039,
+    "greedy_weight": 378078080038,
+    "optimal_saving_rate": 0.07682029382521206,
+    "greedy_saving_rate": 0.07150732688084321,
+    "optimal_net_rate": 0.06959481493117102,
+    "greedy_net_rate": 0.06350796669393373,
+    "real_text": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "characters": 26616044,
+      "words": 3702055,
+      "shortcut_uses": 834473,
+      "saved_keystrokes": 1588926,
+      "saving_share_of_all_keystrokes": 0.05969805279853009,
+      "misfires": 5541,
+      "misfires_per_10k_words": 14.967362721515483,
+      "misfires_in_capitals": 3823,
+      "net_saving_share_if_misfire_costs_10": 0.05761622576217563,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        1115
+       ],
+       [
+        "u",
+        "und",
+        736
+       ],
+       [
+        "s",
+        "sich",
+        724
+       ],
+       [
+        "e",
+        "ein",
+        632
+       ],
+       [
+        "m",
+        "mit",
+        342
+       ],
+       [
+        "d",
+        "der",
+        319
+       ],
+       [
+        "i",
+        "ist",
+        254
+       ],
+       [
+        "h",
+        "haben",
+        249
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3617261,
+      "words": 487579,
+      "shortcut_uses": 131611,
+      "saved_keystrokes": 246494,
+      "saving_share_of_all_keystrokes": 0.06814382484426752,
+      "misfires": 606,
+      "misfires_per_10k_words": 12.428755135065291,
+      "misfires_in_capitals": 230,
+      "net_saving_share_if_misfire_costs_10": 0.06646852411258132,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        157
+       ],
+       [
+        "h",
+        "haben",
+        149
+       ],
+       [
+        "d",
+        "der",
+        133
+       ],
+       [
+        "z",
+        "zu",
+        53
+       ],
+       [
+        "i",
+        "ist",
+        42
+       ],
+       [
+        "u",
+        "und",
+        33
+       ],
+       [
+        "e",
+        "ein",
+        19
+       ],
+       [
+        "v",
+        "von",
+        7
+       ]
+      ]
+     },
+     "Tweets (GermEval 2018)": {
+      "characters": 608965,
+      "words": 90424,
+      "shortcut_uses": 20427,
+      "saved_keystrokes": 39705,
+      "saving_share_of_all_keystrokes": 0.06520079150690106,
+      "misfires": 700,
+      "misfires_per_10k_words": 77.41307617446695,
+      "misfires_in_capitals": 191,
+      "net_saving_share_if_misfire_costs_10": 0.05370587800612515,
+      "worst_misfires": [
+       [
+        "u",
+        "und",
+        190
+       ],
+       [
+        "d",
+        "der",
+        177
+       ],
+       [
+        "s",
+        "sich",
+        92
+       ],
+       [
+        "a",
+        "auf",
+        50
+       ],
+       [
+        "n",
+        "nicht",
+        36
+       ],
+       [
+        "e",
+        "ein",
+        32
+       ],
+       [
+        "v",
+        "von",
+        23
+       ],
+       [
+        "z",
+        "zu",
+        20
+       ]
+      ]
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "characters": 121426,
+      "words": 19242,
+      "shortcut_uses": 4376,
+      "saved_keystrokes": 8332,
+      "saving_share_of_all_keystrokes": 0.06861792367367779,
+      "misfires": 29,
+      "misfires_per_10k_words": 15.071198420122649,
+      "misfires_in_capitals": 29,
+      "net_saving_share_if_misfire_costs_10": 0.06622963780409467,
+      "worst_misfires": [
+       [
+        "e",
+        "ein",
+        6
+       ],
+       [
+        "i",
+        "ist",
+        4
+       ],
+       [
+        "a",
+        "auf",
+        3
+       ],
+       [
+        "o",
+        "oder",
+        2
+       ],
+       [
+        "f",
+        "für",
+        2
+       ],
+       [
+        "ü",
+        "über",
+        2
+       ],
+       [
+        "d",
+        "der",
+        2
+       ],
+       [
+        "n",
+        "nicht",
+        2
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 11936,
+      "words": 1610,
+      "shortcut_uses": 466,
+      "saved_keystrokes": 923,
+      "saving_share_of_all_keystrokes": 0.07732908847184987,
+      "misfires": 1,
+      "misfires_per_10k_words": 6.211180124223603,
+      "misfires_in_capitals": 1,
+      "net_saving_share_if_misfire_costs_10": 0.07649128686327078,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        1
+       ]
+      ]
+     }
+    },
+    "real_text_greedy": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "saving_share_of_all_keystrokes": 0.055564756355226945,
+      "misfires_per_10k_words": 17.69557718618443,
+      "net_saving_share_if_misfire_costs_10": 0.0531034589513002
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.06196207572525179,
+      "misfires_per_10k_words": 13.597796459650642,
+      "net_saving_share_if_misfire_costs_10": 0.060129197201971324
+     },
+     "Tweets (GermEval 2018)": {
+      "saving_share_of_all_keystrokes": 0.05889501038647541,
+      "misfires_per_10k_words": 83.27435194196231,
+      "net_saving_share_if_misfire_costs_10": 0.04652976772064076
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "saving_share_of_all_keystrokes": 0.07039678487309144,
+      "misfires_per_10k_words": 12.992412431140215,
+      "net_saving_share_if_misfire_costs_10": 0.06833791774414047
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.05956769436997319,
+      "misfires_per_10k_words": 6.211180124223603,
+      "net_saving_share_if_misfire_costs_10": 0.0587298927613941
+     }
+    }
+   },
+   {
+    "n": 50,
+    "optimal_weight": 556114190067,
+    "greedy_weight": 528016450070,
+    "optimal_saving_rate": 0.10191145168644357,
+    "greedy_saving_rate": 0.09809424538067651,
+    "optimal_net_rate": 0.09341372410837448,
+    "greedy_net_rate": 0.08869398384706441,
+    "real_text": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "characters": 26616044,
+      "words": 3702055,
+      "shortcut_uses": 1127697,
+      "saved_keystrokes": 2074709,
+      "saving_share_of_all_keystrokes": 0.0779495630530217,
+      "misfires": 7165,
+      "misfires_per_10k_words": 19.35411548450793,
+      "misfires_in_capitals": 5084,
+      "net_saving_share_if_misfire_costs_10": 0.07525757772266983,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        1115
+       ],
+       [
+        "u",
+        "und",
+        736
+       ],
+       [
+        "s",
+        "sie",
+        724
+       ],
+       [
+        "e",
+        "ein",
+        632
+       ],
+       [
+        "em",
+        "einem",
+        344
+       ],
+       [
+        "m",
+        "mit",
+        342
+       ],
+       [
+        "d",
+        "der",
+        319
+       ],
+       [
+        "it",
+        "ist",
+        298
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3617261,
+      "words": 487579,
+      "shortcut_uses": 166405,
+      "saved_keystrokes": 301198,
+      "saving_share_of_all_keystrokes": 0.08326686960106003,
+      "misfires": 768,
+      "misfires_per_10k_words": 15.75129363651839,
+      "misfires_in_capitals": 373,
+      "net_saving_share_if_misfire_costs_10": 0.081143716198527,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        157
+       ],
+       [
+        "h",
+        "hat",
+        149
+       ],
+       [
+        "b",
+        "bei",
+        142
+       ],
+       [
+        "d",
+        "der",
+        133
+       ],
+       [
+        "z",
+        "zu",
+        53
+       ],
+       [
+        "i",
+        "in",
+        42
+       ],
+       [
+        "u",
+        "und",
+        33
+       ],
+       [
+        "e",
+        "ein",
+        19
+       ]
+      ]
+     },
+     "Tweets (GermEval 2018)": {
+      "characters": 608965,
+      "words": 90424,
+      "shortcut_uses": 28255,
+      "saved_keystrokes": 55433,
+      "saving_share_of_all_keystrokes": 0.0910282200126444,
+      "misfires": 760,
+      "misfires_per_10k_words": 84.04848270370698,
+      "misfires_in_capitals": 229,
+      "net_saving_share_if_misfire_costs_10": 0.078548028211802,
+      "worst_misfires": [
+       [
+        "u",
+        "und",
+        190
+       ],
+       [
+        "d",
+        "der",
+        177
+       ],
+       [
+        "s",
+        "sie",
+        92
+       ],
+       [
+        "a",
+        "auf",
+        50
+       ],
+       [
+        "n",
+        "nicht",
+        36
+       ],
+       [
+        "e",
+        "ein",
+        32
+       ],
+       [
+        "b",
+        "bei",
+        29
+       ],
+       [
+        "v",
+        "von",
+        23
+       ]
+      ]
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "characters": 121426,
+      "words": 19242,
+      "shortcut_uses": 5937,
+      "saved_keystrokes": 11058,
+      "saving_share_of_all_keystrokes": 0.09106781084775913,
+      "misfires": 33,
+      "misfires_per_10k_words": 17.149984409105084,
+      "misfires_in_capitals": 33,
+      "net_saving_share_if_misfire_costs_10": 0.08835010623754386,
+      "worst_misfires": [
+       [
+        "e",
+        "ein",
+        6
+       ],
+       [
+        "i",
+        "in",
+        4
+       ],
+       [
+        "a",
+        "auf",
+        3
+       ],
+       [
+        "o",
+        "oder",
+        2
+       ],
+       [
+        "f",
+        "für",
+        2
+       ],
+       [
+        "b",
+        "bei",
+        2
+       ],
+       [
+        "ü",
+        "über",
+        2
+       ],
+       [
+        "d",
+        "der",
+        2
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 11936,
+      "words": 1610,
+      "shortcut_uses": 594,
+      "saved_keystrokes": 1143,
+      "saving_share_of_all_keystrokes": 0.09576072386058981,
+      "misfires": 1,
+      "misfires_per_10k_words": 6.211180124223603,
+      "misfires_in_capitals": 1,
+      "net_saving_share_if_misfire_costs_10": 0.09492292225201072,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        1
+       ]
+      ]
+     }
+    },
+    "real_text_greedy": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "saving_share_of_all_keystrokes": 0.07531213128442378,
+      "misfires_per_10k_words": 21.52588224648202,
+      "net_saving_share_if_misfire_costs_10": 0.07231807251295497
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.08377415950908712,
+      "misfires_per_10k_words": 17.06390143956159,
+      "net_saving_share_if_misfire_costs_10": 0.08147407665634301
+     },
+     "Tweets (GermEval 2018)": {
+      "saving_share_of_all_keystrokes": 0.08532674291625955,
+      "misfires_per_10k_words": 91.45801999469167,
+      "net_saving_share_if_misfire_costs_10": 0.07174632368034288
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "saving_share_of_all_keystrokes": 0.09182547395121309,
+      "misfires_per_10k_words": 16.630287911859472,
+      "net_saving_share_if_misfire_costs_10": 0.08919012402615585
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.08738270777479892,
+      "misfires_per_10k_words": 6.211180124223603,
+      "net_saving_share_if_misfire_costs_10": 0.08654490616621983
+     }
+    }
+   },
+   {
+    "n": 100,
+    "optimal_weight": 706200870107,
+    "greedy_weight": 667512030121,
+    "optimal_saving_rate": 0.12831949444015397,
+    "greedy_saving_rate": 0.12254157385010044,
+    "optimal_net_rate": 0.11862465375191025,
+    "greedy_net_rate": 0.11212586503041935,
+    "real_text": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "characters": 26616044,
+      "words": 3702055,
+      "shortcut_uses": 1323660,
+      "saved_keystrokes": 2575210,
+      "saving_share_of_all_keystrokes": 0.09675404804711023,
+      "misfires": 8448,
+      "misfires_per_10k_words": 22.81975821536957,
+      "misfires_in_capitals": 5953,
+      "net_saving_share_if_misfire_costs_10": 0.093580022635971,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        1115
+       ],
+       [
+        "u",
+        "und",
+        736
+       ],
+       [
+        "s",
+        "sie",
+        724
+       ],
+       [
+        "e",
+        "ein",
+        632
+       ],
+       [
+        "g",
+        "gibt",
+        483
+       ],
+       [
+        "em",
+        "einem",
+        344
+       ],
+       [
+        "m",
+        "mit",
+        342
+       ],
+       [
+        "d",
+        "die",
+        319
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3617261,
+      "words": 487579,
+      "shortcut_uses": 197446,
+      "saved_keystrokes": 381193,
+      "saving_share_of_all_keystrokes": 0.10538166861611589,
+      "misfires": 798,
+      "misfires_per_10k_words": 16.36657854419489,
+      "misfires_in_capitals": 387,
+      "net_saving_share_if_misfire_costs_10": 0.10317557953379643,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        157
+       ],
+       [
+        "h",
+        "hat",
+        149
+       ],
+       [
+        "b",
+        "bei",
+        142
+       ],
+       [
+        "d",
+        "die",
+        133
+       ],
+       [
+        "z",
+        "zu",
+        53
+       ],
+       [
+        "i",
+        "in",
+        42
+       ],
+       [
+        "u",
+        "und",
+        33
+       ],
+       [
+        "e",
+        "ein",
+        19
+       ]
+      ]
+     },
+     "Tweets (GermEval 2018)": {
+      "characters": 608965,
+      "words": 90424,
+      "shortcut_uses": 35241,
+      "saved_keystrokes": 72763,
+      "saving_share_of_all_keystrokes": 0.11948634157956532,
+      "misfires": 839,
+      "misfires_per_10k_words": 92.78510130053968,
+      "misfires_in_capitals": 253,
+      "net_saving_share_if_misfire_costs_10": 0.10570886668363536,
+      "worst_misfires": [
+       [
+        "u",
+        "und",
+        190
+       ],
+       [
+        "d",
+        "die",
+        177
+       ],
+       [
+        "s",
+        "sie",
+        92
+       ],
+       [
+        "a",
+        "auf",
+        50
+       ],
+       [
+        "n",
+        "nicht",
+        36
+       ],
+       [
+        "e",
+        "ein",
+        32
+       ],
+       [
+        "b",
+        "bei",
+        29
+       ],
+       [
+        "g",
+        "gibt",
+        28
+       ]
+      ]
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "characters": 121426,
+      "words": 19242,
+      "shortcut_uses": 7543,
+      "saved_keystrokes": 15251,
+      "saving_share_of_all_keystrokes": 0.12559913033452474,
+      "misfires": 37,
+      "misfires_per_10k_words": 19.228770398087516,
+      "misfires_in_capitals": 37,
+      "net_saving_share_if_misfire_costs_10": 0.1225520069836773,
+      "worst_misfires": [
+       [
+        "e",
+        "ein",
+        6
+       ],
+       [
+        "g",
+        "gibt",
+        4
+       ],
+       [
+        "i",
+        "in",
+        4
+       ],
+       [
+        "a",
+        "auf",
+        3
+       ],
+       [
+        "o",
+        "oder",
+        2
+       ],
+       [
+        "f",
+        "für",
+        2
+       ],
+       [
+        "b",
+        "bei",
+        2
+       ],
+       [
+        "ü",
+        "über",
+        2
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 11936,
+      "words": 1610,
+      "shortcut_uses": 654,
+      "saved_keystrokes": 1297,
+      "saving_share_of_all_keystrokes": 0.10866286863270777,
+      "misfires": 1,
+      "misfires_per_10k_words": 6.211180124223603,
+      "misfires_in_capitals": 1,
+      "net_saving_share_if_misfire_costs_10": 0.10782506702412868,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        1
+       ]
+      ]
+     }
+    },
+    "real_text_greedy": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "saving_share_of_all_keystrokes": 0.09088995344311875,
+      "misfires_per_10k_words": 27.546862485835568,
+      "net_saving_share_if_misfire_costs_10": 0.08705842987034437
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.09981557869338153,
+      "misfires_per_10k_words": 18.54058521798519,
+      "net_saving_share_if_misfire_costs_10": 0.09731645020914996
+     },
+     "Tweets (GermEval 2018)": {
+      "saving_share_of_all_keystrokes": 0.1091080768188648,
+      "misfires_per_10k_words": 101.41112978855172,
+      "net_saving_share_if_misfire_costs_10": 0.09404974013284836
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "saving_share_of_all_keystrokes": 0.1178577899296691,
+      "misfires_per_10k_words": 19.228770398087516,
+      "net_saving_share_if_misfire_costs_10": 0.11481066657882166
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.10480898123324396,
+      "misfires_per_10k_words": 6.211180124223603,
+      "net_saving_share_if_misfire_costs_10": 0.10397117962466489
+     }
+    }
+   },
+   {
+    "n": 200,
+    "optimal_weight": 867699320181,
+    "greedy_weight": 827108180194,
+    "optimal_saving_rate": 0.15692663768952034,
+    "greedy_saving_rate": 0.15036853671422296,
+    "optimal_net_rate": 0.14575248455268539,
+    "greedy_net_rate": 0.13893415547317672,
+    "real_text": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "characters": 26616044,
+      "words": 3702055,
+      "shortcut_uses": 1523625,
+      "saved_keystrokes": 3137137,
+      "saving_share_of_all_keystrokes": 0.11786638915986163,
+      "misfires": 11052,
+      "misfires_per_10k_words": 29.853689369822977,
+      "misfires_in_capitals": 6870,
+      "net_saving_share_if_misfire_costs_10": 0.1137140064842093,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        1115
+       ],
+       [
+        "de",
+        "des",
+        862
+       ],
+       [
+        "u",
+        "und",
+        736
+       ],
+       [
+        "s",
+        "sie",
+        724
+       ],
+       [
+        "al",
+        "alles",
+        643
+       ],
+       [
+        "e",
+        "ein",
+        632
+       ],
+       [
+        "g",
+        "gut",
+        483
+       ],
+       [
+        "wm",
+        "warum",
+        443
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3617261,
+      "words": 487579,
+      "shortcut_uses": 226973,
+      "saved_keystrokes": 467329,
+      "saving_share_of_all_keystrokes": 0.12919416099640033,
+      "misfires": 905,
+      "misfires_per_10k_words": 18.56109471490774,
+      "misfires_in_capitals": 444,
+      "net_saving_share_if_misfire_costs_10": 0.1266922679895092,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        157
+       ],
+       [
+        "h",
+        "hat",
+        149
+       ],
+       [
+        "b",
+        "bei",
+        142
+       ],
+       [
+        "d",
+        "die",
+        133
+       ],
+       [
+        "de",
+        "des",
+        65
+       ],
+       [
+        "z",
+        "zu",
+        53
+       ],
+       [
+        "i",
+        "in",
+        42
+       ],
+       [
+        "u",
+        "und",
+        33
+       ]
+      ]
+     },
+     "Tweets (GermEval 2018)": {
+      "characters": 608965,
+      "words": 90424,
+      "shortcut_uses": 40681,
+      "saved_keystrokes": 87924,
+      "saving_share_of_all_keystrokes": 0.14438268209174582,
+      "misfires": 1040,
+      "misfires_per_10k_words": 115.01371317349377,
+      "misfires_in_capitals": 309,
+      "net_saving_share_if_misfire_costs_10": 0.12730452489059305,
+      "worst_misfires": [
+       [
+        "u",
+        "und",
+        190
+       ],
+       [
+        "d",
+        "die",
+        177
+       ],
+       [
+        "s",
+        "sie",
+        92
+       ],
+       [
+        "gt",
+        "geht",
+        67
+       ],
+       [
+        "a",
+        "auf",
+        50
+       ],
+       [
+        "de",
+        "des",
+        43
+       ],
+       [
+        "n",
+        "nicht",
+        36
+       ],
+       [
+        "e",
+        "ein",
+        32
+       ]
+      ]
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "characters": 121426,
+      "words": 19242,
+      "shortcut_uses": 8718,
+      "saved_keystrokes": 18590,
+      "saving_share_of_all_keystrokes": 0.15309735970879385,
+      "misfires": 37,
+      "misfires_per_10k_words": 19.228770398087516,
+      "misfires_in_capitals": 37,
+      "net_saving_share_if_misfire_costs_10": 0.1500502363579464,
+      "worst_misfires": [
+       [
+        "e",
+        "ein",
+        6
+       ],
+       [
+        "g",
+        "gut",
+        4
+       ],
+       [
+        "i",
+        "in",
+        4
+       ],
+       [
+        "a",
+        "auf",
+        3
+       ],
+       [
+        "o",
+        "oder",
+        2
+       ],
+       [
+        "f",
+        "für",
+        2
+       ],
+       [
+        "b",
+        "bei",
+        2
+       ],
+       [
+        "ü",
+        "über",
+        2
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 11936,
+      "words": 1610,
+      "shortcut_uses": 776,
+      "saved_keystrokes": 1709,
+      "saving_share_of_all_keystrokes": 0.1431802949061662,
+      "misfires": 1,
+      "misfires_per_10k_words": 6.211180124223603,
+      "misfires_in_capitals": 1,
+      "net_saving_share_if_misfire_costs_10": 0.14234249329758714,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        1
+       ]
+      ]
+     }
+    },
+    "real_text_greedy": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "saving_share_of_all_keystrokes": 0.11127852057954217,
+      "misfires_per_10k_words": 30.385826250555436,
+      "net_saving_share_if_misfire_costs_10": 0.1070521223965515
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.12179602190718336,
+      "misfires_per_10k_words": 18.930265659513637,
+      "net_saving_share_if_misfire_costs_10": 0.11924436749242037
+     },
+     "Tweets (GermEval 2018)": {
+      "saving_share_of_all_keystrokes": 0.14124949709753434,
+      "misfires_per_10k_words": 114.46076262939043,
+      "net_saving_share_if_misfire_costs_10": 0.12425344642138711
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "saving_share_of_all_keystrokes": 0.1468795809793619,
+      "misfires_per_10k_words": 19.228770398087516,
+      "net_saving_share_if_misfire_costs_10": 0.1438324576285145
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.1392426273458445,
+      "misfires_per_10k_words": 6.211180124223603,
+      "net_saving_share_if_misfire_costs_10": 0.13840482573726542
+     }
+    }
+   },
+   {
+    "n": 300,
+    "optimal_weight": 971133460223,
+    "greedy_weight": 925958900262,
+    "optimal_saving_rate": 0.17492106842510538,
+    "greedy_saving_rate": 0.1676186969303777,
+    "optimal_net_rate": 0.16312691662273734,
+    "greedy_net_rate": 0.15553868391722556,
+    "real_text": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "characters": 26616044,
+      "words": 3702055,
+      "shortcut_uses": 1629204,
+      "saved_keystrokes": 3560885,
+      "saving_share_of_all_keystrokes": 0.13378716235966548,
+      "misfires": 11765,
+      "misfires_per_10k_words": 31.779646709732837,
+      "misfires_in_capitals": 7420,
+      "net_saving_share_if_misfire_costs_10": 0.12936689614730124,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        1115
+       ],
+       [
+        "de",
+        "des",
+        862
+       ],
+       [
+        "u",
+        "und",
+        736
+       ],
+       [
+        "s",
+        "sie",
+        724
+       ],
+       [
+        "al",
+        "alles",
+        643
+       ],
+       [
+        "e",
+        "ein",
+        632
+       ],
+       [
+        "g",
+        "gut",
+        483
+       ],
+       [
+        "wm",
+        "warum",
+        443
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3617261,
+      "words": 487579,
+      "shortcut_uses": 245644,
+      "saved_keystrokes": 552200,
+      "saving_share_of_all_keystrokes": 0.1526569412602519,
+      "misfires": 916,
+      "misfires_per_10k_words": 18.786699181055788,
+      "misfires_in_capitals": 454,
+      "net_saving_share_if_misfire_costs_10": 0.15012463850410573,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        157
+       ],
+       [
+        "h",
+        "hat",
+        149
+       ],
+       [
+        "b",
+        "bei",
+        142
+       ],
+       [
+        "d",
+        "die",
+        133
+       ],
+       [
+        "de",
+        "des",
+        65
+       ],
+       [
+        "z",
+        "zu",
+        53
+       ],
+       [
+        "i",
+        "in",
+        42
+       ],
+       [
+        "u",
+        "und",
+        33
+       ]
+      ]
+     },
+     "Tweets (GermEval 2018)": {
+      "characters": 608965,
+      "words": 90424,
+      "shortcut_uses": 43796,
+      "saved_keystrokes": 97937,
+      "saving_share_of_all_keystrokes": 0.1608253347893557,
+      "misfires": 1074,
+      "misfires_per_10k_words": 118.77377687339644,
+      "misfires_in_capitals": 327,
+      "net_saving_share_if_misfire_costs_10": 0.14318885321816524,
+      "worst_misfires": [
+       [
+        "u",
+        "und",
+        190
+       ],
+       [
+        "d",
+        "die",
+        177
+       ],
+       [
+        "s",
+        "sie",
+        92
+       ],
+       [
+        "gt",
+        "geht",
+        67
+       ],
+       [
+        "a",
+        "auf",
+        50
+       ],
+       [
+        "de",
+        "des",
+        43
+       ],
+       [
+        "n",
+        "nicht",
+        36
+       ],
+       [
+        "e",
+        "ein",
+        32
+       ]
+      ]
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "characters": 121426,
+      "words": 19242,
+      "shortcut_uses": 9246,
+      "saved_keystrokes": 20276,
+      "saving_share_of_all_keystrokes": 0.16698235962643915,
+      "misfires": 37,
+      "misfires_per_10k_words": 19.228770398087516,
+      "misfires_in_capitals": 37,
+      "net_saving_share_if_misfire_costs_10": 0.16393523627559173,
+      "worst_misfires": [
+       [
+        "e",
+        "ein",
+        6
+       ],
+       [
+        "g",
+        "gut",
+        4
+       ],
+       [
+        "i",
+        "in",
+        4
+       ],
+       [
+        "a",
+        "auf",
+        3
+       ],
+       [
+        "o",
+        "oder",
+        2
+       ],
+       [
+        "f",
+        "für",
+        2
+       ],
+       [
+        "b",
+        "bei",
+        2
+       ],
+       [
+        "ü",
+        "über",
+        2
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 11936,
+      "words": 1610,
+      "shortcut_uses": 827,
+      "saved_keystrokes": 1879,
+      "saving_share_of_all_keystrokes": 0.1574229222520107,
+      "misfires": 1,
+      "misfires_per_10k_words": 6.211180124223603,
+      "misfires_in_capitals": 1,
+      "net_saving_share_if_misfire_costs_10": 0.15658512064343164,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        1
+       ]
+      ]
+     }
+    },
+    "real_text_greedy": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "saving_share_of_all_keystrokes": 0.12401861824394339,
+      "misfires_per_10k_words": 32.895243317562816,
+      "net_saving_share_if_misfire_costs_10": 0.11944318246543326
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.13593572595397457,
+      "misfires_per_10k_words": 19.689117045647986,
+      "net_saving_share_if_misfire_costs_10": 0.1332817842008083
+     },
+     "Tweets (GermEval 2018)": {
+      "saving_share_of_all_keystrokes": 0.15663461775307283,
+      "misfires_per_10k_words": 119.32672741749978,
+      "net_saving_share_if_misfire_costs_10": 0.13891602965687683
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "saving_share_of_all_keystrokes": 0.16445407079208738,
+      "misfires_per_10k_words": 19.228770398087516,
+      "net_saving_share_if_misfire_costs_10": 0.16140694744123993
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.14535857908847186,
+      "misfires_per_10k_words": 6.211180124223603,
+      "net_saving_share_if_misfire_costs_10": 0.14452077747989275
+     }
+    }
+   },
+   {
+    "n": 500,
+    "optimal_weight": 1107661150328,
+    "greedy_weight": 1049877340394,
+    "optimal_saving_rate": 0.19862960742534455,
+    "greedy_saving_rate": 0.18908392756479162,
+    "optimal_net_rate": 0.18606026411889398,
+    "greedy_net_rate": 0.17635398259913862,
+    "real_text": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "characters": 26616044,
+      "words": 3702055,
+      "shortcut_uses": 1770471,
+      "saved_keystrokes": 4145252,
+      "saving_share_of_all_keystrokes": 0.15574260397225073,
+      "misfires": 13418,
+      "misfires_per_10k_words": 36.24473434349301,
+      "misfires_in_capitals": 8513,
+      "net_saving_share_if_misfire_costs_10": 0.15070128378206768,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        1115
+       ],
+       [
+        "de",
+        "des",
+        862
+       ],
+       [
+        "u",
+        "und",
+        736
+       ],
+       [
+        "s",
+        "sie",
+        724
+       ],
+       [
+        "al",
+        "alles",
+        643
+       ],
+       [
+        "e",
+        "ein",
+        632
+       ],
+       [
+        "g",
+        "gut",
+        483
+       ],
+       [
+        "wm",
+        "warum",
+        443
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3617261,
+      "words": 487579,
+      "shortcut_uses": 267607,
+      "saved_keystrokes": 650713,
+      "saving_share_of_all_keystrokes": 0.1798910833362591,
+      "misfires": 982,
+      "misfires_per_10k_words": 20.140325977944087,
+      "misfires_in_capitals": 509,
+      "net_saving_share_if_misfire_costs_10": 0.17717632208458278,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        157
+       ],
+       [
+        "h",
+        "hat",
+        149
+       ],
+       [
+        "b",
+        "bei",
+        142
+       ],
+       [
+        "d",
+        "die",
+        133
+       ],
+       [
+        "de",
+        "des",
+        65
+       ],
+       [
+        "z",
+        "zu",
+        53
+       ],
+       [
+        "un",
+        "uns",
+        48
+       ],
+       [
+        "i",
+        "in",
+        42
+       ]
+      ]
+     },
+     "Tweets (GermEval 2018)": {
+      "characters": 608965,
+      "words": 90424,
+      "shortcut_uses": 47715,
+      "saved_keystrokes": 112818,
+      "saving_share_of_all_keystrokes": 0.18526187876150518,
+      "misfires": 1119,
+      "misfires_per_10k_words": 123.75033177032647,
+      "misfires_in_capitals": 350,
+      "net_saving_share_if_misfire_costs_10": 0.16688643846526482,
+      "worst_misfires": [
+       [
+        "u",
+        "und",
+        190
+       ],
+       [
+        "d",
+        "die",
+        177
+       ],
+       [
+        "s",
+        "sie",
+        92
+       ],
+       [
+        "gt",
+        "geht",
+        67
+       ],
+       [
+        "a",
+        "auf",
+        50
+       ],
+       [
+        "de",
+        "des",
+        43
+       ],
+       [
+        "n",
+        "nicht",
+        36
+       ],
+       [
+        "e",
+        "ein",
+        32
+       ]
+      ]
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "characters": 121426,
+      "words": 19242,
+      "shortcut_uses": 10049,
+      "saved_keystrokes": 22616,
+      "saving_share_of_all_keystrokes": 0.18625335595342019,
+      "misfires": 37,
+      "misfires_per_10k_words": 19.228770398087516,
+      "misfires_in_capitals": 37,
+      "net_saving_share_if_misfire_costs_10": 0.18320623260257277,
+      "worst_misfires": [
+       [
+        "e",
+        "ein",
+        6
+       ],
+       [
+        "g",
+        "gut",
+        4
+       ],
+       [
+        "i",
+        "in",
+        4
+       ],
+       [
+        "a",
+        "auf",
+        3
+       ],
+       [
+        "o",
+        "oder",
+        2
+       ],
+       [
+        "f",
+        "für",
+        2
+       ],
+       [
+        "b",
+        "bei",
+        2
+       ],
+       [
+        "ü",
+        "über",
+        2
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 11936,
+      "words": 1610,
+      "shortcut_uses": 915,
+      "saved_keystrokes": 2377,
+      "saving_share_of_all_keystrokes": 0.19914544235924933,
+      "misfires": 1,
+      "misfires_per_10k_words": 6.211180124223603,
+      "misfires_in_capitals": 1,
+      "net_saving_share_if_misfire_costs_10": 0.19830764075067023,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        1
+       ]
+      ]
+     }
+    },
+    "real_text_greedy": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "saving_share_of_all_keystrokes": 0.14415008481350572,
+      "misfires_per_10k_words": 35.939498467742915,
+      "net_saving_share_if_misfire_costs_10": 0.13915122021890255
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.1545213353418512,
+      "misfires_per_10k_words": 20.058287990253888,
+      "net_saving_share_if_misfire_costs_10": 0.15181763218081304
+     },
+     "Tweets (GermEval 2018)": {
+      "saving_share_of_all_keystrokes": 0.1761529808773903,
+      "misfires_per_10k_words": 122.31266035565778,
+      "net_saving_share_if_misfire_costs_10": 0.1579910175461644
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "saving_share_of_all_keystrokes": 0.18859222901190847,
+      "misfires_per_10k_words": 19.228770398087516,
+      "net_saving_share_if_misfire_costs_10": 0.18554510566106105
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.17543565683646112,
+      "misfires_per_10k_words": 6.211180124223603,
+      "net_saving_share_if_misfire_costs_10": 0.17459785522788204
+     }
+    }
+   },
+   {
+    "n": 1000,
+    "optimal_weight": 1308440140593,
+    "greedy_weight": 1244984890696,
+    "optimal_saving_rate": 0.2329598103695699,
+    "greedy_saving_rate": 0.22254422753173633,
+    "optimal_net_rate": 0.2197862749200535,
+    "greedy_net_rate": 0.20912732874799497,
+    "real_text": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "characters": 26616044,
+      "words": 3702055,
+      "shortcut_uses": 1969209,
+      "saved_keystrokes": 4990912,
+      "saving_share_of_all_keystrokes": 0.18751516942187202,
+      "misfires": 14182,
+      "misfires_per_10k_words": 38.30845300785645,
+      "misfires_in_capitals": 9162,
+      "net_saving_share_if_misfire_costs_10": 0.18218680431998083,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        1115
+       ],
+       [
+        "de",
+        "des",
+        862
+       ],
+       [
+        "u",
+        "und",
+        736
+       ],
+       [
+        "s",
+        "sie",
+        724
+       ],
+       [
+        "al",
+        "alles",
+        643
+       ],
+       [
+        "e",
+        "ein",
+        632
+       ],
+       [
+        "g",
+        "gut",
+        483
+       ],
+       [
+        "wm",
+        "warum",
+        443
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3617261,
+      "words": 487579,
+      "shortcut_uses": 294851,
+      "saved_keystrokes": 778368,
+      "saving_share_of_all_keystrokes": 0.21518159734672174,
+      "misfires": 992,
+      "misfires_per_10k_words": 20.345420947169586,
+      "misfires_in_capitals": 518,
+      "net_saving_share_if_misfire_costs_10": 0.21243919086844992,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        157
+       ],
+       [
+        "h",
+        "hat",
+        149
+       ],
+       [
+        "b",
+        "bei",
+        142
+       ],
+       [
+        "d",
+        "die",
+        133
+       ],
+       [
+        "de",
+        "des",
+        65
+       ],
+       [
+        "z",
+        "zu",
+        53
+       ],
+       [
+        "un",
+        "uns",
+        48
+       ],
+       [
+        "i",
+        "in",
+        42
+       ]
+      ]
+     },
+     "Tweets (GermEval 2018)": {
+      "characters": 608965,
+      "words": 90424,
+      "shortcut_uses": 52380,
+      "saved_keystrokes": 129917,
+      "saving_share_of_all_keystrokes": 0.21334066818290048,
+      "misfires": 1158,
+      "misfires_per_10k_words": 128.06334601433247,
+      "misfires_in_capitals": 379,
+      "net_saving_share_if_misfire_costs_10": 0.19432479699161692,
+      "worst_misfires": [
+       [
+        "u",
+        "und",
+        190
+       ],
+       [
+        "d",
+        "die",
+        177
+       ],
+       [
+        "s",
+        "sie",
+        92
+       ],
+       [
+        "gt",
+        "geht",
+        67
+       ],
+       [
+        "a",
+        "auf",
+        50
+       ],
+       [
+        "de",
+        "des",
+        43
+       ],
+       [
+        "n",
+        "nicht",
+        36
+       ],
+       [
+        "e",
+        "ein",
+        32
+       ]
+      ]
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "characters": 121426,
+      "words": 19242,
+      "shortcut_uses": 11211,
+      "saved_keystrokes": 26838,
+      "saving_share_of_all_keystrokes": 0.2210235040271441,
+      "misfires": 37,
+      "misfires_per_10k_words": 19.228770398087516,
+      "misfires_in_capitals": 37,
+      "net_saving_share_if_misfire_costs_10": 0.21797638067629668,
+      "worst_misfires": [
+       [
+        "e",
+        "ein",
+        6
+       ],
+       [
+        "g",
+        "gut",
+        4
+       ],
+       [
+        "i",
+        "in",
+        4
+       ],
+       [
+        "a",
+        "auf",
+        3
+       ],
+       [
+        "o",
+        "oder",
+        2
+       ],
+       [
+        "f",
+        "für",
+        2
+       ],
+       [
+        "b",
+        "bei",
+        2
+       ],
+       [
+        "ü",
+        "über",
+        2
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 11936,
+      "words": 1610,
+      "shortcut_uses": 1026,
+      "saved_keystrokes": 2862,
+      "saving_share_of_all_keystrokes": 0.23977882037533513,
+      "misfires": 1,
+      "misfires_per_10k_words": 6.211180124223603,
+      "misfires_in_capitals": 1,
+      "net_saving_share_if_misfire_costs_10": 0.23894101876675602,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        1
+       ]
+      ]
+     }
+    },
+    "real_text_greedy": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "saving_share_of_all_keystrokes": 0.17510787854122875,
+      "misfires_per_10k_words": 38.29494699565512,
+      "net_saving_share_if_misfire_costs_10": 0.16978139200551368
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.19197757640380386,
+      "misfires_per_10k_words": 20.735101388698038,
+      "net_saving_share_if_misfire_costs_10": 0.18918264399500065
+     },
+     "Tweets (GermEval 2018)": {
+      "saving_share_of_all_keystrokes": 0.20739944003349947,
+      "misfires_per_10k_words": 128.72688666725648,
+      "net_saving_share_if_misfire_costs_10": 0.18828504101220925
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "saving_share_of_all_keystrokes": 0.21646928993790457,
+      "misfires_per_10k_words": 19.228770398087516,
+      "net_saving_share_if_misfire_costs_10": 0.21342216658705715
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.20978552278820375,
+      "misfires_per_10k_words": 6.211180124223603,
+      "net_saving_share_if_misfire_costs_10": 0.20894772117962465
+     }
+    }
+   },
+   {
+    "n": 2000,
+    "optimal_weight": 1530845401067,
+    "greedy_weight": 1469332551235,
+    "optimal_saving_rate": 0.2706954823860227,
+    "greedy_saving_rate": 0.2607621748580271,
+    "optimal_net_rate": 0.25714497565360483,
+    "greedy_net_rate": 0.2468123056690108,
+    "real_text": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "characters": 26616044,
+      "words": 3702055,
+      "shortcut_uses": 2212237,
+      "saved_keystrokes": 6059492,
+      "saving_share_of_all_keystrokes": 0.2276631343110193,
+      "misfires": 14606,
+      "misfires_per_10k_words": 39.45376284252935,
+      "misfires_in_capitals": 9478,
+      "net_saving_share_if_misfire_costs_10": 0.22217546679739483,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        1115
+       ],
+       [
+        "de",
+        "des",
+        862
+       ],
+       [
+        "u",
+        "und",
+        736
+       ],
+       [
+        "s",
+        "sie",
+        724
+       ],
+       [
+        "al",
+        "alles",
+        643
+       ],
+       [
+        "e",
+        "ein",
+        632
+       ],
+       [
+        "g",
+        "gut",
+        483
+       ],
+       [
+        "wm",
+        "warum",
+        443
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3617261,
+      "words": 487579,
+      "shortcut_uses": 331715,
+      "saved_keystrokes": 966824,
+      "saving_share_of_all_keystrokes": 0.2672806855795034,
+      "misfires": 1036,
+      "misfires_per_10k_words": 21.247838811761785,
+      "misfires_in_capitals": 559,
+      "net_saving_share_if_misfire_costs_10": 0.26441664010421145,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        157
+       ],
+       [
+        "h",
+        "hat",
+        149
+       ],
+       [
+        "b",
+        "bei",
+        142
+       ],
+       [
+        "d",
+        "die",
+        133
+       ],
+       [
+        "de",
+        "des",
+        65
+       ],
+       [
+        "z",
+        "zu",
+        53
+       ],
+       [
+        "un",
+        "uns",
+        48
+       ],
+       [
+        "i",
+        "in",
+        42
+       ]
+      ]
+     },
+     "Tweets (GermEval 2018)": {
+      "characters": 608965,
+      "words": 90424,
+      "shortcut_uses": 57596,
+      "saved_keystrokes": 150520,
+      "saving_share_of_all_keystrokes": 0.2471734828766842,
+      "misfires": 1168,
+      "misfires_per_10k_words": 129.16924710253915,
+      "misfires_in_capitals": 382,
+      "net_saving_share_if_misfire_costs_10": 0.22799339863538956,
+      "worst_misfires": [
+       [
+        "u",
+        "und",
+        190
+       ],
+       [
+        "d",
+        "die",
+        177
+       ],
+       [
+        "s",
+        "sie",
+        92
+       ],
+       [
+        "gt",
+        "geht",
+        67
+       ],
+       [
+        "a",
+        "auf",
+        50
+       ],
+       [
+        "de",
+        "des",
+        43
+       ],
+       [
+        "n",
+        "nicht",
+        36
+       ],
+       [
+        "e",
+        "ein",
+        32
+       ]
+      ]
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "characters": 121426,
+      "words": 19242,
+      "shortcut_uses": 12153,
+      "saved_keystrokes": 30203,
+      "saving_share_of_all_keystrokes": 0.2487358555828241,
+      "misfires": 37,
+      "misfires_per_10k_words": 19.228770398087516,
+      "misfires_in_capitals": 37,
+      "net_saving_share_if_misfire_costs_10": 0.24568873223197668,
+      "worst_misfires": [
+       [
+        "e",
+        "ein",
+        6
+       ],
+       [
+        "g",
+        "gut",
+        4
+       ],
+       [
+        "i",
+        "in",
+        4
+       ],
+       [
+        "a",
+        "auf",
+        3
+       ],
+       [
+        "o",
+        "oder",
+        2
+       ],
+       [
+        "f",
+        "für",
+        2
+       ],
+       [
+        "b",
+        "bei",
+        2
+       ],
+       [
+        "ü",
+        "über",
+        2
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 11936,
+      "words": 1610,
+      "shortcut_uses": 1160,
+      "saved_keystrokes": 3599,
+      "saving_share_of_all_keystrokes": 0.30152479892761397,
+      "misfires": 1,
+      "misfires_per_10k_words": 6.211180124223603,
+      "misfires_in_capitals": 1,
+      "net_saving_share_if_misfire_costs_10": 0.30068699731903487,
+      "worst_misfires": [
+       [
+        "a",
+        "auf",
+        1
+       ]
+      ]
+     }
+    },
+    "real_text_greedy": {
+     "News (10kGNAD, Austrian newspaper articles)": {
+      "saving_share_of_all_keystrokes": 0.213425669118972,
+      "misfires_per_10k_words": 40.42079331614468,
+      "net_saving_share_if_misfire_costs_10": 0.20780349626713873
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.24267062841193932,
+      "misfires_per_10k_words": 22.027199694818687,
+      "net_saving_share_if_misfire_costs_10": 0.23970153107558453
+     },
+     "Tweets (GermEval 2018)": {
+      "saving_share_of_all_keystrokes": 0.2409645874557651,
+      "misfires_per_10k_words": 135.91524374059983,
+      "net_saving_share_if_misfire_costs_10": 0.22078280360940283
+     },
+     "Fiction (Kafka, Die Verwandlung, 1915)": {
+      "saving_share_of_all_keystrokes": 0.2472205293759162,
+      "misfires_per_10k_words": 21.82725288431556,
+      "net_saving_share_if_misfire_costs_10": 0.24376163259927858
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.2708612600536193,
+      "misfires_per_10k_words": 6.211180124223603,
+      "net_saving_share_if_misfire_costs_10": 0.2700234584450402
+     }
+    }
+   }
+  ],
+  "en_safe": [
+   {
+    "n": 25,
+    "optimal_weight": 259361550020,
+    "greedy_weight": 240457800026,
+    "optimal_saving_rate": 0.05047823032690034,
+    "greedy_saving_rate": 0.04708688697577822,
+    "optimal_net_rate": 0.0501623386777244,
+    "greedy_net_rate": 0.04650622114689135,
+    "real_text": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "characters": 6127073,
+      "words": 1023444,
+      "shortcut_uses": 188924,
+      "saved_keystrokes": 264945,
+      "saving_share_of_all_keystrokes": 0.04324169142427387,
+      "misfires": 31,
+      "misfires_per_10k_words": 0.3028988396043164,
+      "misfires_in_capitals": 10,
+      "net_saving_share_if_misfire_costs_10": 0.043191096303243,
+      "worst_misfires": [
+       [
+        "ad",
+        "and",
+        13
+       ],
+       [
+        "tr",
+        "there",
+        7
+       ],
+       [
+        "fm",
+        "from",
+        2
+       ],
+       [
+        "ti",
+        "their",
+        2
+       ],
+       [
+        "yr",
+        "your",
+        2
+       ],
+       [
+        "tt",
+        "that",
+        2
+       ],
+       [
+        "ts",
+        "this",
+        1
+       ],
+       [
+        "pe",
+        "people",
+        1
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3059826,
+      "words": 499978,
+      "shortcut_uses": 108278,
+      "saved_keystrokes": 161094,
+      "saving_share_of_all_keystrokes": 0.05264809175423701,
+      "misfires": 7,
+      "misfires_per_10k_words": 0.14000616027105192,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.05262521463638782,
+      "worst_misfires": [
+       [
+        "ad",
+        "and",
+        7
+       ]
+      ]
+     },
+     "Web and chat (NLTK webtext)": {
+      "characters": 1709975,
+      "words": 306843,
+      "shortcut_uses": 43291,
+      "saved_keystrokes": 65001,
+      "saving_share_of_all_keystrokes": 0.038012836444977265,
+      "misfires": 32,
+      "misfires_per_10k_words": 1.0428786056713042,
+      "misfires_in_capitals": 9,
+      "net_saving_share_if_misfire_costs_10": 0.03782569920612874,
+      "worst_misfires": [
+       [
+        "ad",
+        "and",
+        10
+       ],
+       [
+        "nt",
+        "not",
+        6
+       ],
+       [
+        "fo",
+        "for",
+        5
+       ],
+       [
+        "ts",
+        "this",
+        3
+       ],
+       [
+        "tr",
+        "there",
+        2
+       ],
+       [
+        "yr",
+        "your",
+        2
+       ],
+       [
+        "fm",
+        "from",
+        1
+       ],
+       [
+        "jt",
+        "just",
+        1
+       ]
+      ]
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "characters": 880781,
+      "words": 161975,
+      "shortcut_uses": 28902,
+      "saved_keystrokes": 42183,
+      "saving_share_of_all_keystrokes": 0.04789272248152492,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.04789272248152492,
+      "worst_misfires": []
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 10637,
+      "words": 1723,
+      "shortcut_uses": 318,
+      "saved_keystrokes": 396,
+      "saving_share_of_all_keystrokes": 0.03722854188210962,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.03722854188210962,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "saving_share_of_all_keystrokes": 0.039784902187390295,
+      "misfires_per_10k_words": 0.47877558518101626,
+      "net_saving_share_if_misfire_costs_10": 0.039704929254147946
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.04456625965005853,
+      "misfires_per_10k_words": 0.18000792034849533,
+      "net_saving_share_if_misfire_costs_10": 0.04453684621282387
+     },
+     "Web and chat (NLTK webtext)": {
+      "saving_share_of_all_keystrokes": 0.03708124387783447,
+      "misfires_per_10k_words": 1.5643179085069563,
+      "net_saving_share_if_misfire_costs_10": 0.036800538019561686
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "saving_share_of_all_keystrokes": 0.044538880834168765,
+      "misfires_per_10k_words": 0.06173792251890724,
+      "net_saving_share_if_misfire_costs_10": 0.0445275272740897
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.03675848453511328,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.03675848453511328
+     }
+    }
+   },
+   {
+    "n": 50,
+    "optimal_weight": 349476160040,
+    "greedy_weight": 325593600053,
+    "optimal_saving_rate": 0.06816909296841125,
+    "greedy_saving_rate": 0.0639084605918176,
+    "optimal_net_rate": 0.06759113483749075,
+    "greedy_net_rate": 0.06297208061294948,
+    "real_text": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "characters": 6127073,
+      "words": 1023444,
+      "shortcut_uses": 233959,
+      "saved_keystrokes": 361302,
+      "saving_share_of_all_keystrokes": 0.05896812393128007,
+      "misfires": 1233,
+      "misfires_per_10k_words": 12.04755707200394,
+      "misfires_in_capitals": 16,
+      "net_saving_share_if_misfire_costs_10": 0.056955743794794025,
+      "worst_misfires": [
+       [
+        "af",
+        "after",
+        1005
+       ],
+       [
+        "th",
+        "these",
+        176
+       ],
+       [
+        "ad",
+        "and",
+        13
+       ],
+       [
+        "mo",
+        "more",
+        8
+       ],
+       [
+        "tr",
+        "there",
+        7
+       ],
+       [
+        "cu",
+        "could",
+        6
+       ],
+       [
+        "bw",
+        "between",
+        5
+       ],
+       [
+        "fm",
+        "from",
+        2
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3059826,
+      "words": 499978,
+      "shortcut_uses": 126708,
+      "saved_keystrokes": 207688,
+      "saving_share_of_all_keystrokes": 0.06787575502659302,
+      "misfires": 23,
+      "misfires_per_10k_words": 0.4600202408905992,
+      "misfires_in_capitals": 1,
+      "net_saving_share_if_misfire_costs_10": 0.06780058735365999,
+      "worst_misfires": [
+       [
+        "th",
+        "these",
+        15
+       ],
+       [
+        "ad",
+        "and",
+        7
+       ],
+       [
+        "sn",
+        "something",
+        1
+       ]
+      ]
+     },
+     "Web and chat (NLTK webtext)": {
+      "characters": 1709975,
+      "words": 306843,
+      "shortcut_uses": 55095,
+      "saved_keystrokes": 91852,
+      "saving_share_of_all_keystrokes": 0.0537154051959824,
+      "misfires": 168,
+      "misfires_per_10k_words": 5.475112679774347,
+      "misfires_in_capitals": 29,
+      "net_saving_share_if_misfire_costs_10": 0.05273293469202766,
+      "worst_misfires": [
+       [
+        "th",
+        "these",
+        108
+       ],
+       [
+        "hs",
+        "his",
+        16
+       ],
+       [
+        "ad",
+        "and",
+        10
+       ],
+       [
+        "nt",
+        "not",
+        6
+       ],
+       [
+        "fo",
+        "for",
+        5
+       ],
+       [
+        "au",
+        "about",
+        4
+       ],
+       [
+        "ts",
+        "this",
+        3
+       ],
+       [
+        "tm",
+        "time",
+        3
+       ]
+      ]
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "characters": 880781,
+      "words": 161975,
+      "shortcut_uses": 37986,
+      "saved_keystrokes": 61500,
+      "saving_share_of_all_keystrokes": 0.06982439448625709,
+      "misfires": 6,
+      "misfires_per_10k_words": 0.37042753511344345,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.06975627312578268,
+      "worst_misfires": [
+       [
+        "th",
+        "these",
+        6
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 10637,
+      "words": 1723,
+      "shortcut_uses": 373,
+      "saved_keystrokes": 515,
+      "saving_share_of_all_keystrokes": 0.04841590674062236,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.04841590674062236,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "saving_share_of_all_keystrokes": 0.056429880956208614,
+      "misfires_per_10k_words": 2.7065476958192143,
+      "net_saving_share_if_misfire_costs_10": 0.055977789068287584
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.06104758898054988,
+      "misfires_per_10k_words": 0.48002112092932087,
+      "net_saving_share_if_misfire_costs_10": 0.060969153147924095
+     },
+     "Web and chat (NLTK webtext)": {
+      "saving_share_of_all_keystrokes": 0.049783183964677846,
+      "misfires_per_10k_words": 13.850731481572009,
+      "net_saving_share_if_misfire_costs_10": 0.047297767511220924
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "saving_share_of_all_keystrokes": 0.07111983569127854,
+      "misfires_per_10k_words": 0.5556413026701651,
+      "net_saving_share_if_misfire_costs_10": 0.07101765365056693
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.047287769107831154,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.047287769107831154
+     }
+    }
+   },
+   {
+    "n": 100,
+    "optimal_weight": 462703500083,
+    "greedy_weight": 430020720097,
+    "optimal_saving_rate": 0.0905894781092812,
+    "greedy_saving_rate": 0.0846093762931071,
+    "optimal_net_rate": 0.08949009471283793,
+    "greedy_net_rate": 0.08316901635989951,
+    "real_text": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "characters": 6127073,
+      "words": 1023444,
+      "shortcut_uses": 277381,
+      "saved_keystrokes": 474350,
+      "saving_share_of_all_keystrokes": 0.07741869568062923,
+      "misfires": 1262,
+      "misfires_per_10k_words": 12.330914050988623,
+      "misfires_in_capitals": 24,
+      "net_saving_share_if_misfire_costs_10": 0.07535898462446913,
+      "worst_misfires": [
+       [
+        "af",
+        "after",
+        1005
+       ],
+       [
+        "th",
+        "there",
+        176
+       ],
+       [
+        "ad",
+        "and",
+        13
+       ],
+       [
+        "lt",
+        "little",
+        8
+       ],
+       [
+        "mo",
+        "more",
+        8
+       ],
+       [
+        "tr",
+        "their",
+        7
+       ],
+       [
+        "ab",
+        "about",
+        6
+       ],
+       [
+        "cu",
+        "could",
+        6
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3059826,
+      "words": 499978,
+      "shortcut_uses": 145025,
+      "saved_keystrokes": 264813,
+      "saving_share_of_all_keystrokes": 0.08654511727137426,
+      "misfires": 28,
+      "misfires_per_10k_words": 0.5600246410842077,
+      "misfires_in_capitals": 5,
+      "net_saving_share_if_misfire_costs_10": 0.08645360879997752,
+      "worst_misfires": [
+       [
+        "th",
+        "there",
+        15
+       ],
+       [
+        "ad",
+        "and",
+        7
+       ],
+       [
+        "dg",
+        "during",
+        4
+       ],
+       [
+        "sn",
+        "someone",
+        1
+       ],
+       [
+        "ta",
+        "than",
+        1
+       ]
+      ]
+     },
+     "Web and chat (NLTK webtext)": {
+      "characters": 1709975,
+      "words": 306843,
+      "shortcut_uses": 66874,
+      "saved_keystrokes": 121406,
+      "saving_share_of_all_keystrokes": 0.07099869881138614,
+      "misfires": 452,
+      "misfires_per_10k_words": 14.730660305107172,
+      "misfires_in_capitals": 40,
+      "net_saving_share_if_misfire_costs_10": 0.06835538531265077,
+      "worst_misfires": [
+       [
+        "ha",
+        "has",
+        244
+       ],
+       [
+        "th",
+        "there",
+        108
+       ],
+       [
+        "hs",
+        "his",
+        16
+       ],
+       [
+        "ad",
+        "and",
+        10
+       ],
+       [
+        "oy",
+        "only",
+        7
+       ],
+       [
+        "nt",
+        "not",
+        6
+       ],
+       [
+        "ta",
+        "than",
+        6
+       ],
+       [
+        "br",
+        "better",
+        5
+       ]
+      ]
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "characters": 880781,
+      "words": 161975,
+      "shortcut_uses": 48059,
+      "saved_keystrokes": 84977,
+      "saving_share_of_all_keystrokes": 0.09647914748388078,
+      "misfires": 8,
+      "misfires_per_10k_words": 0.4939033801512579,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.09638831900324825,
+      "worst_misfires": [
+       [
+        "th",
+        "there",
+        6
+       ],
+       [
+        "ha",
+        "has",
+        2
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 10637,
+      "words": 1723,
+      "shortcut_uses": 472,
+      "saved_keystrokes": 843,
+      "saving_share_of_all_keystrokes": 0.07925166870358184,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.07925166870358184,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "saving_share_of_all_keystrokes": 0.07282629079170429,
+      "misfires_per_10k_words": 13.386174524448823,
+      "net_saving_share_if_misfire_costs_10": 0.07059031286227535
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.0774370830236752,
+      "misfires_per_10k_words": 0.8000352015488682,
+      "net_saving_share_if_misfire_costs_10": 0.07730635663596558
+     },
+     "Web and chat (NLTK webtext)": {
+      "saving_share_of_all_keystrokes": 0.070306875831518,
+      "misfires_per_10k_words": 16.816417516449782,
+      "net_saving_share_if_misfire_costs_10": 0.0672892878550856
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "saving_share_of_all_keystrokes": 0.09962408362578212,
+      "misfires_per_10k_words": 1.79039975304831,
+      "net_saving_share_if_misfire_costs_10": 0.0992948303834892
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.06392779919150136,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.06392779919150136
+     }
+    }
+   },
+   {
+    "n": 200,
+    "optimal_weight": 607944580156,
+    "greedy_weight": 563010220170,
+    "optimal_saving_rate": 0.11996967981707504,
+    "greedy_saving_rate": 0.11150851822246112,
+    "optimal_net_rate": 0.11758073592345093,
+    "greedy_net_rate": 0.10889011626688738,
+    "real_text": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "characters": 6127073,
+      "words": 1023444,
+      "shortcut_uses": 333146,
+      "saved_keystrokes": 626280,
+      "saving_share_of_all_keystrokes": 0.10221520128779273,
+      "misfires": 1515,
+      "misfires_per_10k_words": 14.802959419372238,
+      "misfires_in_capitals": 55,
+      "net_saving_share_if_misfire_costs_10": 0.09974256875999356,
+      "worst_misfires": [
+       [
+        "af",
+        "after",
+        1005
+       ],
+       [
+        "th",
+        "there",
+        176
+       ],
+       [
+        "mg",
+        "making",
+        33
+       ],
+       [
+        "al",
+        "all",
+        28
+       ],
+       [
+        "hr",
+        "her",
+        26
+       ],
+       [
+        "lo",
+        "look",
+        22
+       ],
+       [
+        "ye",
+        "year",
+        15
+       ],
+       [
+        "ad",
+        "and",
+        13
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3059826,
+      "words": 499978,
+      "shortcut_uses": 170355,
+      "saved_keystrokes": 352660,
+      "saving_share_of_all_keystrokes": 0.11525491972419347,
+      "misfires": 113,
+      "misfires_per_10k_words": 2.2600994443755527,
+      "misfires_in_capitals": 84,
+      "net_saving_share_if_misfire_costs_10": 0.11488561767891377,
+      "worst_misfires": [
+       [
+        "ec",
+        "education",
+        41
+       ],
+       [
+        "sv",
+        "service",
+        20
+       ],
+       [
+        "th",
+        "there",
+        15
+       ],
+       [
+        "tse",
+        "those",
+        12
+       ],
+       [
+        "ad",
+        "and",
+        7
+       ],
+       [
+        "nl",
+        "national",
+        4
+       ],
+       [
+        "dg",
+        "during",
+        4
+       ],
+       [
+        "al",
+        "all",
+        2
+       ]
+      ]
+     },
+     "Web and chat (NLTK webtext)": {
+      "characters": 1709975,
+      "words": 306843,
+      "shortcut_uses": 81672,
+      "saved_keystrokes": 156534,
+      "saving_share_of_all_keystrokes": 0.09154168920598255,
+      "misfires": 734,
+      "misfires_per_10k_words": 23.92102801758554,
+      "misfires_in_capitals": 205,
+      "net_saving_share_if_misfire_costs_10": 0.08724922878989459,
+      "worst_misfires": [
+       [
+        "ha",
+        "has",
+        244
+       ],
+       [
+        "th",
+        "there",
+        108
+       ],
+       [
+        "ui",
+        "united",
+        74
+       ],
+       [
+        "ie",
+        "international",
+        72
+       ],
+       [
+        "nd",
+        "need",
+        23
+       ],
+       [
+        "ho",
+        "however",
+        19
+       ],
+       [
+        "aw",
+        "always",
+        19
+       ],
+       [
+        "hs",
+        "his",
+        16
+       ]
+      ]
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "characters": 880781,
+      "words": 161975,
+      "shortcut_uses": 61276,
+      "saved_keystrokes": 112423,
+      "saving_share_of_all_keystrokes": 0.12764012847688586,
+      "misfires": 17,
+      "misfires_per_10k_words": 1.049544682821423,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.12744711795554173,
+      "worst_misfires": [
+       [
+        "ye",
+        "year",
+        7
+       ],
+       [
+        "th",
+        "there",
+        6
+       ],
+       [
+        "ha",
+        "has",
+        2
+       ],
+       [
+        "se",
+        "state",
+        1
+       ],
+       [
+        "al",
+        "all",
+        1
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 10637,
+      "words": 1723,
+      "shortcut_uses": 600,
+      "saved_keystrokes": 1415,
+      "saving_share_of_all_keystrokes": 0.1330262291999624,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.1330262291999624,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "saving_share_of_all_keystrokes": 0.09460373656393518,
+      "misfires_per_10k_words": 15.389215237961237,
+      "net_saving_share_if_misfire_costs_10": 0.09203317799543109
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.09639633103320254,
+      "misfires_per_10k_words": 4.340190968402609,
+      "net_saving_share_if_misfire_costs_10": 0.09568714037987781
+     },
+     "Web and chat (NLTK webtext)": {
+      "saving_share_of_all_keystrokes": 0.0904527843974327,
+      "misfires_per_10k_words": 21.11829176484391,
+      "net_saving_share_if_misfire_costs_10": 0.08666325531075016
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "saving_share_of_all_keystrokes": 0.13021057447878645,
+      "misfires_per_10k_words": 1.8521376755672172,
+      "net_saving_share_if_misfire_costs_10": 0.12986996767641446
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.08714863213312024,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.08714863213312024
+     }
+    }
+   },
+   {
+    "n": 300,
+    "optimal_weight": 698520870209,
+    "greedy_weight": 646359000247,
+    "optimal_saving_rate": 0.1381633581027999,
+    "greedy_saving_rate": 0.1284845814800414,
+    "optimal_net_rate": 0.13509882422586808,
+    "greedy_net_rate": 0.12501035356009887,
+    "real_text": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "characters": 6127073,
+      "words": 1023444,
+      "shortcut_uses": 363807,
+      "saved_keystrokes": 718627,
+      "saving_share_of_all_keystrokes": 0.11728716142275439,
+      "misfires": 1584,
+      "misfires_per_10k_words": 15.477153610749587,
+      "misfires_in_capitals": 60,
+      "net_saving_share_if_misfire_costs_10": 0.11470191394814457,
+      "worst_misfires": [
+       [
+        "af",
+        "after",
+        1005
+       ],
+       [
+        "th",
+        "there",
+        176
+       ],
+       [
+        "mg",
+        "making",
+        33
+       ],
+       [
+        "al",
+        "all",
+        28
+       ],
+       [
+        "hr",
+        "her",
+        26
+       ],
+       [
+        "ma",
+        "many",
+        24
+       ],
+       [
+        "lo",
+        "look",
+        22
+       ],
+       [
+        "ye",
+        "year",
+        15
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3059826,
+      "words": 499978,
+      "shortcut_uses": 187041,
+      "saved_keystrokes": 409924,
+      "saving_share_of_all_keystrokes": 0.1339697093887038,
+      "misfires": 184,
+      "misfires_per_10k_words": 3.6801619271247934,
+      "misfires_in_capitals": 155,
+      "net_saving_share_if_misfire_costs_10": 0.13336836800523952,
+      "worst_misfires": [
+       [
+        "ec",
+        "education",
+        41
+       ],
+       [
+        "fr",
+        "friend",
+        40
+       ],
+       [
+        "pt",
+        "part",
+        24
+       ],
+       [
+        "sv",
+        "service",
+        20
+       ],
+       [
+        "th",
+        "there",
+        15
+       ],
+       [
+        "tse",
+        "those",
+        12
+       ],
+       [
+        "ad",
+        "and",
+        7
+       ],
+       [
+        "es",
+        "especially",
+        6
+       ]
+      ]
+     },
+     "Web and chat (NLTK webtext)": {
+      "characters": 1709975,
+      "words": 306843,
+      "shortcut_uses": 89944,
+      "saved_keystrokes": 178169,
+      "saving_share_of_all_keystrokes": 0.10419392096375678,
+      "misfires": 933,
+      "misfires_per_10k_words": 30.406429346603964,
+      "misfires_in_capitals": 314,
+      "net_saving_share_if_misfire_costs_10": 0.09873770084357958,
+      "worst_misfires": [
+       [
+        "ha",
+        "has",
+        244
+       ],
+       [
+        "th",
+        "there",
+        108
+       ],
+       [
+        "os",
+        "others",
+        82
+       ],
+       [
+        "ui",
+        "united",
+        74
+       ],
+       [
+        "ie",
+        "international",
+        72
+       ],
+       [
+        "ma",
+        "many",
+        34
+       ],
+       [
+        "nd",
+        "need",
+        23
+       ],
+       [
+        "rc",
+        "research",
+        20
+       ]
+      ]
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "characters": 880781,
+      "words": 161975,
+      "shortcut_uses": 67628,
+      "saved_keystrokes": 127723,
+      "saving_share_of_all_keystrokes": 0.14501107539785713,
+      "misfires": 29,
+      "misfires_per_10k_words": 1.79039975304831,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.14468182215556422,
+      "worst_misfires": [
+       [
+        "ma",
+        "many",
+        12
+       ],
+       [
+        "ye",
+        "year",
+        7
+       ],
+       [
+        "th",
+        "there",
+        6
+       ],
+       [
+        "ha",
+        "has",
+        2
+       ],
+       [
+        "se",
+        "state",
+        1
+       ],
+       [
+        "al",
+        "all",
+        1
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 10637,
+      "words": 1723,
+      "shortcut_uses": 662,
+      "saved_keystrokes": 1613,
+      "saving_share_of_all_keystrokes": 0.1516405001410172,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.1516405001410172,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "saving_share_of_all_keystrokes": 0.10815131466525697,
+      "misfires_per_10k_words": 16.688748969166852,
+      "net_saving_share_if_misfire_costs_10": 0.10536368670652366
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.11707463104111149,
+      "misfires_per_10k_words": 4.860213849409374,
+      "net_saving_share_if_misfire_costs_10": 0.1162804682357755
+     },
+     "Web and chat (NLTK webtext)": {
+      "saving_share_of_all_keystrokes": 0.10245003581923712,
+      "misfires_per_10k_words": 29.49391056664157,
+      "net_saving_share_if_misfire_costs_10": 0.09715756078305239
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "saving_share_of_all_keystrokes": 0.1422760027748101,
+      "misfires_per_10k_words": 1.8521376755672172,
+      "net_saving_share_if_misfire_costs_10": 0.1419353959724381
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.12757356397480493,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.12757356397480493
+     }
+    }
+   },
+   {
+    "n": 500,
+    "optimal_weight": 825815190325,
+    "greedy_weight": 764269460388,
+    "optimal_saving_rate": 0.16363782927459142,
+    "greedy_saving_rate": 0.15200396707149935,
+    "optimal_net_rate": 0.15971843646827882,
+    "greedy_net_rate": 0.1478150616140347,
+    "real_text": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "characters": 6127073,
+      "words": 1023444,
+      "shortcut_uses": 400354,
+      "saved_keystrokes": 857126,
+      "saving_share_of_all_keystrokes": 0.1398915926087383,
+      "misfires": 1759,
+      "misfires_per_10k_words": 17.187066414967504,
+      "misfires_in_capitals": 76,
+      "net_saving_share_if_misfire_costs_10": 0.1370207275154058,
+      "worst_misfires": [
+       [
+        "af",
+        "after",
+        1005
+       ],
+       [
+        "th",
+        "there",
+        176
+       ],
+       [
+        "du",
+        "during",
+        71
+       ],
+       [
+        "mg",
+        "making",
+        33
+       ],
+       [
+        "cm",
+        "come",
+        30
+       ],
+       [
+        "al",
+        "all",
+        28
+       ],
+       [
+        "hr",
+        "her",
+        26
+       ],
+       [
+        "ma",
+        "many",
+        24
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3059826,
+      "words": 499978,
+      "shortcut_uses": 214669,
+      "saved_keystrokes": 534260,
+      "saving_share_of_all_keystrokes": 0.17460469974436454,
+      "misfires": 190,
+      "misfires_per_10k_words": 3.8001672073571235,
+      "misfires_in_capitals": 158,
+      "net_saving_share_if_misfire_costs_10": 0.1739837494027438,
+      "worst_misfires": [
+       [
+        "ec",
+        "each",
+        41
+       ],
+       [
+        "fr",
+        "friend",
+        40
+       ],
+       [
+        "pt",
+        "part",
+        24
+       ],
+       [
+        "sv",
+        "service",
+        20
+       ],
+       [
+        "th",
+        "there",
+        15
+       ],
+       [
+        "tse",
+        "those",
+        12
+       ],
+       [
+        "ad",
+        "and",
+        7
+       ],
+       [
+        "es",
+        "especially",
+        6
+       ]
+      ]
+     },
+     "Web and chat (NLTK webtext)": {
+      "characters": 1709975,
+      "words": 306843,
+      "shortcut_uses": 98156,
+      "saved_keystrokes": 203469,
+      "saving_share_of_all_keystrokes": 0.11898945891021799,
+      "misfires": 1062,
+      "misfires_per_10k_words": 34.61053372571641,
+      "misfires_in_capitals": 376,
+      "net_saving_share_if_misfire_costs_10": 0.11277884179593269,
+      "worst_misfires": [
+       [
+        "ha",
+        "has",
+        244
+       ],
+       [
+        "th",
+        "there",
+        108
+       ],
+       [
+        "os",
+        "others",
+        82
+       ],
+       [
+        "ui",
+        "united",
+        74
+       ],
+       [
+        "ie",
+        "international",
+        72
+       ],
+       [
+        "ma",
+        "many",
+        34
+       ],
+       [
+        "nd",
+        "need",
+        23
+       ],
+       [
+        "eh",
+        "enough",
+        21
+       ]
+      ]
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "characters": 880781,
+      "words": 161975,
+      "shortcut_uses": 72988,
+      "saved_keystrokes": 145535,
+      "saving_share_of_all_keystrokes": 0.16523403661068983,
+      "misfires": 29,
+      "misfires_per_10k_words": 1.79039975304831,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.16490478336839692,
+      "worst_misfires": [
+       [
+        "ma",
+        "many",
+        12
+       ],
+       [
+        "ye",
+        "year",
+        7
+       ],
+       [
+        "th",
+        "there",
+        6
+       ],
+       [
+        "ha",
+        "has",
+        2
+       ],
+       [
+        "se",
+        "see",
+        1
+       ],
+       [
+        "al",
+        "all",
+        1
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 10637,
+      "words": 1723,
+      "shortcut_uses": 725,
+      "saved_keystrokes": 1857,
+      "saving_share_of_all_keystrokes": 0.17457929867443828,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.17457929867443828,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "saving_share_of_all_keystrokes": 0.12815548305038965,
+      "misfires_per_10k_words": 18.5354547977222,
+      "net_saving_share_if_misfire_costs_10": 0.12505938806343583
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.1405400176349897,
+      "misfires_per_10k_words": 5.160227049990199,
+      "net_saving_share_if_misfire_costs_10": 0.1396968324342626
+     },
+     "Web and chat (NLTK webtext)": {
+      "saving_share_of_all_keystrokes": 0.12382754133832366,
+      "misfires_per_10k_words": 36.53334115492287,
+      "net_saving_share_if_misfire_costs_10": 0.1172718899399114
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "saving_share_of_all_keystrokes": 0.1618325100110016,
+      "misfires_per_10k_words": 1.9138755980861244,
+      "net_saving_share_if_misfire_costs_10": 0.16148054964855055
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.15521293597818933,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.15521293597818933
+     }
+    }
+   },
+   {
+    "n": 1000,
+    "optimal_weight": 1023682830578,
+    "greedy_weight": 961511120700,
+    "optimal_saving_rate": 0.20249680349485827,
+    "greedy_saving_rate": 0.19078302938849886,
+    "optimal_net_rate": 0.1979874226423746,
+    "greedy_net_rate": 0.1859629788757744,
+    "real_text": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "characters": 6127073,
+      "words": 1023444,
+      "shortcut_uses": 464203,
+      "saved_keystrokes": 1071270,
+      "saving_share_of_all_keystrokes": 0.17484204937659467,
+      "misfires": 1854,
+      "misfires_per_10k_words": 18.115304794400085,
+      "misfires_in_capitals": 92,
+      "net_saving_share_if_misfire_costs_10": 0.1718161347188127,
+      "worst_misfires": [
+       [
+        "af",
+        "after",
+        1005
+       ],
+       [
+        "th",
+        "there",
+        176
+       ],
+       [
+        "du",
+        "during",
+        71
+       ],
+       [
+        "mg",
+        "making",
+        33
+       ],
+       [
+        "cm",
+        "come",
+        30
+       ],
+       [
+        "al",
+        "all",
+        28
+       ],
+       [
+        "hr",
+        "her",
+        26
+       ],
+       [
+        "ma",
+        "may",
+        24
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3059826,
+      "words": 499978,
+      "shortcut_uses": 252748,
+      "saved_keystrokes": 686073,
+      "saving_share_of_all_keystrokes": 0.22421961248776892,
+      "misfires": 235,
+      "misfires_per_10k_words": 4.7002068090996,
+      "misfires_in_capitals": 173,
+      "net_saving_share_if_misfire_costs_10": 0.22345159495997485,
+      "worst_misfires": [
+       [
+        "ec",
+        "each",
+        41
+       ],
+       [
+        "fr",
+        "four",
+        40
+       ],
+       [
+        "da",
+        "days",
+        35
+       ],
+       [
+        "pt",
+        "part",
+        24
+       ],
+       [
+        "sv",
+        "service",
+        20
+       ],
+       [
+        "th",
+        "there",
+        15
+       ],
+       [
+        "tse",
+        "those",
+        12
+       ],
+       [
+        "ad",
+        "and",
+        7
+       ]
+      ]
+     },
+     "Web and chat (NLTK webtext)": {
+      "characters": 1709975,
+      "words": 306843,
+      "shortcut_uses": 116422,
+      "saved_keystrokes": 253269,
+      "saving_share_of_all_keystrokes": 0.1481126917060191,
+      "misfires": 1233,
+      "misfires_per_10k_words": 40.18341627477244,
+      "misfires_in_capitals": 404,
+      "net_saving_share_if_misfire_costs_10": 0.14090205997163702,
+      "worst_misfires": [
+       [
+        "ha",
+        "has",
+        244
+       ],
+       [
+        "th",
+        "there",
+        108
+       ],
+       [
+        "os",
+        "others",
+        82
+       ],
+       [
+        "ui",
+        "united",
+        74
+       ],
+       [
+        "ie",
+        "international",
+        72
+       ],
+       [
+        "ni",
+        "nice",
+        69
+       ],
+       [
+        "ma",
+        "may",
+        34
+       ],
+       [
+        "ew",
+        "everywhere",
+        33
+       ]
+      ]
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "characters": 880781,
+      "words": 161975,
+      "shortcut_uses": 81610,
+      "saved_keystrokes": 170329,
+      "saving_share_of_all_keystrokes": 0.19338405347072654,
+      "misfires": 30,
+      "misfires_per_10k_words": 1.8521376755672172,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.19304344666835457,
+      "worst_misfires": [
+       [
+        "ma",
+        "may",
+        12
+       ],
+       [
+        "ye",
+        "year",
+        7
+       ],
+       [
+        "th",
+        "there",
+        6
+       ],
+       [
+        "ha",
+        "has",
+        2
+       ],
+       [
+        "rd",
+        "read",
+        1
+       ],
+       [
+        "se",
+        "see",
+        1
+       ],
+       [
+        "al",
+        "all",
+        1
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 10637,
+      "words": 1723,
+      "shortcut_uses": 873,
+      "saved_keystrokes": 2479,
+      "saving_share_of_all_keystrokes": 0.23305443264078218,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.23305443264078218,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "saving_share_of_all_keystrokes": 0.1616597354071022,
+      "misfires_per_10k_words": 18.994688522283585,
+      "net_saving_share_if_misfire_costs_10": 0.1584869316882629
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.18973954728144674,
+      "misfires_per_10k_words": 6.3002772121973365,
+      "net_saving_share_if_misfire_costs_10": 0.18871007697823342
+     },
+     "Web and chat (NLTK webtext)": {
+      "saving_share_of_all_keystrokes": 0.14806356818082136,
+      "misfires_per_10k_words": 41.78032413970663,
+      "net_saving_share_if_misfire_costs_10": 0.14056638254945247
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "saving_share_of_all_keystrokes": 0.18793434463277478,
+      "misfires_per_10k_words": 1.9138755980861244,
+      "net_saving_share_if_misfire_costs_10": 0.18758238427032373
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.2067312212089875,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.2067312212089875
+     }
+    }
+   },
+   {
+    "n": 2000,
+    "optimal_weight": 1244836521150,
+    "greedy_weight": 1185962921297,
+    "optimal_saving_rate": 0.2458749352913373,
+    "greedy_saving_rate": 0.2351155106079928,
+    "optimal_net_rate": 0.24076009383287478,
+    "greedy_net_rate": 0.22937352761912075,
+    "real_text": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "characters": 6127073,
+      "words": 1023444,
+      "shortcut_uses": 533829,
+      "saved_keystrokes": 1327400,
+      "saving_share_of_all_keystrokes": 0.21664504405284546,
+      "misfires": 1948,
+      "misfires_per_10k_words": 19.03377224352285,
+      "misfires_in_capitals": 114,
+      "net_saving_share_if_misfire_costs_10": 0.2134657119312925,
+      "worst_misfires": [
+       [
+        "af",
+        "after",
+        1005
+       ],
+       [
+        "th",
+        "there",
+        176
+       ],
+       [
+        "du",
+        "during",
+        71
+       ],
+       [
+        "mg",
+        "making",
+        33
+       ],
+       [
+        "sen",
+        "seen",
+        30
+       ],
+       [
+        "cm",
+        "come",
+        30
+       ],
+       [
+        "al",
+        "all",
+        28
+       ],
+       [
+        "hr",
+        "her",
+        26
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3059826,
+      "words": 499978,
+      "shortcut_uses": 288520,
+      "saved_keystrokes": 842424,
+      "saving_share_of_all_keystrokes": 0.275317616099739,
+      "misfires": 273,
+      "misfires_per_10k_words": 5.460240250571025,
+      "misfires_in_capitals": 205,
+      "net_saving_share_if_misfire_costs_10": 0.2744254085036208,
+      "worst_misfires": [
+       [
+        "ec",
+        "each",
+        41
+       ],
+       [
+        "fr",
+        "four",
+        40
+       ],
+       [
+        "da",
+        "days",
+        35
+       ],
+       [
+        "pt",
+        "part",
+        24
+       ],
+       [
+        "sv",
+        "service",
+        20
+       ],
+       [
+        "th",
+        "there",
+        15
+       ],
+       [
+        "pse",
+        "processes",
+        12
+       ],
+       [
+        "cen",
+        "center",
+        12
+       ]
+      ]
+     },
+     "Web and chat (NLTK webtext)": {
+      "characters": 1709975,
+      "words": 306843,
+      "shortcut_uses": 137607,
+      "saved_keystrokes": 313415,
+      "saving_share_of_all_keystrokes": 0.18328630535534146,
+      "misfires": 1376,
+      "misfires_per_10k_words": 44.84378004386608,
+      "misfires_in_capitals": 451,
+      "net_saving_share_if_misfire_costs_10": 0.17523940408485505,
+      "worst_misfires": [
+       [
+        "ha",
+        "has",
+        244
+       ],
+       [
+        "th",
+        "there",
+        108
+       ],
+       [
+        "os",
+        "others",
+        82
+       ],
+       [
+        "ui",
+        "union",
+        74
+       ],
+       [
+        "ie",
+        "international",
+        72
+       ],
+       [
+        "ni",
+        "night",
+        69
+       ],
+       [
+        "js",
+        "jesus",
+        65
+       ],
+       [
+        "ma",
+        "may",
+        34
+       ]
+      ]
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "characters": 880781,
+      "words": 161975,
+      "shortcut_uses": 90146,
+      "saved_keystrokes": 198245,
+      "saving_share_of_all_keystrokes": 0.22507865178744774,
+      "misfires": 30,
+      "misfires_per_10k_words": 1.8521376755672172,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.22473804498507574,
+      "worst_misfires": [
+       [
+        "ma",
+        "may",
+        12
+       ],
+       [
+        "ye",
+        "year",
+        7
+       ],
+       [
+        "th",
+        "there",
+        6
+       ],
+       [
+        "ha",
+        "has",
+        2
+       ],
+       [
+        "rd",
+        "read",
+        1
+       ],
+       [
+        "se",
+        "see",
+        1
+       ],
+       [
+        "al",
+        "all",
+        1
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 10637,
+      "words": 1723,
+      "shortcut_uses": 1028,
+      "saved_keystrokes": 3141,
+      "saving_share_of_all_keystrokes": 0.29529002538309673,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.29529002538309673,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "saving_share_of_all_keystrokes": 0.2033078437289714,
+      "misfires_per_10k_words": 20.645975744642598,
+      "net_saving_share_if_misfire_costs_10": 0.1998592149954799
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.24779350198344613,
+      "misfires_per_10k_words": 9.660425058702582,
+      "net_saving_share_if_misfire_costs_10": 0.24621498085185237
+     },
+     "Web and chat (NLTK webtext)": {
+      "saving_share_of_all_keystrokes": 0.18478457287387243,
+      "misfires_per_10k_words": 46.99471716806315,
+      "net_saving_share_if_misfire_costs_10": 0.17635170104826095
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "saving_share_of_all_keystrokes": 0.22060648447230355,
+      "misfires_per_10k_words": 1.9756135206050316,
+      "net_saving_share_if_misfire_costs_10": 0.22024317054977344
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.26163391933815927,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.26163391933815927
+     }
+    }
+   }
+  ],
+  "en_short": [
+   {
+    "n": 25,
+    "optimal_weight": 364482860031,
+    "greedy_weight": 340234460038,
+    "optimal_saving_rate": 0.07390509968105755,
+    "greedy_saving_rate": 0.07010345305488229,
+    "optimal_net_rate": 0.07049353562833661,
+    "greedy_net_rate": 0.06580372538779428,
+    "real_text": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "characters": 6127073,
+      "words": 1023444,
+      "shortcut_uses": 226928,
+      "saved_keystrokes": 403904,
+      "saving_share_of_all_keystrokes": 0.06592119924146489,
+      "misfires": 3880,
+      "misfires_per_10k_words": 37.91120960208863,
+      "misfires_in_capitals": 1440,
+      "net_saving_share_if_misfire_costs_10": 0.05958864860921357,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        2246
+       ],
+       [
+        "b",
+        "but",
+        284
+       ],
+       [
+        "p",
+        "people",
+        239
+       ],
+       [
+        "o",
+        "of",
+        206
+       ],
+       [
+        "n",
+        "not",
+        183
+       ],
+       [
+        "f",
+        "for",
+        146
+       ],
+       [
+        "j",
+        "just",
+        135
+       ],
+       [
+        "l",
+        "like",
+        134
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3059826,
+      "words": 499978,
+      "shortcut_uses": 126856,
+      "saved_keystrokes": 235581,
+      "saving_share_of_all_keystrokes": 0.07699163285755464,
+      "misfires": 209,
+      "misfires_per_10k_words": 4.180183928092836,
+      "misfires_in_capitals": 123,
+      "net_saving_share_if_misfire_costs_10": 0.07630858748177184,
+      "worst_misfires": [
+       [
+        "b",
+        "but",
+        87
+       ],
+       [
+        "p",
+        "people",
+        57
+       ],
+       [
+        "h",
+        "have",
+        48
+       ],
+       [
+        "ad",
+        "and",
+        7
+       ],
+       [
+        "o",
+        "of",
+        3
+       ],
+       [
+        "y",
+        "you",
+        3
+       ],
+       [
+        "t",
+        "the",
+        2
+       ],
+       [
+        "l",
+        "like",
+        1
+       ]
+      ]
+     },
+     "Web and chat (NLTK webtext)": {
+      "characters": 1709975,
+      "words": 306843,
+      "shortcut_uses": 46262,
+      "saved_keystrokes": 91599,
+      "saving_share_of_all_keystrokes": 0.05356744981651779,
+      "misfires": 4038,
+      "misfires_per_10k_words": 131.5982440531477,
+      "misfires_in_capitals": 264,
+      "net_saving_share_if_misfire_costs_10": 0.02995306948932002,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        3548
+       ],
+       [
+        "f",
+        "for",
+        78
+       ],
+       [
+        "o",
+        "of",
+        75
+       ],
+       [
+        "n",
+        "not",
+        66
+       ],
+       [
+        "y",
+        "you",
+        61
+       ],
+       [
+        "b",
+        "but",
+        52
+       ],
+       [
+        "w",
+        "with",
+        46
+       ],
+       [
+        "l",
+        "like",
+        27
+       ]
+      ]
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "characters": 880781,
+      "words": 161975,
+      "shortcut_uses": 34046,
+      "saved_keystrokes": 61723,
+      "saving_share_of_all_keystrokes": 0.07007757887602026,
+      "misfires": 38,
+      "misfires_per_10k_words": 2.346041055718475,
+      "misfires_in_capitals": 9,
+      "net_saving_share_if_misfire_costs_10": 0.06964614359301574,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        19
+       ],
+       [
+        "o",
+        "of",
+        8
+       ],
+       [
+        "f",
+        "for",
+        4
+       ],
+       [
+        "w",
+        "with",
+        4
+       ],
+       [
+        "l",
+        "like",
+        2
+       ],
+       [
+        "n",
+        "not",
+        1
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 10637,
+      "words": 1723,
+      "shortcut_uses": 409,
+      "saved_keystrokes": 650,
+      "saving_share_of_all_keystrokes": 0.06110745510952336,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.06110745510952336,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "saving_share_of_all_keystrokes": 0.061944259518370355,
+      "misfires_per_10k_words": 44.29162709439891,
+      "net_saving_share_if_misfire_costs_10": 0.05454594714311385
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.0699706453896398,
+      "misfires_per_10k_words": 6.22027369204245,
+      "net_saving_share_if_misfire_costs_10": 0.06895424772519744
+     },
+     "Web and chat (NLTK webtext)": {
+      "saving_share_of_all_keystrokes": 0.052421819032441995,
+      "misfires_per_10k_words": 172.10755989219243,
+      "net_saving_share_if_misfire_costs_10": 0.021538326583721984
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "saving_share_of_all_keystrokes": 0.06595283049929551,
+      "misfires_per_10k_words": 2.8399444358697328,
+      "net_saving_share_if_misfire_costs_10": 0.06543056673565846
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.06336373037510576,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.06336373037510576
+     }
+    }
+   },
+   {
+    "n": 50,
+    "optimal_weight": 458627290049,
+    "greedy_weight": 431888610066,
+    "optimal_saving_rate": 0.0935107921704221,
+    "greedy_saving_rate": 0.08888078724167686,
+    "optimal_net_rate": 0.08870172717516119,
+    "greedy_net_rate": 0.08353027935664184,
+    "real_text": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "characters": 6127073,
+      "words": 1023444,
+      "shortcut_uses": 266774,
+      "saved_keystrokes": 502971,
+      "saving_share_of_all_keystrokes": 0.08208993103232164,
+      "misfires": 5922,
+      "misfires_per_10k_words": 57.86344929473425,
+      "misfires_in_capitals": 2046,
+      "net_saving_share_if_misfire_costs_10": 0.07242463081474629,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        2246
+       ],
+       [
+        "af",
+        "after",
+        1005
+       ],
+       [
+        "m",
+        "more",
+        512
+       ],
+       [
+        "c",
+        "can",
+        361
+       ],
+       [
+        "b",
+        "but",
+        284
+       ],
+       [
+        "p",
+        "people",
+        239
+       ],
+       [
+        "o",
+        "of",
+        206
+       ],
+       [
+        "n",
+        "not",
+        183
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3059826,
+      "words": 499978,
+      "shortcut_uses": 143923,
+      "saved_keystrokes": 284817,
+      "saving_share_of_all_keystrokes": 0.09308274392073275,
+      "misfires": 380,
+      "misfires_per_10k_words": 7.600334414714247,
+      "misfires_in_capitals": 219,
+      "net_saving_share_if_misfire_costs_10": 0.09184084323749128,
+      "worst_misfires": [
+       [
+        "c",
+        "can",
+        87
+       ],
+       [
+        "b",
+        "but",
+        87
+       ],
+       [
+        "m",
+        "more",
+        70
+       ],
+       [
+        "p",
+        "people",
+        57
+       ],
+       [
+        "h",
+        "have",
+        48
+       ],
+       [
+        "g",
+        "good",
+        13
+       ],
+       [
+        "ad",
+        "and",
+        7
+       ],
+       [
+        "o",
+        "of",
+        3
+       ]
+      ]
+     },
+     "Web and chat (NLTK webtext)": {
+      "characters": 1709975,
+      "words": 306843,
+      "shortcut_uses": 58815,
+      "saved_keystrokes": 125645,
+      "saving_share_of_all_keystrokes": 0.07347768242225763,
+      "misfires": 5365,
+      "misfires_per_10k_words": 174.8451162320796,
+      "misfires_in_capitals": 372,
+      "net_saving_share_if_misfire_costs_10": 0.042102954721560254,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        3548
+       ],
+       [
+        "m",
+        "more",
+        1183
+       ],
+       [
+        "f",
+        "for",
+        78
+       ],
+       [
+        "o",
+        "of",
+        75
+       ],
+       [
+        "n",
+        "not",
+        66
+       ],
+       [
+        "c",
+        "can",
+        63
+       ],
+       [
+        "y",
+        "you",
+        61
+       ],
+       [
+        "b",
+        "but",
+        52
+       ]
+      ]
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "characters": 880781,
+      "words": 161975,
+      "shortcut_uses": 42356,
+      "saved_keystrokes": 82692,
+      "saving_share_of_all_keystrokes": 0.09388485900581416,
+      "misfires": 46,
+      "misfires_per_10k_words": 2.8399444358697328,
+      "misfires_in_capitals": 14,
+      "net_saving_share_if_misfire_costs_10": 0.09336259524217712,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        19
+       ],
+       [
+        "o",
+        "of",
+        8
+       ],
+       [
+        "c",
+        "can",
+        5
+       ],
+       [
+        "f",
+        "for",
+        4
+       ],
+       [
+        "w",
+        "with",
+        4
+       ],
+       [
+        "l",
+        "like",
+        2
+       ],
+       [
+        "m",
+        "more",
+        2
+       ],
+       [
+        "k",
+        "know",
+        1
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 10637,
+      "words": 1723,
+      "shortcut_uses": 453,
+      "saved_keystrokes": 755,
+      "saving_share_of_all_keystrokes": 0.07097865939644636,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.07097865939644636,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "saving_share_of_all_keystrokes": 0.07908621294376614,
+      "misfires_per_10k_words": 53.075693442924084,
+      "net_saving_share_if_misfire_costs_10": 0.07022064205861428
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.08698305067020151,
+      "misfires_per_10k_words": 8.000352015488682,
+      "net_saving_share_if_misfire_costs_10": 0.08567578679310522
+     },
+     "Web and chat (NLTK webtext)": {
+      "saving_share_of_all_keystrokes": 0.06769982017280954,
+      "misfires_per_10k_words": 186.21901102518225,
+      "net_saving_share_if_misfire_costs_10": 0.03428412696092048
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "saving_share_of_all_keystrokes": 0.09245431043585182,
+      "misfires_per_10k_words": 3.333847816020991,
+      "net_saving_share_if_misfire_costs_10": 0.09184121819158224
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.07191877409043904,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.07191877409043904
+     }
+    }
+   },
+   {
+    "n": 100,
+    "optimal_weight": 575233090097,
+    "greedy_weight": 543033220114,
+    "optimal_saving_rate": 0.1166508370130723,
+    "greedy_saving_rate": 0.11107188258468507,
+    "optimal_net_rate": 0.11125410485561148,
+    "greedy_net_rate": 0.10502642467588284,
+    "real_text": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "characters": 6127073,
+      "words": 1023444,
+      "shortcut_uses": 314785,
+      "saved_keystrokes": 620132,
+      "saving_share_of_all_keystrokes": 0.101211785790703,
+      "misfires": 6129,
+      "misfires_per_10k_words": 59.8860318688663,
+      "misfires_in_capitals": 2059,
+      "net_saving_share_if_misfire_costs_10": 0.09120864073269569,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        2246
+       ],
+       [
+        "af",
+        "after",
+        1005
+       ],
+       [
+        "m",
+        "more",
+        512
+       ],
+       [
+        "c",
+        "can",
+        361
+       ],
+       [
+        "b",
+        "but",
+        284
+       ],
+       [
+        "p",
+        "people",
+        239
+       ],
+       [
+        "o",
+        "of",
+        206
+       ],
+       [
+        "n",
+        "not",
+        183
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3059826,
+      "words": 499978,
+      "shortcut_uses": 163122,
+      "saved_keystrokes": 341905,
+      "saving_share_of_all_keystrokes": 0.11174001397465085,
+      "misfires": 400,
+      "misfires_per_10k_words": 8.000352015488682,
+      "misfires_in_capitals": 223,
+      "net_saving_share_if_misfire_costs_10": 0.11043275009755457,
+      "worst_misfires": [
+       [
+        "c",
+        "can",
+        87
+       ],
+       [
+        "b",
+        "but",
+        87
+       ],
+       [
+        "m",
+        "more",
+        70
+       ],
+       [
+        "p",
+        "people",
+        57
+       ],
+       [
+        "h",
+        "have",
+        48
+       ],
+       [
+        "th",
+        "there",
+        15
+       ],
+       [
+        "g",
+        "get",
+        13
+       ],
+       [
+        "ad",
+        "and",
+        7
+       ]
+      ]
+     },
+     "Web and chat (NLTK webtext)": {
+      "characters": 1709975,
+      "words": 306843,
+      "shortcut_uses": 71033,
+      "saved_keystrokes": 155064,
+      "saving_share_of_all_keystrokes": 0.09068202751502215,
+      "misfires": 5754,
+      "misfires_per_10k_words": 187.5226092822714,
+      "misfires_in_capitals": 384,
+      "net_saving_share_if_misfire_costs_10": 0.05703241275457244,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        3548
+       ],
+       [
+        "m",
+        "more",
+        1183
+       ],
+       [
+        "ha",
+        "has",
+        244
+       ],
+       [
+        "th",
+        "there",
+        108
+       ],
+       [
+        "f",
+        "for",
+        78
+       ],
+       [
+        "o",
+        "of",
+        75
+       ],
+       [
+        "n",
+        "not",
+        66
+       ],
+       [
+        "c",
+        "can",
+        63
+       ]
+      ]
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "characters": 880781,
+      "words": 161975,
+      "shortcut_uses": 52451,
+      "saved_keystrokes": 105081,
+      "saving_share_of_all_keystrokes": 0.11930434466683545,
+      "misfires": 54,
+      "misfires_per_10k_words": 3.333847816020991,
+      "misfires_in_capitals": 14,
+      "net_saving_share_if_misfire_costs_10": 0.11869125242256588,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        19
+       ],
+       [
+        "o",
+        "of",
+        8
+       ],
+       [
+        "th",
+        "there",
+        6
+       ],
+       [
+        "c",
+        "can",
+        5
+       ],
+       [
+        "f",
+        "for",
+        4
+       ],
+       [
+        "w",
+        "with",
+        4
+       ],
+       [
+        "ha",
+        "has",
+        2
+       ],
+       [
+        "l",
+        "like",
+        2
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 10637,
+      "words": 1723,
+      "shortcut_uses": 559,
+      "saved_keystrokes": 1072,
+      "saving_share_of_all_keystrokes": 0.10078029519601392,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.10078029519601392,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "saving_share_of_all_keystrokes": 0.09686615452435444,
+      "misfires_per_10k_words": 64.26340864766416,
+      "net_saving_share_if_misfire_costs_10": 0.08613182836241709
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.1044719536339648,
+      "misfires_per_10k_words": 8.320366096108229,
+      "net_saving_share_if_misfire_costs_10": 0.10311239920178468
+     },
+     "Web and chat (NLTK webtext)": {
+      "saving_share_of_all_keystrokes": 0.09035863097413704,
+      "misfires_per_10k_words": 190.2927555785858,
+      "net_saving_share_if_misfire_costs_10": 0.05621193292299595
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "saving_share_of_all_keystrokes": 0.12297949206442918,
+      "misfires_per_10k_words": 4.630344188918043,
+      "net_saving_share_if_misfire_costs_10": 0.12212797505849922
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.08987496474569898,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.08987496474569898
+     }
+    }
+   },
+   {
+    "n": 200,
+    "optimal_weight": 723361430169,
+    "greedy_weight": 677801440190,
+    "optimal_saving_rate": 0.14677462286824922,
+    "greedy_saving_rate": 0.13829894994660555,
+    "optimal_net_rate": 0.13990316235410774,
+    "greedy_net_rate": 0.13109154147763727,
+    "real_text": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "characters": 6127073,
+      "words": 1023444,
+      "shortcut_uses": 377886,
+      "saved_keystrokes": 775820,
+      "saving_share_of_all_keystrokes": 0.12662163483281494,
+      "misfires": 6660,
+      "misfires_per_10k_words": 65.07439586337894,
+      "misfires_in_capitals": 2406,
+      "net_saving_share_if_misfire_costs_10": 0.11575184431456913,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        2246
+       ],
+       [
+        "af",
+        "after",
+        1005
+       ],
+       [
+        "m",
+        "my",
+        512
+       ],
+       [
+        "c",
+        "can",
+        361
+       ],
+       [
+        "u",
+        "up",
+        329
+       ],
+       [
+        "b",
+        "be",
+        284
+       ],
+       [
+        "p",
+        "people",
+        239
+       ],
+       [
+        "o",
+        "of",
+        206
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3059826,
+      "words": 499978,
+      "shortcut_uses": 194910,
+      "saved_keystrokes": 437833,
+      "saving_share_of_all_keystrokes": 0.1430908162751738,
+      "misfires": 477,
+      "misfires_per_10k_words": 9.540419778470254,
+      "misfires_in_capitals": 294,
+      "net_saving_share_if_misfire_costs_10": 0.1415319041017365,
+      "worst_misfires": [
+       [
+        "c",
+        "can",
+        87
+       ],
+       [
+        "b",
+        "be",
+        87
+       ],
+       [
+        "m",
+        "my",
+        70
+       ],
+       [
+        "p",
+        "people",
+        57
+       ],
+       [
+        "h",
+        "have",
+        48
+       ],
+       [
+        "ec",
+        "education",
+        41
+       ],
+       [
+        "sv",
+        "service",
+        20
+       ],
+       [
+        "th",
+        "there",
+        15
+       ]
+      ]
+     },
+     "Web and chat (NLTK webtext)": {
+      "characters": 1709975,
+      "words": 306843,
+      "shortcut_uses": 88344,
+      "saved_keystrokes": 190950,
+      "saving_share_of_all_keystrokes": 0.111668299244141,
+      "misfires": 6036,
+      "misfires_per_10k_words": 196.71297699474977,
+      "misfires_in_capitals": 557,
+      "net_saving_share_if_misfire_costs_10": 0.07636953756633869,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        3548
+       ],
+       [
+        "m",
+        "my",
+        1183
+       ],
+       [
+        "ha",
+        "has",
+        244
+       ],
+       [
+        "th",
+        "there",
+        108
+       ],
+       [
+        "f",
+        "for",
+        78
+       ],
+       [
+        "o",
+        "of",
+        75
+       ],
+       [
+        "ui",
+        "united",
+        74
+       ],
+       [
+        "ie",
+        "international",
+        72
+       ]
+      ]
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "characters": 880781,
+      "words": 161975,
+      "shortcut_uses": 68377,
+      "saved_keystrokes": 133835,
+      "saving_share_of_all_keystrokes": 0.1519503713181824,
+      "misfires": 56,
+      "misfires_per_10k_words": 3.457323661058805,
+      "misfires_in_capitals": 14,
+      "net_saving_share_if_misfire_costs_10": 0.15131457195375467,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        19
+       ],
+       [
+        "o",
+        "of",
+        8
+       ],
+       [
+        "th",
+        "there",
+        6
+       ],
+       [
+        "c",
+        "can",
+        5
+       ],
+       [
+        "f",
+        "for",
+        4
+       ],
+       [
+        "w",
+        "with",
+        4
+       ],
+       [
+        "ha",
+        "has",
+        2
+       ],
+       [
+        "l",
+        "like",
+        2
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 10637,
+      "words": 1723,
+      "shortcut_uses": 722,
+      "saved_keystrokes": 1704,
+      "saving_share_of_all_keystrokes": 0.1601955438563505,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.1601955438563505,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "saving_share_of_all_keystrokes": 0.1189727950034217,
+      "misfires_per_10k_words": 66.2762202914864,
+      "net_saving_share_if_misfire_costs_10": 0.10790225610173079
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.12347532179934415,
+      "misfires_per_10k_words": 11.86052186296197,
+      "net_saving_share_if_misfire_costs_10": 0.12153730310154891
+     },
+     "Web and chat (NLTK webtext)": {
+      "saving_share_of_all_keystrokes": 0.11045073758388281,
+      "misfires_per_10k_words": 194.62721978340716,
+      "net_saving_share_if_misfire_costs_10": 0.07552625038377754
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "saving_share_of_all_keystrokes": 0.15366702960213718,
+      "misfires_per_10k_words": 4.69208211143695,
+      "net_saving_share_if_misfire_costs_10": 0.15280415903612815
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.11318980915671711,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.11318980915671711
+     }
+    }
+   },
+   {
+    "n": 300,
+    "optimal_weight": 815624760226,
+    "greedy_weight": 764390540263,
+    "optimal_saving_rate": 0.1653702086312615,
+    "greedy_saving_rate": 0.1558783888827306,
+    "optimal_net_rate": 0.1577475359977517,
+    "greedy_net_rate": 0.1478384793333038,
+    "real_text": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "characters": 6127073,
+      "words": 1023444,
+      "shortcut_uses": 409269,
+      "saved_keystrokes": 871369,
+      "saving_share_of_all_keystrokes": 0.1422161936050052,
+      "misfires": 6754,
+      "misfires_per_10k_words": 65.99286331250171,
+      "misfires_in_capitals": 2419,
+      "net_saving_share_if_misfire_costs_10": 0.13119298562298834,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        2246
+       ],
+       [
+        "af",
+        "after",
+        1005
+       ],
+       [
+        "m",
+        "my",
+        512
+       ],
+       [
+        "c",
+        "can",
+        361
+       ],
+       [
+        "u",
+        "up",
+        329
+       ],
+       [
+        "b",
+        "be",
+        284
+       ],
+       [
+        "p",
+        "people",
+        239
+       ],
+       [
+        "o",
+        "of",
+        206
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3059826,
+      "words": 499978,
+      "shortcut_uses": 210980,
+      "saved_keystrokes": 493317,
+      "saving_share_of_all_keystrokes": 0.1612238735143763,
+      "misfires": 548,
+      "misfires_per_10k_words": 10.960482261219493,
+      "misfires_in_capitals": 365,
+      "net_saving_share_if_misfire_costs_10": 0.1594329220027544,
+      "worst_misfires": [
+       [
+        "c",
+        "can",
+        87
+       ],
+       [
+        "b",
+        "be",
+        87
+       ],
+       [
+        "m",
+        "my",
+        70
+       ],
+       [
+        "p",
+        "people",
+        57
+       ],
+       [
+        "h",
+        "have",
+        48
+       ],
+       [
+        "ec",
+        "education",
+        41
+       ],
+       [
+        "fr",
+        "friend",
+        40
+       ],
+       [
+        "pt",
+        "part",
+        24
+       ]
+      ]
+     },
+     "Web and chat (NLTK webtext)": {
+      "characters": 1709975,
+      "words": 306843,
+      "shortcut_uses": 96857,
+      "saved_keystrokes": 213216,
+      "saving_share_of_all_keystrokes": 0.12468954224476966,
+      "misfires": 6256,
+      "misfires_per_10k_words": 203.88276740873997,
+      "misfires_in_capitals": 666,
+      "net_saving_share_if_misfire_costs_10": 0.08810421204988376,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        3548
+       ],
+       [
+        "m",
+        "my",
+        1183
+       ],
+       [
+        "ha",
+        "has",
+        244
+       ],
+       [
+        "th",
+        "there",
+        108
+       ],
+       [
+        "os",
+        "others",
+        82
+       ],
+       [
+        "f",
+        "for",
+        78
+       ],
+       [
+        "o",
+        "of",
+        75
+       ],
+       [
+        "ui",
+        "united",
+        74
+       ]
+      ]
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "characters": 880781,
+      "words": 161975,
+      "shortcut_uses": 74743,
+      "saved_keystrokes": 149364,
+      "saving_share_of_all_keystrokes": 0.16958131476496427,
+      "misfires": 68,
+      "misfires_per_10k_words": 4.198178731285692,
+      "misfires_in_capitals": 14,
+      "net_saving_share_if_misfire_costs_10": 0.16880927267958779,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        19
+       ],
+       [
+        "ma",
+        "many",
+        12
+       ],
+       [
+        "o",
+        "of",
+        8
+       ],
+       [
+        "th",
+        "there",
+        6
+       ],
+       [
+        "c",
+        "can",
+        5
+       ],
+       [
+        "f",
+        "for",
+        4
+       ],
+       [
+        "w",
+        "with",
+        4
+       ],
+       [
+        "ha",
+        "has",
+        2
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 10637,
+      "words": 1723,
+      "shortcut_uses": 783,
+      "saved_keystrokes": 1901,
+      "saving_share_of_all_keystrokes": 0.17871580332800602,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.17871580332800602,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "saving_share_of_all_keystrokes": 0.13276551462664146,
+      "misfires_per_10k_words": 67.55621216207237,
+      "net_saving_share_if_misfire_costs_10": 0.12148117053607815
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.14377614936274155,
+      "misfires_per_10k_words": 12.380544743968734,
+      "net_saving_share_if_misfire_costs_10": 0.14175315851293505
+     },
+     "Web and chat (NLTK webtext)": {
+      "saving_share_of_all_keystrokes": 0.12332402520504686,
+      "misfires_per_10k_words": 200.33046215817208,
+      "net_saving_share_if_misfire_costs_10": 0.08737613122998875
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "saving_share_of_all_keystrokes": 0.1668893856702177,
+      "misfires_per_10k_words": 4.69208211143695,
+      "net_saving_share_if_misfire_costs_10": 0.16602651510420866
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.1507943969164238,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.1507943969164238
+     }
+    }
+   },
+   {
+    "n": 500,
+    "optimal_weight": 944389030346,
+    "greedy_weight": 883334640404,
+    "optimal_saving_rate": 0.1911662672883082,
+    "greedy_saving_rate": 0.17967899598497517,
+    "optimal_net_rate": 0.18265144685628085,
+    "greedy_net_rate": 0.17084310059623625,
+    "real_text": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "characters": 6127073,
+      "words": 1023444,
+      "shortcut_uses": 445758,
+      "saved_keystrokes": 1010151,
+      "saving_share_of_all_keystrokes": 0.16486681324018826,
+      "misfires": 6941,
+      "misfires_per_10k_words": 67.82002728043743,
+      "misfires_in_capitals": 2437,
+      "net_saving_share_if_misfire_costs_10": 0.15353840243130773,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        2246
+       ],
+       [
+        "af",
+        "after",
+        1005
+       ],
+       [
+        "m",
+        "my",
+        512
+       ],
+       [
+        "c",
+        "can",
+        361
+       ],
+       [
+        "u",
+        "up",
+        329
+       ],
+       [
+        "b",
+        "be",
+        284
+       ],
+       [
+        "p",
+        "people",
+        239
+       ],
+       [
+        "o",
+        "of",
+        206
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3059826,
+      "words": 499978,
+      "shortcut_uses": 239482,
+      "saved_keystrokes": 621440,
+      "saving_share_of_all_keystrokes": 0.20309651594567796,
+      "misfires": 554,
+      "misfires_per_10k_words": 11.080487541451824,
+      "misfires_in_capitals": 368,
+      "net_saving_share_if_misfire_costs_10": 0.20128595547589961,
+      "worst_misfires": [
+       [
+        "c",
+        "can",
+        87
+       ],
+       [
+        "b",
+        "be",
+        87
+       ],
+       [
+        "m",
+        "my",
+        70
+       ],
+       [
+        "p",
+        "people",
+        57
+       ],
+       [
+        "h",
+        "have",
+        48
+       ],
+       [
+        "ec",
+        "each",
+        41
+       ],
+       [
+        "fr",
+        "friend",
+        40
+       ],
+       [
+        "pt",
+        "part",
+        24
+       ]
+      ]
+     },
+     "Web and chat (NLTK webtext)": {
+      "characters": 1709975,
+      "words": 306843,
+      "shortcut_uses": 105006,
+      "saved_keystrokes": 238287,
+      "saving_share_of_all_keystrokes": 0.1393511601046799,
+      "misfires": 6391,
+      "misfires_per_10k_words": 208.28241152641579,
+      "misfires_in_capitals": 733,
+      "net_saving_share_if_misfire_costs_10": 0.1019763446834018,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        3548
+       ],
+       [
+        "m",
+        "my",
+        1183
+       ],
+       [
+        "ha",
+        "has",
+        244
+       ],
+       [
+        "th",
+        "there",
+        108
+       ],
+       [
+        "os",
+        "others",
+        82
+       ],
+       [
+        "f",
+        "for",
+        78
+       ],
+       [
+        "o",
+        "of",
+        75
+       ],
+       [
+        "ui",
+        "united",
+        74
+       ]
+      ]
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "characters": 880781,
+      "words": 161975,
+      "shortcut_uses": 80085,
+      "saved_keystrokes": 167240,
+      "saving_share_of_all_keystrokes": 0.189876938762303,
+      "misfires": 68,
+      "misfires_per_10k_words": 4.198178731285692,
+      "misfires_in_capitals": 14,
+      "net_saving_share_if_misfire_costs_10": 0.1891048966769265,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        19
+       ],
+       [
+        "ma",
+        "many",
+        12
+       ],
+       [
+        "o",
+        "of",
+        8
+       ],
+       [
+        "th",
+        "there",
+        6
+       ],
+       [
+        "c",
+        "can",
+        5
+       ],
+       [
+        "f",
+        "for",
+        4
+       ],
+       [
+        "w",
+        "with",
+        4
+       ],
+       [
+        "ha",
+        "has",
+        2
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 10637,
+      "words": 1723,
+      "shortcut_uses": 845,
+      "saved_keystrokes": 2145,
+      "saving_share_of_all_keystrokes": 0.20165460186142709,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.20165460186142709,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "saving_share_of_all_keystrokes": 0.15322830330240883,
+      "misfires_per_10k_words": 69.442001711867,
+      "net_saving_share_if_misfire_costs_10": 0.1416289637809114
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.16871220781835308,
+      "misfires_per_10k_words": 12.68055794454956,
+      "net_saving_share_if_misfire_costs_10": 0.16664019457315546
+     },
+     "Web and chat (NLTK webtext)": {
+      "saving_share_of_all_keystrokes": 0.14473018611383207,
+      "misfires_per_10k_words": 210.07485912991334,
+      "net_saving_share_if_misfire_costs_10": 0.1070337285632831
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "saving_share_of_all_keystrokes": 0.1867683340126547,
+      "misfires_per_10k_words": 4.753820033955857,
+      "net_saving_share_if_misfire_costs_10": 0.18589410988656657
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.1821942276957789,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.1821942276957789
+     }
+    }
+   },
+   {
+    "n": 1000,
+    "optimal_weight": 1143432610598,
+    "greedy_weight": 1081343160715,
+    "optimal_saving_rate": 0.2302352892442458,
+    "greedy_saving_rate": 0.2186148262779473,
+    "optimal_net_rate": 0.22114786805513137,
+    "greedy_net_rate": 0.20913933394815354,
+    "real_text": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "characters": 6127073,
+      "words": 1023444,
+      "shortcut_uses": 510148,
+      "saved_keystrokes": 1226227,
+      "saving_share_of_all_keystrokes": 0.20013259185911444,
+      "misfires": 7034,
+      "misfires_per_10k_words": 68.72872379925037,
+      "misfires_in_capitals": 2453,
+      "net_saving_share_if_misfire_costs_10": 0.18865239568714132,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        2246
+       ],
+       [
+        "af",
+        "after",
+        1005
+       ],
+       [
+        "m",
+        "my",
+        512
+       ],
+       [
+        "c",
+        "can",
+        361
+       ],
+       [
+        "u",
+        "up",
+        329
+       ],
+       [
+        "b",
+        "be",
+        284
+       ],
+       [
+        "p",
+        "people",
+        239
+       ],
+       [
+        "o",
+        "of",
+        206
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3059826,
+      "words": 499978,
+      "shortcut_uses": 277634,
+      "saved_keystrokes": 773054,
+      "saving_share_of_all_keystrokes": 0.2526463923111968,
+      "misfires": 594,
+      "misfires_per_10k_words": 11.880522743000691,
+      "misfires_in_capitals": 383,
+      "net_saving_share_if_misfire_costs_10": 0.25070510545370883,
+      "worst_misfires": [
+       [
+        "c",
+        "can",
+        87
+       ],
+       [
+        "b",
+        "be",
+        87
+       ],
+       [
+        "m",
+        "my",
+        70
+       ],
+       [
+        "p",
+        "people",
+        57
+       ],
+       [
+        "h",
+        "have",
+        48
+       ],
+       [
+        "ec",
+        "each",
+        41
+       ],
+       [
+        "fr",
+        "friend",
+        40
+       ],
+       [
+        "da",
+        "days",
+        35
+       ]
+      ]
+     },
+     "Web and chat (NLTK webtext)": {
+      "characters": 1709975,
+      "words": 306843,
+      "shortcut_uses": 123170,
+      "saved_keystrokes": 288498,
+      "saving_share_of_all_keystrokes": 0.16871474729162708,
+      "misfires": 6561,
+      "misfires_per_10k_words": 213.8227041190446,
+      "misfires_in_capitals": 763,
+      "net_saving_share_if_misfire_costs_10": 0.13034576528896621,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        3548
+       ],
+       [
+        "m",
+        "my",
+        1183
+       ],
+       [
+        "ha",
+        "has",
+        244
+       ],
+       [
+        "th",
+        "there",
+        108
+       ],
+       [
+        "os",
+        "others",
+        82
+       ],
+       [
+        "f",
+        "for",
+        78
+       ],
+       [
+        "o",
+        "of",
+        75
+       ],
+       [
+        "ui",
+        "united",
+        74
+       ]
+      ]
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "characters": 880781,
+      "words": 161975,
+      "shortcut_uses": 88696,
+      "saved_keystrokes": 192157,
+      "saving_share_of_all_keystrokes": 0.21816660441131222,
+      "misfires": 69,
+      "misfires_per_10k_words": 4.259916653804599,
+      "misfires_in_capitals": 14,
+      "net_saving_share_if_misfire_costs_10": 0.21738320876585668,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        19
+       ],
+       [
+        "ma",
+        "may",
+        12
+       ],
+       [
+        "o",
+        "of",
+        8
+       ],
+       [
+        "th",
+        "there",
+        6
+       ],
+       [
+        "c",
+        "can",
+        5
+       ],
+       [
+        "f",
+        "for",
+        4
+       ],
+       [
+        "w",
+        "with",
+        4
+       ],
+       [
+        "ha",
+        "has",
+        2
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 10637,
+      "words": 1723,
+      "shortcut_uses": 994,
+      "saved_keystrokes": 2767,
+      "saving_share_of_all_keystrokes": 0.260129735827771,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.260129735827771,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "saving_share_of_all_keystrokes": 0.18683178738036907,
+      "misfires_per_10k_words": 69.90123543642838,
+      "net_saving_share_if_misfire_costs_10": 0.1751557391269861
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.21783068710443013,
+      "misfires_per_10k_words": 13.820608106756698,
+      "net_saving_share_if_misfire_costs_10": 0.2155723887567463
+     },
+     "Web and chat (NLTK webtext)": {
+      "saving_share_of_all_keystrokes": 0.16917440313454876,
+      "misfires_per_10k_words": 215.5499718096877,
+      "net_saving_share_if_misfire_costs_10": 0.13049547508004503
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "saving_share_of_all_keystrokes": 0.2130325245435585,
+      "misfires_per_10k_words": 4.753820033955857,
+      "net_saving_share_if_misfire_costs_10": 0.2121583004174704
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.2327723982325844,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.2327723982325844
+     }
+    }
+   },
+   {
+    "n": 2000,
+    "optimal_weight": 1365262021171,
+    "greedy_weight": 1306995801312,
+    "optimal_saving_rate": 0.2736878479215403,
+    "greedy_saving_rate": 0.2631768506584698,
+    "optimal_net_rate": 0.26405122822204813,
+    "greedy_net_rate": 0.25278213355049484,
+    "real_text": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "characters": 6127073,
+      "words": 1023444,
+      "shortcut_uses": 579950,
+      "saved_keystrokes": 1482524,
+      "saving_share_of_all_keystrokes": 0.2419628426166948,
+      "misfires": 7117,
+      "misfires_per_10k_words": 69.53971101496516,
+      "misfires_in_capitals": 2474,
+      "net_saving_share_if_misfire_costs_10": 0.23034718208841318,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        2246
+       ],
+       [
+        "af",
+        "after",
+        1005
+       ],
+       [
+        "m",
+        "my",
+        512
+       ],
+       [
+        "c",
+        "can",
+        361
+       ],
+       [
+        "u",
+        "up",
+        329
+       ],
+       [
+        "b",
+        "be",
+        284
+       ],
+       [
+        "p",
+        "people",
+        239
+       ],
+       [
+        "o",
+        "of",
+        206
+       ]
+      ]
+     },
+     "Parliament (Europarl sample)": {
+      "characters": 3059826,
+      "words": 499978,
+      "shortcut_uses": 313411,
+      "saved_keystrokes": 928802,
+      "saving_share_of_all_keystrokes": 0.3035473258936946,
+      "misfires": 632,
+      "misfires_per_10k_words": 12.640556184472116,
+      "misfires_in_capitals": 415,
+      "net_saving_share_if_misfire_costs_10": 0.3014818489678825,
+      "worst_misfires": [
+       [
+        "c",
+        "can",
+        87
+       ],
+       [
+        "b",
+        "be",
+        87
+       ],
+       [
+        "m",
+        "my",
+        70
+       ],
+       [
+        "p",
+        "people",
+        57
+       ],
+       [
+        "h",
+        "have",
+        48
+       ],
+       [
+        "ec",
+        "each",
+        41
+       ],
+       [
+        "fr",
+        "four",
+        40
+       ],
+       [
+        "da",
+        "days",
+        35
+       ]
+      ]
+     },
+     "Web and chat (NLTK webtext)": {
+      "characters": 1709975,
+      "words": 306843,
+      "shortcut_uses": 144634,
+      "saved_keystrokes": 351854,
+      "saving_share_of_all_keystrokes": 0.20576558136814865,
+      "misfires": 6702,
+      "misfires_per_10k_words": 218.41788797528378,
+      "misfires_in_capitals": 808,
+      "net_saving_share_if_misfire_costs_10": 0.1665720259068115,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        3548
+       ],
+       [
+        "m",
+        "my",
+        1183
+       ],
+       [
+        "ha",
+        "has",
+        244
+       ],
+       [
+        "th",
+        "there",
+        108
+       ],
+       [
+        "os",
+        "others",
+        82
+       ],
+       [
+        "f",
+        "for",
+        78
+       ],
+       [
+        "o",
+        "of",
+        75
+       ],
+       [
+        "ui",
+        "union",
+        74
+       ]
+      ]
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "characters": 880781,
+      "words": 161975,
+      "shortcut_uses": 97332,
+      "saved_keystrokes": 220153,
+      "saving_share_of_all_keystrokes": 0.24995203120866594,
+      "misfires": 69,
+      "misfires_per_10k_words": 4.259916653804599,
+      "misfires_in_capitals": 14,
+      "net_saving_share_if_misfire_costs_10": 0.24916863556321037,
+      "worst_misfires": [
+       [
+        "t",
+        "the",
+        19
+       ],
+       [
+        "ma",
+        "may",
+        12
+       ],
+       [
+        "o",
+        "of",
+        8
+       ],
+       [
+        "th",
+        "there",
+        6
+       ],
+       [
+        "c",
+        "can",
+        5
+       ],
+       [
+        "f",
+        "for",
+        4
+       ],
+       [
+        "w",
+        "with",
+        4
+       ],
+       [
+        "ha",
+        "has",
+        2
+       ]
+      ]
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "characters": 10637,
+      "words": 1723,
+      "shortcut_uses": 1150,
+      "saved_keystrokes": 3432,
+      "saving_share_of_all_keystrokes": 0.32264736297828334,
+      "misfires": 0,
+      "misfires_per_10k_words": 0.0,
+      "misfires_in_capitals": 0,
+      "net_saving_share_if_misfire_costs_10": 0.32264736297828334,
+      "worst_misfires": []
+     }
+    },
+    "real_text_greedy": {
+     "Mixed prose (Brown corpus, 500 texts)": {
+      "saving_share_of_all_keystrokes": 0.22864392182041898,
+      "misfires_per_10k_words": 71.54275172847757,
+      "net_saving_share_if_misfire_costs_10": 0.21669368065306224
+     },
+     "Parliament (Europarl sample)": {
+      "saving_share_of_all_keystrokes": 0.27573757462025617,
+      "misfires_per_10k_words": 17.16075507322322,
+      "net_saving_share_if_misfire_costs_10": 0.2729334936038847
+     },
+     "Web and chat (NLTK webtext)": {
+      "saving_share_of_all_keystrokes": 0.20591178233599908,
+      "misfires_per_10k_words": 220.7643648380442,
+      "net_saving_share_if_misfire_costs_10": 0.16629716808725273
+     },
+     "Fiction (Austen, Emma, 1815)": {
+      "saving_share_of_all_keystrokes": 0.24583068889996493,
+      "misfires_per_10k_words": 4.815557956474764,
+      "net_saving_share_if_misfire_costs_10": 0.24494511121379775
+     },
+     "Legal (Universal Declaration of Human Rights)": {
+      "saving_share_of_all_keystrokes": 0.288333176647551,
+      "misfires_per_10k_words": 0.0,
+      "net_saving_share_if_misfire_costs_10": 0.288333176647551
+     }
+    }
+   }
+  ]
+ }
+}

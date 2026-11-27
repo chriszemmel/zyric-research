@@ -1,0 +1,2002 @@
+# espanso match file. Put it into espanso/match/. Type the code, then space or punctuation.
+matches:
+  - trigger: "te"
+    replace: "the"
+    word: true
+    propagate_case: true
+  - trigger: "ad"
+    replace: "and"
+    word: true
+    propagate_case: true
+  - trigger: "tt"
+    replace: "that"
+    word: true
+    propagate_case: true
+  - trigger: "wh"
+    replace: "with"
+    word: true
+    propagate_case: true
+  - trigger: "ts"
+    replace: "this"
+    word: true
+    propagate_case: true
+  - trigger: "hv"
+    replace: "have"
+    word: true
+    propagate_case: true
+  - trigger: "fo"
+    replace: "for"
+    word: true
+    propagate_case: true
+  - trigger: "yu"
+    replace: "you"
+    word: true
+    propagate_case: true
+  - trigger: "fm"
+    replace: "from"
+    word: true
+    propagate_case: true
+  - trigger: "ab"
+    replace: "about"
+    word: true
+    propagate_case: true
+  - trigger: "po"
+    replace: "people"
+    word: true
+    propagate_case: true
+  - trigger: "yr"
+    replace: "your"
+    word: true
+    propagate_case: true
+  - trigger: "ws"
+    replace: "was"
+    word: true
+    propagate_case: true
+  - trigger: "tr"
+    replace: "their"
+    word: true
+    propagate_case: true
+  - trigger: "ty"
+    replace: "they"
+    word: true
+    propagate_case: true
+  - trigger: "th"
+    replace: "there"
+    word: true
+    propagate_case: true
+  - trigger: "wc"
+    replace: "which"
+    word: true
+    propagate_case: true
+  - trigger: "wu"
+    replace: "would"
+    word: true
+    propagate_case: true
+  - trigger: "wi"
+    replace: "will"
+    word: true
+    propagate_case: true
+  - trigger: "ae"
+    replace: "are"
+    word: true
+    propagate_case: true
+  - trigger: "jt"
+    replace: "just"
+    word: true
+    propagate_case: true
+  - trigger: "bs"
+    replace: "because"
+    word: true
+    propagate_case: true
+  - trigger: "lk"
+    replace: "like"
+    word: true
+    propagate_case: true
+  - trigger: "nt"
+    replace: "not"
+    word: true
+    propagate_case: true
+  - trigger: "wt"
+    replace: "what"
+    word: true
+    propagate_case: true
+  - trigger: "wn"
+    replace: "when"
+    word: true
+    propagate_case: true
+  - trigger: "sg"
+    replace: "something"
+    word: true
+    propagate_case: true
+  - trigger: "mo"
+    replace: "more"
+    word: true
+    propagate_case: true
+  - trigger: "wr"
+    replace: "were"
+    word: true
+    propagate_case: true
+  - trigger: "ot"
+    replace: "other"
+    word: true
+    propagate_case: true
+  - trigger: "bu"
+    replace: "but"
+    word: true
+    propagate_case: true
+  - trigger: "sd"
+    replace: "should"
+    word: true
+    propagate_case: true
+  - trigger: "ti"
+    replace: "time"
+    word: true
+    propagate_case: true
+  - trigger: "af"
+    replace: "after"
+    word: true
+    propagate_case: true
+  - trigger: "ry"
+    replace: "really"
+    word: true
+    propagate_case: true
+  - trigger: "bn"
+    replace: "been"
+    word: true
+    propagate_case: true
+  - trigger: "fi"
+    replace: "first"
+    word: true
+    propagate_case: true
+  - trigger: "tu"
+    replace: "through"
+    word: true
+    propagate_case: true
+  - trigger: "tk"
+    replace: "think"
+    word: true
+    propagate_case: true
+  - trigger: "cu"
+    replace: "could"
+    word: true
+    propagate_case: true
+  - trigger: "bf"
+    replace: "before"
+    word: true
+    propagate_case: true
+  - trigger: "hs"
+    replace: "his"
+    word: true
+    propagate_case: true
+  - trigger: "sm"
+    replace: "some"
+    word: true
+    propagate_case: true
+  - trigger: "ao"
+    replace: "also"
+    word: true
+    propagate_case: true
+  - trigger: "tm"
+    replace: "them"
+    word: true
+    propagate_case: true
+  - trigger: "oe"
+    replace: "one"
+    word: true
+    propagate_case: true
+  - trigger: "bw"
+    replace: "between"
+    word: true
+    propagate_case: true
+  - trigger: "cn"
+    replace: "can"
+    word: true
+    propagate_case: true
+  - trigger: "gm"
+    replace: "government"
+    word: true
+    propagate_case: true
+  - trigger: "eg"
+    replace: "everything"
+    word: true
+    propagate_case: true
+  - trigger: "ys"
+    replace: "years"
+    word: true
+    propagate_case: true
+  - trigger: "df"
+    replace: "different"
+    word: true
+    propagate_case: true
+  - trigger: "ri"
+    replace: "right"
+    word: true
+    propagate_case: true
+  - trigger: "bg"
+    replace: "being"
+    word: true
+    propagate_case: true
+  - trigger: "ar"
+    replace: "another"
+    word: true
+    propagate_case: true
+  - trigger: "oy"
+    replace: "only"
+    word: true
+    propagate_case: true
+  - trigger: "gd"
+    replace: "good"
+    word: true
+    propagate_case: true
+  - trigger: "gn"
+    replace: "going"
+    word: true
+    propagate_case: true
+  - trigger: "ta"
+    replace: "than"
+    word: true
+    propagate_case: true
+  - trigger: "io"
+    replace: "into"
+    word: true
+    propagate_case: true
+  - trigger: "kw"
+    replace: "know"
+    word: true
+    propagate_case: true
+  - trigger: "ie"
+    replace: "international"
+    word: true
+    propagate_case: true
+  - trigger: "sl"
+    replace: "still"
+    word: true
+    propagate_case: true
+  - trigger: "nv"
+    replace: "never"
+    word: true
+    propagate_case: true
+  - trigger: "ov"
+    replace: "over"
+    word: true
+    propagate_case: true
+  - trigger: "ir"
+    replace: "information"
+    word: true
+    propagate_case: true
+  - trigger: "mk"
+    replace: "make"
+    word: true
+    propagate_case: true
+  - trigger: "ou"
+    replace: "out"
+    word: true
+    propagate_case: true
+  - trigger: "wd"
+    replace: "world"
+    word: true
+    propagate_case: true
+  - trigger: "ag"
+    replace: "against"
+    word: true
+    propagate_case: true
+  - trigger: "tn"
+    replace: "then"
+    word: true
+    propagate_case: true
+  - trigger: "ig"
+    replace: "including"
+    word: true
+    propagate_case: true
+  - trigger: "au"
+    replace: "around"
+    word: true
+    propagate_case: true
+  - trigger: "gr"
+    replace: "great"
+    word: true
+    propagate_case: true
+  - trigger: "br"
+    replace: "better"
+    word: true
+    propagate_case: true
+  - trigger: "ths"
+    replace: "these"
+    word: true
+    propagate_case: true
+  - trigger: "tg"
+    replace: "things"
+    word: true
+    propagate_case: true
+  - trigger: "aw"
+    replace: "always"
+    word: true
+    propagate_case: true
+  - trigger: "bk"
+    replace: "back"
+    word: true
+    propagate_case: true
+  - trigger: "wo"
+    replace: "who"
+    word: true
+    propagate_case: true
+  - trigger: "wl"
+    replace: "well"
+    word: true
+    propagate_case: true
+  - trigger: "li"
+    replace: "little"
+    word: true
+    propagate_case: true
+  - trigger: "bi"
+    replace: "business"
+    word: true
+    propagate_case: true
+  - trigger: "wa"
+    replace: "want"
+    word: true
+    propagate_case: true
+  - trigger: "fw"
+    replace: "following"
+    word: true
+    propagate_case: true
+  - trigger: "whr"
+    replace: "where"
+    word: true
+    propagate_case: true
+  - trigger: "vy"
+    replace: "very"
+    word: true
+    propagate_case: true
+  - trigger: "mh"
+    replace: "much"
+    word: true
+    propagate_case: true
+  - trigger: "ha"
+    replace: "has"
+    word: true
+    propagate_case: true
+  - trigger: "uy"
+    replace: "university"
+    word: true
+    propagate_case: true
+  - trigger: "wio"
+    replace: "without"
+    word: true
+    propagate_case: true
+  - trigger: "hd"
+    replace: "had"
+    word: true
+    propagate_case: true
+  - trigger: "du"
+    replace: "during"
+    word: true
+    propagate_case: true
+  - trigger: "nn"
+    replace: "national"
+    word: true
+    propagate_case: true
+  - trigger: "cp"
+    replace: "company"
+    word: true
+    propagate_case: true
+  - trigger: "pd"
+    replace: "president"
+    word: true
+    propagate_case: true
+  - trigger: "ev"
+    replace: "even"
+    word: true
+    propagate_case: true
+  - trigger: "sc"
+    replace: "school"
+    word: true
+    propagate_case: true
+  - trigger: "si"
+    replace: "said"
+    word: true
+    propagate_case: true
+  - trigger: "al"
+    replace: "all"
+    word: true
+    propagate_case: true
+  - trigger: "mt"
+    replace: "most"
+    word: true
+    propagate_case: true
+  - trigger: "ua"
+    replace: "understand"
+    word: true
+    propagate_case: true
+  - trigger: "ge"
+    replace: "get"
+    word: true
+    propagate_case: true
+  - trigger: "hr"
+    replace: "her"
+    word: true
+    propagate_case: true
+  - trigger: "ey"
+    replace: "every"
+    word: true
+    propagate_case: true
+  - trigger: "gg"
+    replace: "getting"
+    word: true
+    propagate_case: true
+  - trigger: "dv"
+    replace: "development"
+    word: true
+    propagate_case: true
+  - trigger: "ip"
+    replace: "important"
+    word: true
+    propagate_case: true
+  - trigger: "nd"
+    replace: "need"
+    word: true
+    propagate_case: true
+  - trigger: "fy"
+    replace: "family"
+    word: true
+    propagate_case: true
+  - trigger: "wk"
+    replace: "work"
+    word: true
+    propagate_case: true
+  - trigger: "lg"
+    replace: "looking"
+    word: true
+    propagate_case: true
+  - trigger: "ayg"
+    replace: "anything"
+    word: true
+    propagate_case: true
+  - trigger: "sh"
+    replace: "she"
+    word: true
+    propagate_case: true
+  - trigger: "ee"
+    replace: "everyone"
+    word: true
+    propagate_case: true
+  - trigger: "ps"
+    replace: "please"
+    word: true
+    propagate_case: true
+  - trigger: "hw"
+    replace: "how"
+    word: true
+    propagate_case: true
+  - trigger: "sne"
+    replace: "someone"
+    word: true
+    propagate_case: true
+  - trigger: "ng"
+    replace: "nothing"
+    word: true
+    propagate_case: true
+  - trigger: "ac"
+    replace: "american"
+    word: true
+    propagate_case: true
+  - trigger: "cr"
+    replace: "children"
+    word: true
+    propagate_case: true
+  - trigger: "sn"
+    replace: "since"
+    word: true
+    propagate_case: true
+  - trigger: "aa"
+    replace: "already"
+    word: true
+    propagate_case: true
+  - trigger: "ne"
+    replace: "new"
+    word: true
+    propagate_case: true
+  - trigger: "ye"
+    replace: "year"
+    word: true
+    propagate_case: true
+  - trigger: "nu"
+    replace: "number"
+    word: true
+    propagate_case: true
+  - trigger: "bv"
+    replace: "believe"
+    word: true
+    propagate_case: true
+  - trigger: "sp"
+    replace: "support"
+    word: true
+    propagate_case: true
+  - trigger: "tse"
+    replace: "those"
+    word: true
+    propagate_case: true
+  - trigger: "thh"
+    replace: "thought"
+    word: true
+    propagate_case: true
+  - trigger: "aty"
+    replace: "actually"
+    word: true
+    propagate_case: true
+  - trigger: "hg"
+    replace: "having"
+    word: true
+    propagate_case: true
+  - trigger: "ur"
+    replace: "under"
+    word: true
+    propagate_case: true
+  - trigger: "sv"
+    replace: "service"
+    word: true
+    propagate_case: true
+  - trigger: "lf"
+    replace: "life"
+    word: true
+    propagate_case: true
+  - trigger: "hwv"
+    replace: "however"
+    word: true
+    propagate_case: true
+  - trigger: "md"
+    replace: "made"
+    word: true
+    propagate_case: true
+  - trigger: "hu"
+    replace: "house"
+    word: true
+    propagate_case: true
+  - trigger: "dw"
+    replace: "down"
+    word: true
+    propagate_case: true
+  - trigger: "ce"
+    replace: "called"
+    word: true
+    propagate_case: true
+  - trigger: "cy"
+    replace: "country"
+    word: true
+    propagate_case: true
+  - trigger: "pe"
+    replace: "place"
+    word: true
+    propagate_case: true
+  - trigger: "nw"
+    replace: "now"
+    word: true
+    propagate_case: true
+  - trigger: "pu"
+    replace: "public"
+    word: true
+    propagate_case: true
+  - trigger: "rh"
+    replace: "research"
+    word: true
+    propagate_case: true
+  - trigger: "wle"
+    replace: "while"
+    word: true
+    propagate_case: true
+  - trigger: "gl"
+    replace: "general"
+    word: true
+    propagate_case: true
+  - trigger: "tgr"
+    replace: "together"
+    word: true
+    propagate_case: true
+  - trigger: "sy"
+    replace: "system"
+    word: true
+    propagate_case: true
+  - trigger: "pn"
+    replace: "person"
+    word: true
+    propagate_case: true
+  - trigger: "fn"
+    replace: "found"
+    word: true
+    propagate_case: true
+  - trigger: "wg"
+    replace: "working"
+    word: true
+    propagate_case: true
+  - trigger: "ls"
+    replace: "last"
+    word: true
+    propagate_case: true
+  - trigger: "rm"
+    replace: "remember"
+    word: true
+    propagate_case: true
+  - trigger: "rp"
+    replace: "relationship"
+    word: true
+    propagate_case: true
+  - trigger: "qn"
+    replace: "question"
+    word: true
+    propagate_case: true
+  - trigger: "ai"
+    replace: "again"
+    word: true
+    propagate_case: true
+  - trigger: "dp"
+    replace: "department"
+    word: true
+    propagate_case: true
+  - trigger: "eo"
+    replace: "education"
+    word: true
+    propagate_case: true
+  - trigger: "fs"
+    replace: "friends"
+    word: true
+    propagate_case: true
+  - trigger: "ciy"
+    replace: "community"
+    word: true
+    propagate_case: true
+  - trigger: "bt"
+    replace: "best"
+    word: true
+    propagate_case: true
+  - trigger: "exn"
+    replace: "experience"
+    word: true
+    propagate_case: true
+  - trigger: "su"
+    replace: "such"
+    word: true
+    propagate_case: true
+  - trigger: "ch"
+    replace: "change"
+    word: true
+    propagate_case: true
+  - trigger: "lv"
+    replace: "love"
+    word: true
+    propagate_case: true
+  - trigger: "av"
+    replace: "available"
+    word: true
+    propagate_case: true
+  - trigger: "scn"
+    replace: "second"
+    word: true
+    propagate_case: true
+  - trigger: "mn"
+    replace: "money"
+    word: true
+    propagate_case: true
+  - trigger: "mg"
+    replace: "making"
+    word: true
+    propagate_case: true
+  - trigger: "ud"
+    replace: "used"
+    word: true
+    propagate_case: true
+  - trigger: "tw"
+    replace: "two"
+    word: true
+    propagate_case: true
+  - trigger: "ln"
+    replace: "long"
+    word: true
+    propagate_case: true
+  - trigger: "pb"
+    replace: "problem"
+    word: true
+    propagate_case: true
+  - trigger: "yf"
+    replace: "yourself"
+    word: true
+    propagate_case: true
+  - trigger: "hm"
+    replace: "him"
+    word: true
+    propagate_case: true
+  - trigger: "hy"
+    replace: "history"
+    word: true
+    propagate_case: true
+  - trigger: "es"
+    replace: "especially"
+    word: true
+    propagate_case: true
+  - trigger: "eh"
+    replace: "enough"
+    word: true
+    propagate_case: true
+  - trigger: "stt"
+    replace: "state"
+    word: true
+    propagate_case: true
+  - trigger: "ma"
+    replace: "many"
+    word: true
+    propagate_case: true
+  - trigger: "ss"
+    replace: "states"
+    word: true
+    propagate_case: true
+  - trigger: "thr"
+    replace: "three"
+    word: true
+    propagate_case: true
+  - trigger: "ul"
+    replace: "until"
+    word: true
+    propagate_case: true
+  - trigger: "nh"
+    replace: "night"
+    word: true
+    propagate_case: true
+  - trigger: "cl"
+    replace: "control"
+    word: true
+    propagate_case: true
+  - trigger: "dg"
+    replace: "doing"
+    word: true
+    propagate_case: true
+  - trigger: "lo"
+    replace: "look"
+    word: true
+    propagate_case: true
+  - trigger: "mi"
+    replace: "might"
+    word: true
+    propagate_case: true
+  - trigger: "pby"
+    replace: "probably"
+    word: true
+    propagate_case: true
+  - trigger: "ptl"
+    replace: "political"
+    word: true
+    propagate_case: true
+  - trigger: "pfo"
+    replace: "performance"
+    word: true
+    propagate_case: true
+  - trigger: "pbe"
+    replace: "possible"
+    word: true
+    propagate_case: true
+  - trigger: "aog"
+    replace: "according"
+    word: true
+    propagate_case: true
+  - trigger: "smm"
+    replace: "sometimes"
+    word: true
+    propagate_case: true
+  - trigger: "bd"
+    replace: "building"
+    word: true
+    propagate_case: true
+  - trigger: "ui"
+    replace: "united"
+    word: true
+    propagate_case: true
+  - trigger: "fd"
+    replace: "find"
+    word: true
+    propagate_case: true
+  - trigger: "ay"
+    replace: "any"
+    word: true
+    propagate_case: true
+  - trigger: "bo"
+    replace: "both"
+    word: true
+    propagate_case: true
+  - trigger: "ho"
+    replace: "home"
+    word: true
+    propagate_case: true
+  - trigger: "hl"
+    replace: "help"
+    word: true
+    propagate_case: true
+  - trigger: "hh"
+    replace: "high"
+    word: true
+    propagate_case: true
+  - trigger: "pg"
+    replace: "playing"
+    word: true
+    propagate_case: true
+  - trigger: "pt"
+    replace: "part"
+    word: true
+    propagate_case: true
+  - trigger: "wm"
+    replace: "women"
+    word: true
+    propagate_case: true
+  - trigger: "gu"
+    replace: "group"
+    word: true
+    propagate_case: true
+  - trigger: "ht"
+    replace: "health"
+    word: true
+    propagate_case: true
+  - trigger: "se"
+    replace: "see"
+    word: true
+    propagate_case: true
+  - trigger: "sa"
+    replace: "same"
+    word: true
+    propagate_case: true
+  - trigger: "fk"
+    replace: "fucking"
+    word: true
+    propagate_case: true
+  - trigger: "thg"
+    replace: "thing"
+    word: true
+    propagate_case: true
+  - trigger: "ds"
+    replace: "does"
+    word: true
+    propagate_case: true
+  - trigger: "cs"
+    replace: "course"
+    word: true
+    propagate_case: true
+  - trigger: "sve"
+    replace: "services"
+    word: true
+    propagate_case: true
+  - trigger: "cm"
+    replace: "come"
+    word: true
+    propagate_case: true
+  - trigger: "wy"
+    replace: "way"
+    word: true
+    propagate_case: true
+  - trigger: "fh"
+    replace: "further"
+    word: true
+    propagate_case: true
+  - trigger: "thv"
+    replace: "themselves"
+    word: true
+    propagate_case: true
+  - trigger: "pfn"
+    replace: "professional"
+    word: true
+    propagate_case: true
+  - trigger: "ml"
+    replace: "million"
+    word: true
+    propagate_case: true
+  - trigger: "aoh"
+    replace: "although"
+    word: true
+    propagate_case: true
+  - trigger: "beu"
+    replace: "beautiful"
+    word: true
+    propagate_case: true
+  - trigger: "nx"
+    replace: "next"
+    word: true
+    propagate_case: true
+  - trigger: "qo"
+    replace: "questions"
+    word: true
+    propagate_case: true
+  - trigger: "td"
+    replace: "today"
+    word: true
+    propagate_case: true
+  - trigger: "cg"
+    replace: "coming"
+    word: true
+    propagate_case: true
+  - trigger: "pw"
+    replace: "power"
+    word: true
+    propagate_case: true
+  - trigger: "bm"
+    replace: "become"
+    word: true
+    propagate_case: true
+  - trigger: "svl"
+    replace: "several"
+    word: true
+    propagate_case: true
+  - trigger: "srd"
+    replace: "started"
+    word: true
+    propagate_case: true
+  - trigger: "gi"
+    replace: "give"
+    word: true
+    propagate_case: true
+  - trigger: "oc"
+    replace: "office"
+    word: true
+    propagate_case: true
+  - trigger: "pdn"
+    replace: "production"
+    word: true
+    propagate_case: true
+  - trigger: "pi"
+    replace: "point"
+    word: true
+    propagate_case: true
+  - trigger: "tc"
+    replace: "technology"
+    word: true
+    propagate_case: true
+  - trigger: "tgh"
+    replace: "though"
+    word: true
+    propagate_case: true
+  - trigger: "mge"
+    replace: "management"
+    word: true
+    propagate_case: true
+  - trigger: "sb"
+    replace: "september"
+    word: true
+    propagate_case: true
+  - trigger: "aao"
+    replace: "administration"
+    word: true
+    propagate_case: true
+  - trigger: "hre"
+    replace: "here"
+    word: true
+    propagate_case: true
+  - trigger: "ec"
+    replace: "each"
+    word: true
+    propagate_case: true
+  - trigger: "iy"
+    replace: "industry"
+    word: true
+    propagate_case: true
+  - trigger: "os"
+    replace: "others"
+    word: true
+    propagate_case: true
+  - trigger: "py"
+    replace: "party"
+    word: true
+    propagate_case: true
+  - trigger: "ga"
+    replace: "game"
+    word: true
+    propagate_case: true
+  - trigger: "sw"
+    replace: "show"
+    word: true
+    propagate_case: true
+  - trigger: "mu"
+    replace: "must"
+    word: true
+    propagate_case: true
+  - trigger: "cni"
+    replace: "companies"
+    word: true
+    propagate_case: true
+  - trigger: "lr"
+    replace: "later"
+    word: true
+    propagate_case: true
+  - trigger: "sso"
+    replace: "season"
+    word: true
+    propagate_case: true
+  - trigger: "od"
+    replace: "order"
+    word: true
+    propagate_case: true
+  - trigger: "kp"
+    replace: "keep"
+    word: true
+    propagate_case: true
+  - trigger: "mmb"
+    replace: "members"
+    word: true
+    propagate_case: true
+  - trigger: "mc"
+    replace: "music"
+    word: true
+    propagate_case: true
+  - trigger: "sdt"
+    replace: "students"
+    word: true
+    propagate_case: true
+  - trigger: "tyi"
+    replace: "trying"
+    word: true
+    propagate_case: true
+  - trigger: "dy"
+    replace: "day"
+    word: true
+    propagate_case: true
+  - trigger: "ug"
+    replace: "using"
+    word: true
+    propagate_case: true
+  - trigger: "hf"
+    replace: "himself"
+    word: true
+    propagate_case: true
+  - trigger: "tl"
+    replace: "talking"
+    word: true
+    propagate_case: true
+  - trigger: "spe"
+    replace: "special"
+    word: true
+    propagate_case: true
+  - trigger: "tkg"
+    replace: "thinking"
+    word: true
+    propagate_case: true
+  - trigger: "dd"
+    replace: "did"
+    word: true
+    propagate_case: true
+  - trigger: "mnn"
+    replace: "morning"
+    word: true
+    propagate_case: true
+  - trigger: "bl"
+    replace: "black"
+    word: true
+    propagate_case: true
+  - trigger: "wng"
+    replace: "washington"
+    word: true
+    propagate_case: true
+  - trigger: "cdd"
+    replace: "considered"
+    word: true
+    propagate_case: true
+  - trigger: "ei"
+    replace: "either"
+    word: true
+    propagate_case: true
+  - trigger: "cuo"
+    replace: "construction"
+    word: true
+    propagate_case: true
+  - trigger: "oi"
+    replace: "outside"
+    word: true
+    propagate_case: true
+  - trigger: "ba"
+    replace: "based"
+    word: true
+    propagate_case: true
+  - trigger: "whh"
+    replace: "whether"
+    word: true
+    propagate_case: true
+  - trigger: "rv"
+    replace: "received"
+    word: true
+    propagate_case: true
+  - trigger: "tke"
+    replace: "take"
+    word: true
+    propagate_case: true
+  - trigger: "sr"
+    replace: "sure"
+    word: true
+    propagate_case: true
+  - trigger: "wtn"
+    replace: "within"
+    word: true
+    propagate_case: true
+  - trigger: "pcy"
+    replace: "particularly"
+    word: true
+    propagate_case: true
+  - trigger: "ia"
+    replace: "instead"
+    word: true
+    propagate_case: true
+  - trigger: "aoo"
+    replace: "association"
+    word: true
+    propagate_case: true
+  - trigger: "ru"
+    replace: "running"
+    word: true
+    propagate_case: true
+  - trigger: "mue"
+    replace: "minutes"
+    word: true
+    propagate_case: true
+  - trigger: "hp"
+    replace: "happened"
+    word: true
+    propagate_case: true
+  - trigger: "og"
+    replace: "original"
+    word: true
+    propagate_case: true
+  - trigger: "fr"
+    replace: "friend"
+    word: true
+    propagate_case: true
+  - trigger: "wv"
+    replace: "whatever"
+    word: true
+    propagate_case: true
+  - trigger: "pj"
+    replace: "project"
+    word: true
+    propagate_case: true
+  - trigger: "oa"
+    replace: "official"
+    word: true
+    propagate_case: true
+  - trigger: "fl"
+    replace: "feel"
+    word: true
+    propagate_case: true
+  - trigger: "dt"
+    replace: "director"
+    word: true
+    propagate_case: true
+  - trigger: "rr"
+    replace: "rather"
+    word: true
+    propagate_case: true
+  - trigger: "ptn"
+    replace: "position"
+    word: true
+    propagate_case: true
+  - trigger: "cun"
+    replace: "countries"
+    word: true
+    propagate_case: true
+  - trigger: "thn"
+    replace: "thanks"
+    word: true
+    propagate_case: true
+  - trigger: "pr"
+    replace: "pretty"
+    word: true
+    propagate_case: true
+  - trigger: "yn"
+    replace: "young"
+    word: true
+    propagate_case: true
+  - trigger: "vd"
+    replace: "video"
+    word: true
+    propagate_case: true
+  - trigger: "ieg"
+    replace: "interesting"
+    word: true
+    propagate_case: true
+  - trigger: "pys"
+    replace: "players"
+    word: true
+    propagate_case: true
+  - trigger: "ro"
+    replace: "report"
+    word: true
+    propagate_case: true
+  - trigger: "miy"
+    replace: "military"
+    word: true
+    propagate_case: true
+  - trigger: "suy"
+    replace: "security"
+    word: true
+    propagate_case: true
+  - trigger: "iu"
+    replace: "include"
+    word: true
+    propagate_case: true
+  - trigger: "pnl"
+    replace: "personal"
+    word: true
+    propagate_case: true
+  - trigger: "gs"
+    replace: "games"
+    word: true
+    propagate_case: true
+  - trigger: "scl"
+    replace: "social"
+    word: true
+    propagate_case: true
+  - trigger: "mb"
+    replace: "maybe"
+    word: true
+    propagate_case: true
+  - trigger: "rn"
+    replace: "reason"
+    word: true
+    propagate_case: true
+  - trigger: "ci"
+    replace: "city"
+    word: true
+    propagate_case: true
+  - trigger: "fu"
+    replace: "future"
+    word: true
+    propagate_case: true
+  - trigger: "dl"
+    replace: "difficult"
+    word: true
+    propagate_case: true
+  - trigger: "mf"
+    replace: "myself"
+    word: true
+    propagate_case: true
+  - trigger: "lc"
+    replace: "local"
+    word: true
+    propagate_case: true
+  - trigger: "fe"
+    replace: "free"
+    word: true
+    propagate_case: true
+  - trigger: "prb"
+    replace: "problems"
+    word: true
+    propagate_case: true
+  - trigger: "rl"
+    replace: "real"
+    word: true
+    propagate_case: true
+  - trigger: "aen"
+    replace: "attention"
+    word: true
+    propagate_case: true
+  - trigger: "crr"
+    replace: "character"
+    word: true
+    propagate_case: true
+  - trigger: "sge"
+    replace: "single"
+    word: true
+    propagate_case: true
+  - trigger: "bh"
+    replace: "behind"
+    word: true
+    propagate_case: true
+  - trigger: "ep"
+    replace: "example"
+    word: true
+    propagate_case: true
+  - trigger: "oo"
+    replace: "opportunity"
+    word: true
+    propagate_case: true
+  - trigger: "pf"
+    replace: "perfect"
+    word: true
+    propagate_case: true
+  - trigger: "iey"
+    replace: "immediately"
+    word: true
+    propagate_case: true
+  - trigger: "sgn"
+    replace: "significant"
+    word: true
+    propagate_case: true
+  - trigger: "gv"
+    replace: "given"
+    word: true
+    propagate_case: true
+  - trigger: "tii"
+    replace: "training"
+    word: true
+    propagate_case: true
+  - trigger: "dn"
+    replace: "done"
+    word: true
+    propagate_case: true
+  - trigger: "gt"
+    replace: "got"
+    word: true
+    propagate_case: true
+  - trigger: "pv"
+    replace: "private"
+    word: true
+    propagate_case: true
+  - trigger: "nm"
+    replace: "name"
+    word: true
+    propagate_case: true
+  - trigger: "ozn"
+    replace: "organization"
+    word: true
+    propagate_case: true
+  - trigger: "cf"
+    replace: "conference"
+    word: true
+    propagate_case: true
+  - trigger: "ceg"
+    replace: "college"
+    word: true
+    propagate_case: true
+  - trigger: "prr"
+    replace: "program"
+    word: true
+    propagate_case: true
+  - trigger: "crn"
+    replace: "current"
+    word: true
+    propagate_case: true
+  - trigger: "ea"
+    replace: "early"
+    word: true
+    propagate_case: true
+  - trigger: "er"
+    replace: "ever"
+    word: true
+    propagate_case: true
+  - trigger: "rt"
+    replace: "results"
+    word: true
+    propagate_case: true
+  - trigger: "pl"
+    replace: "play"
+    word: true
+    propagate_case: true
+  - trigger: "iee"
+    replace: "interest"
+    word: true
+    propagate_case: true
+  - trigger: "sii"
+    replace: "situation"
+    word: true
+    propagate_case: true
+  - trigger: "tki"
+    replace: "taking"
+    word: true
+    propagate_case: true
+  - trigger: "aot"
+    replace: "almost"
+    word: true
+    propagate_case: true
+  - trigger: "nb"
+    replace: "november"
+    word: true
+    propagate_case: true
+  - trigger: "dh"
+    replace: "death"
+    word: true
+    propagate_case: true
+  - trigger: "ph"
+    replace: "published"
+    word: true
+    propagate_case: true
+  - trigger: "fc"
+    replace: "financial"
+    word: true
+    propagate_case: true
+  - trigger: "kn"
+    replace: "known"
+    word: true
+    propagate_case: true
+  - trigger: "tme"
+    replace: "times"
+    word: true
+    propagate_case: true
+  - trigger: "pce"
+    replace: "process"
+    word: true
+    propagate_case: true
+  - trigger: "ld"
+    replace: "london"
+    word: true
+    propagate_case: true
+  - trigger: "cey"
+    replace: "currently"
+    word: true
+    propagate_case: true
+  - trigger: "srt"
+    replace: "start"
+    word: true
+    propagate_case: true
+  - trigger: "mte"
+    replace: "matter"
+    word: true
+    propagate_case: true
+  - trigger: "aoe"
+    replace: "anyone"
+    word: true
+    propagate_case: true
+  - trigger: "drn"
+    replace: "difference"
+    word: true
+    propagate_case: true
+  - trigger: "puo"
+    replace: "population"
+    word: true
+    propagate_case: true
+  - trigger: "fb"
+    replace: "football"
+    word: true
+    propagate_case: true
+  - trigger: "lu"
+    replace: "language"
+    word: true
+    propagate_case: true
+  - trigger: "syi"
+    replace: "saying"
+    word: true
+    propagate_case: true
+  - trigger: "uu"
+    replace: "usually"
+    word: true
+    propagate_case: true
+  - trigger: "iua"
+    replace: "individual"
+    word: true
+    propagate_case: true
+  - trigger: "cmy"
+    replace: "completely"
+    word: true
+    propagate_case: true
+  - trigger: "cfn"
+    replace: "california"
+    word: true
+    propagate_case: true
+  - trigger: "pcu"
+    replace: "particular"
+    word: true
+    propagate_case: true
+  - trigger: "eb"
+    replace: "established"
+    word: true
+    propagate_case: true
+  - trigger: "lt"
+    replace: "left"
+    word: true
+    propagate_case: true
+  - trigger: "evc"
+    replace: "evidence"
+    word: true
+    propagate_case: true
+  - trigger: "aua"
+    replace: "australia"
+    word: true
+    propagate_case: true
+  - trigger: "wne"
+    replace: "wanted"
+    word: true
+    propagate_case: true
+  - trigger: "ic"
+    replace: "increase"
+    word: true
+    propagate_case: true
+  - trigger: "tgu"
+    replace: "throughout"
+    word: true
+    propagate_case: true
+  - trigger: "idn"
+    replace: "independent"
+    word: true
+    propagate_case: true
+  - trigger: "rg"
+    replace: "reading"
+    word: true
+    propagate_case: true
+  - trigger: "ut"
+    replace: "understanding"
+    word: true
+    propagate_case: true
+  - trigger: "ns"
+    replace: "needs"
+    word: true
+    propagate_case: true
+  - trigger: "mnt"
+    replace: "months"
+    word: true
+    propagate_case: true
+  - trigger: "aoy"
+    replace: "absolutely"
+    word: true
+    propagate_case: true
+  - trigger: "anl"
+    replace: "additional"
+    word: true
+    propagate_case: true
+  - trigger: "cno"
+    replace: "conditions"
+    word: true
+    propagate_case: true
+  - trigger: "hn"
+    replace: "human"
+    word: true
+    propagate_case: true
+  - trigger: "sei"
+    replace: "series"
+    word: true
+    propagate_case: true
+  - trigger: "aei"
+    replace: "america"
+    word: true
+    propagate_case: true
+  - trigger: "wtr"
+    replace: "water"
+    word: true
+    propagate_case: true
+  - trigger: "fg"
+    replace: "feeling"
+    word: true
+    propagate_case: true
+  - trigger: "kl"
+    replace: "killed"
+    word: true
+    propagate_case: true
+  - trigger: "cpn"
+    replace: "competition"
+    word: true
+    propagate_case: true
+  - trigger: "aun"
+    replace: "account"
+    word: true
+    propagate_case: true
+  - trigger: "sml"
+    replace: "similar"
+    word: true
+    propagate_case: true
+  - trigger: "pns"
+    replace: "parents"
+    word: true
+    propagate_case: true
+  - trigger: "vo"
+    replace: "various"
+    word: true
+    propagate_case: true
+  - trigger: "wte"
+    replace: "white"
+    word: true
+    propagate_case: true
+  - trigger: "sll"
+    replace: "small"
+    word: true
+    propagate_case: true
+  - trigger: "ppy"
+    replace: "property"
+    word: true
+    propagate_case: true
+  - trigger: "qy"
+    replace: "quality"
+    word: true
+    propagate_case: true
+  - trigger: "ct"
+    replace: "court"
+    word: true
+    propagate_case: true
+  - trigger: "db"
+    replace: "described"
+    word: true
+    propagate_case: true
+  - trigger: "pli"
+    replace: "police"
+    word: true
+    propagate_case: true
+  - trigger: "dny"
+    replace: "definitely"
+    word: true
+    propagate_case: true
+  - trigger: "cln"
+    replace: "collection"
+    word: true
+    propagate_case: true
+  - trigger: "ue"
+    replace: "use"
+    word: true
+    propagate_case: true
+  - trigger: "rb"
+    replace: "responsible"
+    word: true
+    propagate_case: true
+  - trigger: "lh"
+    replace: "light"
+    word: true
+    propagate_case: true
+  - trigger: "eoo"
+    replace: "economic"
+    word: true
+    propagate_case: true
+  - trigger: "nr"
+    replace: "north"
+    word: true
+    propagate_case: true
+  - trigger: "ilv"
+    replace: "involved"
+    word: true
+    propagate_case: true
+  - trigger: "dm"
+    replace: "december"
+    word: true
+    propagate_case: true
+  - trigger: "clt"
+    replace: "complete"
+    word: true
+    propagate_case: true
+  - trigger: "rq"
+    replace: "required"
+    word: true
+    propagate_case: true
+  - trigger: "ier"
+    replace: "interested"
+    word: true
+    propagate_case: true
+  - trigger: "eih"
+    replace: "english"
+    word: true
+    propagate_case: true
+  - trigger: "riy"
+    replace: "responsibility"
+    word: true
+    propagate_case: true
+  - trigger: "gy"
+    replace: "generally"
+    word: true
+    propagate_case: true
+  - trigger: "ob"
+    replace: "october"
+    word: true
+    propagate_case: true
+  - trigger: "dcn"
+    replace: "decision"
+    word: true
+    propagate_case: true
+  - trigger: "ra"
+    replace: "read"
+    word: true
+    propagate_case: true
+  - trigger: "pni"
+    replace: "potential"
+    word: true
+    propagate_case: true
+  - trigger: "ttn"
+    replace: "treatment"
+    word: true
+    propagate_case: true
+  - trigger: "ctt"
+    replace: "committee"
+    word: true
+    propagate_case: true
+  - trigger: "jy"
+    replace: "january"
+    word: true
+    propagate_case: true
+  - trigger: "nl"
+    replace: "natural"
+    word: true
+    propagate_case: true
+  - trigger: "ly"
+    replace: "likely"
+    word: true
+    propagate_case: true
+  - trigger: "suf"
+    replace: "successful"
+    word: true
+    propagate_case: true
+  - trigger: "ke"
+    replace: "knowledge"
+    word: true
+    propagate_case: true
+  - trigger: "brh"
+    replace: "british"
+    word: true
+    propagate_case: true
+  - trigger: "pnt"
+    replace: "present"
+    word: true
+    propagate_case: true
+  - trigger: "rc"
+    replace: "record"
+    word: true
+    propagate_case: true
+  - trigger: "tnk"
+    replace: "thank"
+    word: true
+    propagate_case: true
+  - trigger: "euo"
+    replace: "european"
+    word: true
+    propagate_case: true
+  - trigger: "eio"
+    replace: "election"
+    word: true
+    propagate_case: true
+  - trigger: "cnu"
+    replace: "continue"
+    word: true
+    propagate_case: true
+  - trigger: "cly"
+    replace: "certainly"
+    word: true
+    propagate_case: true
+  - trigger: "bgi"
+    replace: "beginning"
+    word: true
+    propagate_case: true
+  - trigger: "lvi"
+    replace: "living"
+    word: true
+    propagate_case: true
+  - trigger: "aui"
+    replace: "australian"
+    word: true
+    propagate_case: true
+  - trigger: "emn"
+    replace: "environment"
+    word: true
+    propagate_case: true
+  - trigger: "wb"
+    replace: "website"
+    word: true
+    propagate_case: true
+  - trigger: "fny"
+    replace: "finally"
+    word: true
+    propagate_case: true
+  - trigger: "siy"
+    replace: "society"
+    word: true
+    propagate_case: true
+  - trigger: "ck"
+    replace: "check"
+    word: true
+    propagate_case: true
+  - trigger: "dgh"
+    replace: "daughter"
+    word: true
+    propagate_case: true
+  - trigger: "htl"
+    replace: "hospital"
+    word: true
+    propagate_case: true
+  - trigger: "srn"
+    replace: "starting"
+    word: true
+    propagate_case: true
+  - trigger: "cc"
+    replace: "chance"
+    word: true
+    propagate_case: true
+  - trigger: "mrk"
+    replace: "market"
+    word: true
+    propagate_case: true
+  - trigger: "az"
+    replace: "amazing"
+    word: true
+    propagate_case: true
+  - trigger: "cmm"
+    replace: "commercial"
+    word: true
+    propagate_case: true
+  - trigger: "vn"
+    replace: "version"
+    word: true
+    propagate_case: true
+  - trigger: "aln"
+    replace: "application"
+    word: true
+    propagate_case: true
+  - trigger: "qe"
+    replace: "quite"
+    word: true
+    propagate_case: true
+  - trigger: "bgh"
+    replace: "brought"
+    word: true
+    propagate_case: true
+  - trigger: "aae"
+    replace: "average"
+    word: true
+    propagate_case: true
+  - trigger: "ctn"
+    replace: "certain"
+    word: true
+    propagate_case: true
+  - trigger: "mdi"
+    replace: "medical"
+    word: true
+    propagate_case: true
+  - trigger: "mke"
+    replace: "makes"
+    word: true
+    propagate_case: true
+  - trigger: "whl"
+    replace: "whole"
+    word: true
+    propagate_case: true
+  - trigger: "ien"
+    replace: "internet"
+    word: true
+    propagate_case: true
+  - trigger: "mj"
+    replace: "major"
+    word: true
+    propagate_case: true
+  - trigger: "pae"
+    replace: "practice"
+    word: true
+    propagate_case: true
+  - trigger: "fme"
+    replace: "former"
+    word: true
+    propagate_case: true
+  - trigger: "sre"
+    replace: "street"
+    word: true
+    propagate_case: true
+  - trigger: "fa"
+    replace: "father"
+    word: true
+    propagate_case: true
+  - trigger: "aiv"
+    replace: "activities"
+    word: true
+    propagate_case: true
+  - trigger: "cmn"
+    replace: "commission"
+    word: true
+    propagate_case: true
+  - trigger: "sf"
+    replace: "specific"
+    word: true
+    propagate_case: true
+  - trigger: "yy"
+    replace: "yesterday"
+    word: true
+    propagate_case: true
+  - trigger: "ecy"
+    replace: "exactly"
+    word: true
+    propagate_case: true
+  - trigger: "prv"
+    replace: "provide"
+    word: true
+    propagate_case: true
+  - trigger: "mng"
+    replace: "meeting"
+    word: true
+    propagate_case: true
+  - trigger: "ivn"
+    replace: "investigation"
+    word: true
+    propagate_case: true
+  - trigger: "fwe"
+    replace: "followed"
+    word: true
+    propagate_case: true
+  - trigger: "sty"
+    replace: "story"
+    word: true
+    propagate_case: true
+  - trigger: "rle"
+    replace: "released"
+    word: true
+    propagate_case: true
+  - trigger: "snt"
+    replace: "statement"
+    word: true
+    propagate_case: true
+  - trigger: "fv"
+    replace: "five"
+    word: true
+    propagate_case: true
+  - trigger: "tnl"
+    replace: "traditional"
+    word: true
+    propagate_case: true
+  - trigger: "mns"
+    replace: "means"
+    word: true
+    propagate_case: true
+  - trigger: "srg"
+    replace: "straight"
+    word: true
+    propagate_case: true
+  - trigger: "mni"
+    replace: "minister"
+    word: true
+    propagate_case: true
+  - trigger: "drt"
+    replace: "district"
+    word: true
+    propagate_case: true
+  - trigger: "pdu"
+    replace: "products"
+    word: true
+    propagate_case: true
+  - trigger: "aue"
+    replace: "announced"
+    word: true
+    propagate_case: true
+  - trigger: "ciu"
+    replace: "continued"
+    word: true
+    propagate_case: true
+  - trigger: "ak"
+    replace: "asked"
+    word: true
+    propagate_case: true
+  - trigger: "lst"
+    replace: "least"
+    word: true
+    propagate_case: true
+  - trigger: "aie"
+    replace: "associated"
+    word: true
+    propagate_case: true
+  - trigger: "fde"
+    replace: "federal"
+    word: true
+    propagate_case: true
+  - trigger: "pue"
+    replace: "picture"
+    word: true
+    propagate_case: true
+  - trigger: "fby"
+    replace: "february"
+    word: true
+    propagate_case: true
+  - trigger: "iue"
+    replace: "included"
+    word: true
+    propagate_case: true
+  - trigger: "rpn"
+    replace: "response"
+    word: true
+    propagate_case: true
+  - trigger: "sdd"
+    replace: "standard"
+    word: true
+    propagate_case: true
+  - trigger: "scy"
+    replace: "secretary"
+    word: true
+    propagate_case: true
+  - trigger: "dvo"
+    replace: "developed"
+    word: true
+    propagate_case: true
+  - trigger: "kd"
+    replace: "kind"
+    word: true
+    propagate_case: true
+  - trigger: "atn"
+    replace: "action"
+    word: true
+    propagate_case: true
+  - trigger: "euy"
+    replace: "eventually"
+    word: true
+    propagate_case: true
+  - trigger: "cht"
+    replace: "characters"
+    word: true
+    propagate_case: true
+  - trigger: "aos"
+    replace: "across"
+    word: true
+    propagate_case: true

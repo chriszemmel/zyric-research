@@ -1,0 +1,283 @@
+{
+ "source": "Natural Earth 10m admin-1 states/provinces (public domain), nvkelso/natural-earth-vector",
+ "country": "DE",
+ "units": {
+  "DE-BB": {
+   "name": "Brandenburg",
+   "lon": 13.3923,
+   "lat": 52.4692,
+   "x_km": 926.6,
+   "y_km": 5801.5,
+   "area_km2": 30388
+  },
+  "DE-BE": {
+   "name": "Berlin",
+   "lon": 13.4045,
+   "lat": 52.5002,
+   "x_km": 927.4,
+   "y_km": 5804.9,
+   "area_km2": 900
+  },
+  "DE-BW": {
+   "name": "Baden-Württemberg",
+   "lon": 9.0527,
+   "lat": 48.5423,
+   "x_km": 626.3,
+   "y_km": 5367.3,
+   "area_km2": 33656
+  },
+  "DE-BY": {
+   "name": "Bayern",
+   "lon": 11.411,
+   "lat": 48.9415,
+   "x_km": 789.5,
+   "y_km": 5411.5,
+   "area_km2": 65759
+  },
+  "DE-HB": {
+   "name": "Bremen",
+   "lon": 8.7529,
+   "lat": 53.1928,
+   "x_km": 605.6,
+   "y_km": 5881.5,
+   "area_km2": 397
+  },
+  "DE-HE": {
+   "name": "Hessen",
+   "lon": 9.0362,
+   "lat": 50.6014,
+   "x_km": 625.2,
+   "y_km": 5595.0,
+   "area_km2": 20411
+  },
+  "DE-HH": {
+   "name": "Hamburg",
+   "lon": 10.0304,
+   "lat": 53.5442,
+   "x_km": 694.0,
+   "y_km": 5920.4,
+   "area_km2": 802
+  },
+  "DE-MV": {
+   "name": "Mecklenburg-Vorpommern",
+   "lon": 12.5168,
+   "lat": 53.7516,
+   "x_km": 866.0,
+   "y_km": 5943.3,
+   "area_km2": 24181
+  },
+  "DE-NI": {
+   "name": "Niedersachsen",
+   "lon": 9.1489,
+   "lat": 52.7637,
+   "x_km": 633.0,
+   "y_km": 5834.1,
+   "area_km2": 48472
+  },
+  "DE-NW": {
+   "name": "Nordrhein-Westfalen",
+   "lon": 7.5538,
+   "lat": 51.4736,
+   "x_km": 522.6,
+   "y_km": 5691.4,
+   "area_km2": 34180
+  },
+  "DE-RP": {
+   "name": "Rheinland-Pfalz",
+   "lon": 7.4438,
+   "lat": 49.9065,
+   "x_km": 515.0,
+   "y_km": 5518.2,
+   "area_km2": 19242
+  },
+  "DE-SH": {
+   "name": "Schleswig-Holstein",
+   "lon": 9.8305,
+   "lat": 54.1823,
+   "x_km": 680.1,
+   "y_km": 5990.9,
+   "area_km2": 16249
+  },
+  "DE-SL": {
+   "name": "Saarland",
+   "lon": 6.9411,
+   "lat": 49.3769,
+   "x_km": 480.2,
+   "y_km": 5459.6,
+   "area_km2": 2514
+  },
+  "DE-SN": {
+   "name": "Sachsen",
+   "lon": 13.3451,
+   "lat": 51.0447,
+   "x_km": 923.3,
+   "y_km": 5644.0,
+   "area_km2": 17813
+  },
+  "DE-ST": {
+   "name": "Sachsen-Anhalt",
+   "lon": 11.6967,
+   "lat": 52.001,
+   "x_km": 809.2,
+   "y_km": 5749.7,
+   "area_km2": 20689
+  },
+  "DE-TH": {
+   "name": "Thüringen",
+   "lon": 11.0239,
+   "lat": 50.8966,
+   "x_km": 762.7,
+   "y_km": 5627.6,
+   "area_km2": 15705
+  }
+ },
+ "adjacent": [
+  [
+   "DE-BB",
+   "DE-BE"
+  ],
+  [
+   "DE-BB",
+   "DE-MV"
+  ],
+  [
+   "DE-BB",
+   "DE-NI"
+  ],
+  [
+   "DE-BB",
+   "DE-SN"
+  ],
+  [
+   "DE-BB",
+   "DE-ST"
+  ],
+  [
+   "DE-BW",
+   "DE-BY"
+  ],
+  [
+   "DE-BW",
+   "DE-HE"
+  ],
+  [
+   "DE-BW",
+   "DE-RP"
+  ],
+  [
+   "DE-BY",
+   "DE-HE"
+  ],
+  [
+   "DE-BY",
+   "DE-SN"
+  ],
+  [
+   "DE-BY",
+   "DE-TH"
+  ],
+  [
+   "DE-HB",
+   "DE-NI"
+  ],
+  [
+   "DE-HE",
+   "DE-NI"
+  ],
+  [
+   "DE-HE",
+   "DE-NW"
+  ],
+  [
+   "DE-HE",
+   "DE-RP"
+  ],
+  [
+   "DE-HE",
+   "DE-TH"
+  ],
+  [
+   "DE-HH",
+   "DE-NI"
+  ],
+  [
+   "DE-HH",
+   "DE-SH"
+  ],
+  [
+   "DE-MV",
+   "DE-NI"
+  ],
+  [
+   "DE-MV",
+   "DE-SH"
+  ],
+  [
+   "DE-NI",
+   "DE-NW"
+  ],
+  [
+   "DE-NI",
+   "DE-SH"
+  ],
+  [
+   "DE-NI",
+   "DE-ST"
+  ],
+  [
+   "DE-NI",
+   "DE-TH"
+  ],
+  [
+   "DE-NW",
+   "DE-RP"
+  ],
+  [
+   "DE-RP",
+   "DE-SL"
+  ],
+  [
+   "DE-SN",
+   "DE-ST"
+  ],
+  [
+   "DE-SN",
+   "DE-TH"
+  ],
+  [
+   "DE-ST",
+   "DE-TH"
+  ]
+ ],
+ "border_km": {
+  "DE-BB|DE-BE": 171.3,
+  "DE-BB|DE-MV": 377.4,
+  "DE-BB|DE-NI": 30.3,
+  "DE-BB|DE-SN": 180.5,
+  "DE-BB|DE-ST": 306.9,
+  "DE-BW|DE-BY": 520.6,
+  "DE-BW|DE-HE": 123.5,
+  "DE-BW|DE-RP": 77.8,
+  "DE-BY|DE-HE": 206.1,
+  "DE-BY|DE-SN": 22.3,
+  "DE-BY|DE-TH": 269.8,
+  "DE-HB|DE-NI": 140.0,
+  "DE-HE|DE-NI": 132.6,
+  "DE-HE|DE-NW": 230.4,
+  "DE-HE|DE-RP": 219.5,
+  "DE-HE|DE-TH": 192.2,
+  "DE-HH|DE-NI": 62.7,
+  "DE-HH|DE-SH": 92.6,
+  "DE-MV|DE-NI": 71.2,
+  "DE-MV|DE-SH": 116.5,
+  "DE-NI|DE-NW": 491.8,
+  "DE-NI|DE-SH": 25.6,
+  "DE-NI|DE-ST": 294.8,
+  "DE-NI|DE-TH": 87.1,
+  "DE-NW|DE-RP": 237.3,
+  "DE-RP|DE-SL": 147.0,
+  "DE-SN|DE-ST": 140.5,
+  "DE-SN|DE-TH": 157.6,
+  "DE-ST|DE-TH": 218.4
+ }
+}

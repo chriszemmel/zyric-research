@@ -1,0 +1,3186 @@
+{
+ "experiment": "germany-tile-map",
+ "date": "2026-11-27",
+ "margin_km": 50.0,
+ "measure": "error (half points) = sum over true neighbours of (2 - contact) + sum over non-neighbours of contact; contact = 2 shared edge, 1 shared corner, 0 apart. flips = pairs more than 50 km apart north-south (east-west) by centroid that are drawn in the opposite vertical (horizontal) order.",
+ "geography": {
+  "source": "Natural Earth 10m admin-1 states/provinces (public domain), nvkelso/natural-earth-vector",
+  "country": "DE",
+  "units": {
+   "DE-BB": {
+    "name": "Brandenburg",
+    "lon": 13.3923,
+    "lat": 52.4692,
+    "x_km": 926.6,
+    "y_km": 5801.5,
+    "area_km2": 30388,
+    "name_de": "Brandenburg",
+    "name_en": "Brandenburg"
+   },
+   "DE-BE": {
+    "name": "Berlin",
+    "lon": 13.4045,
+    "lat": 52.5002,
+    "x_km": 927.4,
+    "y_km": 5804.9,
+    "area_km2": 900,
+    "name_de": "Berlin",
+    "name_en": "Berlin"
+   },
+   "DE-BW": {
+    "name": "Baden-Württemberg",
+    "lon": 9.0527,
+    "lat": 48.5423,
+    "x_km": 626.3,
+    "y_km": 5367.3,
+    "area_km2": 33656,
+    "name_de": "Baden-Württemberg",
+    "name_en": "Baden-Württemberg"
+   },
+   "DE-BY": {
+    "name": "Bayern",
+    "lon": 11.411,
+    "lat": 48.9415,
+    "x_km": 789.5,
+    "y_km": 5411.5,
+    "area_km2": 65759,
+    "name_de": "Bayern",
+    "name_en": "Bavaria"
+   },
+   "DE-HB": {
+    "name": "Bremen",
+    "lon": 8.7529,
+    "lat": 53.1928,
+    "x_km": 605.6,
+    "y_km": 5881.5,
+    "area_km2": 397,
+    "name_de": "Bremen",
+    "name_en": "Bremen"
+   },
+   "DE-HE": {
+    "name": "Hessen",
+    "lon": 9.0362,
+    "lat": 50.6014,
+    "x_km": 625.2,
+    "y_km": 5595.0,
+    "area_km2": 20411,
+    "name_de": "Hessen",
+    "name_en": "Hesse"
+   },
+   "DE-HH": {
+    "name": "Hamburg",
+    "lon": 10.0304,
+    "lat": 53.5442,
+    "x_km": 694.0,
+    "y_km": 5920.4,
+    "area_km2": 802,
+    "name_de": "Hamburg",
+    "name_en": "Hamburg"
+   },
+   "DE-MV": {
+    "name": "Mecklenburg-Vorpommern",
+    "lon": 12.5168,
+    "lat": 53.7516,
+    "x_km": 866.0,
+    "y_km": 5943.3,
+    "area_km2": 24181,
+    "name_de": "Mecklenburg-Vorpommern",
+    "name_en": "Mecklenburg-Western Pomerania"
+   },
+   "DE-NI": {
+    "name": "Niedersachsen",
+    "lon": 9.1489,
+    "lat": 52.7637,
+    "x_km": 633.0,
+    "y_km": 5834.1,
+    "area_km2": 48472,
+    "name_de": "Niedersachsen",
+    "name_en": "Lower Saxony"
+   },
+   "DE-NW": {
+    "name": "Nordrhein-Westfalen",
+    "lon": 7.5538,
+    "lat": 51.4736,
+    "x_km": 522.6,
+    "y_km": 5691.4,
+    "area_km2": 34180,
+    "name_de": "Nordrhein-Westfalen",
+    "name_en": "North Rhine-Westphalia"
+   },
+   "DE-RP": {
+    "name": "Rheinland-Pfalz",
+    "lon": 7.4438,
+    "lat": 49.9065,
+    "x_km": 515.0,
+    "y_km": 5518.2,
+    "area_km2": 19242,
+    "name_de": "Rheinland-Pfalz",
+    "name_en": "Rhineland-Palatinate"
+   },
+   "DE-SH": {
+    "name": "Schleswig-Holstein",
+    "lon": 9.8305,
+    "lat": 54.1823,
+    "x_km": 680.1,
+    "y_km": 5990.9,
+    "area_km2": 16249,
+    "name_de": "Schleswig-Holstein",
+    "name_en": "Schleswig-Holstein"
+   },
+   "DE-SL": {
+    "name": "Saarland",
+    "lon": 6.9411,
+    "lat": 49.3769,
+    "x_km": 480.2,
+    "y_km": 5459.6,
+    "area_km2": 2514,
+    "name_de": "Saarland",
+    "name_en": "Saarland"
+   },
+   "DE-SN": {
+    "name": "Sachsen",
+    "lon": 13.3451,
+    "lat": 51.0447,
+    "x_km": 923.3,
+    "y_km": 5644.0,
+    "area_km2": 17813,
+    "name_de": "Sachsen",
+    "name_en": "Saxony"
+   },
+   "DE-ST": {
+    "name": "Sachsen-Anhalt",
+    "lon": 11.6967,
+    "lat": 52.001,
+    "x_km": 809.2,
+    "y_km": 5749.7,
+    "area_km2": 20689,
+    "name_de": "Sachsen-Anhalt",
+    "name_en": "Saxony-Anhalt"
+   },
+   "DE-TH": {
+    "name": "Thüringen",
+    "lon": 11.0239,
+    "lat": 50.8966,
+    "x_km": 762.7,
+    "y_km": 5627.6,
+    "area_km2": 15705,
+    "name_de": "Thüringen",
+    "name_en": "Thuringia"
+   }
+  },
+  "adjacent": [
+   [
+    "DE-BB",
+    "DE-BE"
+   ],
+   [
+    "DE-BB",
+    "DE-MV"
+   ],
+   [
+    "DE-BB",
+    "DE-NI"
+   ],
+   [
+    "DE-BB",
+    "DE-SN"
+   ],
+   [
+    "DE-BB",
+    "DE-ST"
+   ],
+   [
+    "DE-BW",
+    "DE-BY"
+   ],
+   [
+    "DE-BW",
+    "DE-HE"
+   ],
+   [
+    "DE-BW",
+    "DE-RP"
+   ],
+   [
+    "DE-BY",
+    "DE-HE"
+   ],
+   [
+    "DE-BY",
+    "DE-SN"
+   ],
+   [
+    "DE-BY",
+    "DE-TH"
+   ],
+   [
+    "DE-HB",
+    "DE-NI"
+   ],
+   [
+    "DE-HE",
+    "DE-NI"
+   ],
+   [
+    "DE-HE",
+    "DE-NW"
+   ],
+   [
+    "DE-HE",
+    "DE-RP"
+   ],
+   [
+    "DE-HE",
+    "DE-TH"
+   ],
+   [
+    "DE-HH",
+    "DE-NI"
+   ],
+   [
+    "DE-HH",
+    "DE-SH"
+   ],
+   [
+    "DE-MV",
+    "DE-NI"
+   ],
+   [
+    "DE-MV",
+    "DE-SH"
+   ],
+   [
+    "DE-NI",
+    "DE-NW"
+   ],
+   [
+    "DE-NI",
+    "DE-SH"
+   ],
+   [
+    "DE-NI",
+    "DE-ST"
+   ],
+   [
+    "DE-NI",
+    "DE-TH"
+   ],
+   [
+    "DE-NW",
+    "DE-RP"
+   ],
+   [
+    "DE-RP",
+    "DE-SL"
+   ],
+   [
+    "DE-SN",
+    "DE-ST"
+   ],
+   [
+    "DE-SN",
+    "DE-TH"
+   ],
+   [
+    "DE-ST",
+    "DE-TH"
+   ]
+  ],
+  "border_km": {
+   "DE-BB|DE-BE": 171.3,
+   "DE-BB|DE-MV": 377.4,
+   "DE-BB|DE-NI": 30.3,
+   "DE-BB|DE-SN": 180.5,
+   "DE-BB|DE-ST": 306.9,
+   "DE-BW|DE-BY": 520.6,
+   "DE-BW|DE-HE": 123.5,
+   "DE-BW|DE-RP": 77.8,
+   "DE-BY|DE-HE": 206.1,
+   "DE-BY|DE-SN": 22.3,
+   "DE-BY|DE-TH": 269.8,
+   "DE-HB|DE-NI": 140.0,
+   "DE-HE|DE-NI": 132.6,
+   "DE-HE|DE-NW": 230.4,
+   "DE-HE|DE-RP": 219.5,
+   "DE-HE|DE-TH": 192.2,
+   "DE-HH|DE-NI": 62.7,
+   "DE-HH|DE-SH": 92.6,
+   "DE-MV|DE-NI": 71.2,
+   "DE-MV|DE-SH": 116.5,
+   "DE-NI|DE-NW": 491.8,
+   "DE-NI|DE-SH": 25.6,
+   "DE-NI|DE-ST": 294.8,
+   "DE-NI|DE-TH": 87.1,
+   "DE-NW|DE-RP": 237.3,
+   "DE-RP|DE-SL": 147.0,
+   "DE-SN|DE-ST": 140.5,
+   "DE-SN|DE-TH": 157.6,
+   "DE-ST|DE-TH": 218.4
+  }
+ },
+ "baselines": {
+  "geofacet de_states_grid1": {
+   "source": "https://github.com/hafen/grid-designer/blob/master/grids/de_states_grid1.csv",
+   "canvas": [
+    5,
+    5
+   ],
+   "grid": {
+    "DE-SH": [
+     0,
+     1
+    ],
+    "DE-HH": [
+     0,
+     2
+    ],
+    "DE-MV": [
+     0,
+     3
+    ],
+    "DE-HB": [
+     1,
+     1
+    ],
+    "DE-NI": [
+     1,
+     2
+    ],
+    "DE-BE": [
+     1,
+     3
+    ],
+    "DE-BB": [
+     1,
+     4
+    ],
+    "DE-NW": [
+     2,
+     1
+    ],
+    "DE-ST": [
+     2,
+     3
+    ],
+    "DE-SL": [
+     3,
+     0
+    ],
+    "DE-RP": [
+     3,
+     1
+    ],
+    "DE-HE": [
+     3,
+     2
+    ],
+    "DE-TH": [
+     3,
+     3
+    ],
+    "DE-SN": [
+     3,
+     4
+    ],
+    "DE-BW": [
+     4,
+     2
+    ],
+    "DE-BY": [
+     4,
+     3
+    ]
+   },
+   "error_half_points": 38,
+   "neighbours_edge": 13,
+   "neighbours_corner": 11,
+   "neighbours_lost": 5,
+   "false_edge": 6,
+   "false_corner": 5,
+   "flips": 2,
+   "ties": 26,
+   "flip_list": [
+    [
+     "DE-BW",
+     "DE-SH",
+     "EW"
+    ],
+    [
+     "DE-HE",
+     "DE-SH",
+     "EW"
+    ]
+   ]
+  }
+ },
+ "layouts": [
+  {
+   "canvas": [
+    4,
+    4
+   ],
+   "flip_cap": 3,
+   "ties": 29,
+   "n_optimal_layouts": 1,
+   "search_nodes": 136183,
+   "search_seconds": 0.25,
+   "grid": {
+    "DE-BB": [
+     1,
+     3
+    ],
+    "DE-BE": [
+     2,
+     3
+    ],
+    "DE-BW": [
+     3,
+     1
+    ],
+    "DE-BY": [
+     3,
+     2
+    ],
+    "DE-HB": [
+     0,
+     0
+    ],
+    "DE-HE": [
+     2,
+     1
+    ],
+    "DE-HH": [
+     0,
+     1
+    ],
+    "DE-MV": [
+     0,
+     3
+    ],
+    "DE-NI": [
+     1,
+     1
+    ],
+    "DE-NW": [
+     1,
+     0
+    ],
+    "DE-RP": [
+     2,
+     0
+    ],
+    "DE-SH": [
+     0,
+     2
+    ],
+    "DE-SL": [
+     3,
+     0
+    ],
+    "DE-SN": [
+     3,
+     3
+    ],
+    "DE-ST": [
+     1,
+     2
+    ],
+    "DE-TH": [
+     2,
+     2
+    ]
+   },
+   "error_half_points": 38,
+   "neighbours_edge": 18,
+   "neighbours_corner": 7,
+   "neighbours_lost": 4,
+   "false_edge": 6,
+   "false_corner": 11,
+   "flips": 3,
+   "flip_list": [
+    [
+     "DE-BE",
+     "DE-NW",
+     "NS"
+    ],
+    [
+     "DE-BE",
+     "DE-ST",
+     "NS"
+    ],
+    [
+     "DE-RP",
+     "DE-SN",
+     "NS"
+    ]
+   ],
+   "claim": "no connected layout on a 4x4 canvas with at most 3 flips has a smaller neighbour error"
+  },
+  {
+   "canvas": [
+    4,
+    4
+   ],
+   "flip_cap": 6,
+   "ties": 33,
+   "n_optimal_layouts": 1,
+   "search_nodes": 1212729,
+   "search_seconds": 2.17,
+   "grid": {
+    "DE-BB": [
+     1,
+     3
+    ],
+    "DE-BE": [
+     0,
+     3
+    ],
+    "DE-BW": [
+     3,
+     1
+    ],
+    "DE-BY": [
+     3,
+     2
+    ],
+    "DE-HB": [
+     0,
+     0
+    ],
+    "DE-HE": [
+     2,
+     1
+    ],
+    "DE-HH": [
+     0,
+     1
+    ],
+    "DE-MV": [
+     1,
+     2
+    ],
+    "DE-NI": [
+     1,
+     1
+    ],
+    "DE-NW": [
+     1,
+     0
+    ],
+    "DE-RP": [
+     2,
+     0
+    ],
+    "DE-SH": [
+     0,
+     2
+    ],
+    "DE-SL": [
+     3,
+     0
+    ],
+    "DE-SN": [
+     3,
+     3
+    ],
+    "DE-ST": [
+     2,
+     3
+    ],
+    "DE-TH": [
+     2,
+     2
+    ]
+   },
+   "error_half_points": 34,
+   "neighbours_edge": 19,
+   "neighbours_corner": 7,
+   "neighbours_lost": 3,
+   "false_edge": 5,
+   "false_corner": 11,
+   "flips": 5,
+   "flip_list": [
+    [
+     "DE-BE",
+     "DE-MV",
+     "NS"
+    ],
+    [
+     "DE-HB",
+     "DE-MV",
+     "NS"
+    ],
+    [
+     "DE-MV",
+     "DE-ST",
+     "EW"
+    ],
+    [
+     "DE-NW",
+     "DE-ST",
+     "NS"
+    ],
+    [
+     "DE-RP",
+     "DE-SN",
+     "NS"
+    ]
+   ],
+   "claim": "no connected layout on a 4x4 canvas with at most 5 flips has a smaller neighbour error"
+  },
+  {
+   "canvas": [
+    5,
+    4
+   ],
+   "flip_cap": 0,
+   "ties": 21,
+   "n_optimal_layouts": 6,
+   "search_nodes": 8635,
+   "search_seconds": 0.02,
+   "grid": {
+    "DE-BB": [
+     2,
+     3
+    ],
+    "DE-BE": [
+     1,
+     3
+    ],
+    "DE-BW": [
+     4,
+     1
+    ],
+    "DE-BY": [
+     4,
+     2
+    ],
+    "DE-HB": [
+     1,
+     0
+    ],
+    "DE-HE": [
+     3,
+     1
+    ],
+    "DE-HH": [
+     0,
+     1
+    ],
+    "DE-MV": [
+     0,
+     3
+    ],
+    "DE-NI": [
+     1,
+     1
+    ],
+    "DE-NW": [
+     2,
+     0
+    ],
+    "DE-RP": [
+     3,
+     0
+    ],
+    "DE-SH": [
+     0,
+     2
+    ],
+    "DE-SL": [
+     4,
+     0
+    ],
+    "DE-SN": [
+     3,
+     3
+    ],
+    "DE-ST": [
+     2,
+     2
+    ],
+    "DE-TH": [
+     3,
+     2
+    ]
+   },
+   "error_half_points": 31,
+   "neighbours_edge": 16,
+   "neighbours_corner": 8,
+   "neighbours_lost": 5,
+   "false_edge": 3,
+   "false_corner": 7,
+   "flips": 0,
+   "flip_list": [],
+   "claim": "no connected layout on a 5x4 canvas with at most 0 flips has a smaller neighbour error"
+  },
+  {
+   "canvas": [
+    5,
+    4
+   ],
+   "flip_cap": 2,
+   "ties": 27,
+   "n_optimal_layouts": 1,
+   "search_nodes": 243372,
+   "search_seconds": 0.51,
+   "grid": {
+    "DE-BB": [
+     1,
+     3
+    ],
+    "DE-BE": [
+     0,
+     3
+    ],
+    "DE-BW": [
+     4,
+     1
+    ],
+    "DE-BY": [
+     4,
+     2
+    ],
+    "DE-HB": [
+     0,
+     0
+    ],
+    "DE-HE": [
+     3,
+     1
+    ],
+    "DE-HH": [
+     1,
+     1
+    ],
+    "DE-MV": [
+     0,
+     2
+    ],
+    "DE-NI": [
+     1,
+     0
+    ],
+    "DE-NW": [
+     2,
+     0
+    ],
+    "DE-RP": [
+     3,
+     0
+    ],
+    "DE-SH": [
+     0,
+     1
+    ],
+    "DE-SL": [
+     4,
+     0
+    ],
+    "DE-SN": [
+     3,
+     3
+    ],
+    "DE-ST": [
+     2,
+     3
+    ],
+    "DE-TH": [
+     3,
+     2
+    ]
+   },
+   "error_half_points": 30,
+   "neighbours_edge": 16,
+   "neighbours_corner": 7,
+   "neighbours_lost": 6,
+   "false_edge": 3,
+   "false_corner": 5,
+   "flips": 2,
+   "flip_list": [
+    [
+     "DE-BE",
+     "DE-HH",
+     "NS"
+    ],
+    [
+     "DE-MV",
+     "DE-ST",
+     "EW"
+    ]
+   ],
+   "claim": "no connected layout on a 5x4 canvas with at most 2 flips has a smaller neighbour error"
+  },
+  {
+   "canvas": [
+    5,
+    4
+   ],
+   "flip_cap": 3,
+   "ties": 24,
+   "n_optimal_layouts": 1,
+   "search_nodes": 548879,
+   "search_seconds": 1.35,
+   "grid": {
+    "DE-BB": [
+     1,
+     2
+    ],
+    "DE-BE": [
+     1,
+     3
+    ],
+    "DE-BW": [
+     4,
+     1
+    ],
+    "DE-BY": [
+     4,
+     2
+    ],
+    "DE-HB": [
+     1,
+     0
+    ],
+    "DE-HE": [
+     3,
+     1
+    ],
+    "DE-HH": [
+     0,
+     0
+    ],
+    "DE-MV": [
+     0,
+     2
+    ],
+    "DE-NI": [
+     1,
+     1
+    ],
+    "DE-NW": [
+     2,
+     0
+    ],
+    "DE-RP": [
+     3,
+     0
+    ],
+    "DE-SH": [
+     0,
+     1
+    ],
+    "DE-SL": [
+     4,
+     0
+    ],
+    "DE-SN": [
+     3,
+     3
+    ],
+    "DE-ST": [
+     2,
+     2
+    ],
+    "DE-TH": [
+     3,
+     2
+    ]
+   },
+   "error_half_points": 28,
+   "neighbours_edge": 17,
+   "neighbours_corner": 9,
+   "neighbours_lost": 3,
+   "false_edge": 3,
+   "false_corner": 7,
+   "flips": 3,
+   "flip_list": [
+    [
+     "DE-BW",
+     "DE-HH",
+     "EW"
+    ],
+    [
+     "DE-HE",
+     "DE-HH",
+     "EW"
+    ],
+    [
+     "DE-HH",
+     "DE-NI",
+     "EW"
+    ]
+   ],
+   "claim": "no connected layout on a 5x4 canvas with at most 3 flips has a smaller neighbour error"
+  },
+  {
+   "canvas": [
+    5,
+    4
+   ],
+   "flip_cap": 6,
+   "ties": 29,
+   "n_optimal_layouts": 1,
+   "search_nodes": 4321579,
+   "search_seconds": 14.88,
+   "grid": {
+    "DE-BB": [
+     1,
+     3
+    ],
+    "DE-BE": [
+     0,
+     3
+    ],
+    "DE-BW": [
+     3,
+     1
+    ],
+    "DE-BY": [
+     3,
+     2
+    ],
+    "DE-HB": [
+     1,
+     0
+    ],
+    "DE-HE": [
+     2,
+     1
+    ],
+    "DE-HH": [
+     0,
+     0
+    ],
+    "DE-MV": [
+     0,
+     2
+    ],
+    "DE-NI": [
+     1,
+     1
+    ],
+    "DE-NW": [
+     2,
+     0
+    ],
+    "DE-RP": [
+     3,
+     0
+    ],
+    "DE-SH": [
+     0,
+     1
+    ],
+    "DE-SL": [
+     4,
+     0
+    ],
+    "DE-SN": [
+     3,
+     3
+    ],
+    "DE-ST": [
+     2,
+     3
+    ],
+    "DE-TH": [
+     2,
+     2
+    ]
+   },
+   "error_half_points": 27,
+   "neighbours_edge": 18,
+   "neighbours_corner": 8,
+   "neighbours_lost": 3,
+   "false_edge": 3,
+   "false_corner": 7,
+   "flips": 6,
+   "flip_list": [
+    [
+     "DE-BE",
+     "DE-HB",
+     "NS"
+    ],
+    [
+     "DE-BW",
+     "DE-HH",
+     "EW"
+    ],
+    [
+     "DE-BW",
+     "DE-SL",
+     "NS"
+    ],
+    [
+     "DE-HE",
+     "DE-HH",
+     "EW"
+    ],
+    [
+     "DE-HH",
+     "DE-NI",
+     "EW"
+    ],
+    [
+     "DE-MV",
+     "DE-ST",
+     "EW"
+    ]
+   ],
+   "claim": "no connected layout on a 5x4 canvas with at most 6 flips has a smaller neighbour error"
+  },
+  {
+   "canvas": [
+    4,
+    5
+   ],
+   "flip_cap": 0,
+   "ties": 25,
+   "n_optimal_layouts": 1,
+   "search_nodes": 6856,
+   "search_seconds": 0.01,
+   "grid": {
+    "DE-BB": [
+     1,
+     3
+    ],
+    "DE-BE": [
+     1,
+     4
+    ],
+    "DE-BW": [
+     3,
+     1
+    ],
+    "DE-BY": [
+     3,
+     2
+    ],
+    "DE-HB": [
+     0,
+     0
+    ],
+    "DE-HE": [
+     2,
+     1
+    ],
+    "DE-HH": [
+     0,
+     1
+    ],
+    "DE-MV": [
+     0,
+     3
+    ],
+    "DE-NI": [
+     1,
+     1
+    ],
+    "DE-NW": [
+     1,
+     0
+    ],
+    "DE-RP": [
+     2,
+     0
+    ],
+    "DE-SH": [
+     0,
+     2
+    ],
+    "DE-SL": [
+     3,
+     0
+    ],
+    "DE-SN": [
+     2,
+     3
+    ],
+    "DE-ST": [
+     1,
+     2
+    ],
+    "DE-TH": [
+     2,
+     2
+    ]
+   },
+   "error_half_points": 31,
+   "neighbours_edge": 19,
+   "neighbours_corner": 8,
+   "neighbours_lost": 2,
+   "false_edge": 4,
+   "false_corner": 11,
+   "flips": 0,
+   "flip_list": [],
+   "claim": "no connected layout on a 4x5 canvas with at most 0 flips has a smaller neighbour error"
+  },
+  {
+   "canvas": [
+    4,
+    5
+   ],
+   "flip_cap": 2,
+   "ties": 28,
+   "n_optimal_layouts": 3,
+   "search_nodes": 224571,
+   "search_seconds": 0.65,
+   "grid": {
+    "DE-BB": [
+     1,
+     3
+    ],
+    "DE-BE": [
+     1,
+     4
+    ],
+    "DE-BW": [
+     3,
+     1
+    ],
+    "DE-BY": [
+     3,
+     2
+    ],
+    "DE-HB": [
+     0,
+     0
+    ],
+    "DE-HE": [
+     2,
+     1
+    ],
+    "DE-HH": [
+     0,
+     1
+    ],
+    "DE-MV": [
+     0,
+     3
+    ],
+    "DE-NI": [
+     1,
+     1
+    ],
+    "DE-NW": [
+     1,
+     0
+    ],
+    "DE-RP": [
+     2,
+     0
+    ],
+    "DE-SH": [
+     0,
+     2
+    ],
+    "DE-SL": [
+     3,
+     0
+    ],
+    "DE-SN": [
+     3,
+     3
+    ],
+    "DE-ST": [
+     2,
+     3
+    ],
+    "DE-TH": [
+     2,
+     2
+    ]
+   },
+   "error_half_points": 30,
+   "neighbours_edge": 18,
+   "neighbours_corner": 7,
+   "neighbours_lost": 4,
+   "false_edge": 3,
+   "false_corner": 9,
+   "flips": 2,
+   "flip_list": [
+    [
+     "DE-NW",
+     "DE-ST",
+     "NS"
+    ],
+    [
+     "DE-RP",
+     "DE-SN",
+     "NS"
+    ]
+   ],
+   "claim": "no connected layout on a 4x5 canvas with at most 2 flips has a smaller neighbour error"
+  },
+  {
+   "canvas": [
+    4,
+    5
+   ],
+   "flip_cap": 3,
+   "ties": 29,
+   "n_optimal_layouts": 1,
+   "search_nodes": 533273,
+   "search_seconds": 1.77,
+   "grid": {
+    "DE-BB": [
+     1,
+     3
+    ],
+    "DE-BE": [
+     1,
+     4
+    ],
+    "DE-BW": [
+     3,
+     1
+    ],
+    "DE-BY": [
+     3,
+     2
+    ],
+    "DE-HB": [
+     0,
+     0
+    ],
+    "DE-HE": [
+     2,
+     1
+    ],
+    "DE-HH": [
+     0,
+     1
+    ],
+    "DE-MV": [
+     0,
+     3
+    ],
+    "DE-NI": [
+     1,
+     2
+    ],
+    "DE-NW": [
+     1,
+     0
+    ],
+    "DE-RP": [
+     2,
+     0
+    ],
+    "DE-SH": [
+     0,
+     2
+    ],
+    "DE-SL": [
+     3,
+     0
+    ],
+    "DE-SN": [
+     3,
+     3
+    ],
+    "DE-ST": [
+     2,
+     3
+    ],
+    "DE-TH": [
+     2,
+     2
+    ]
+   },
+   "error_half_points": 28,
+   "neighbours_edge": 18,
+   "neighbours_corner": 8,
+   "neighbours_lost": 3,
+   "false_edge": 3,
+   "false_corner": 8,
+   "flips": 3,
+   "flip_list": [
+    [
+     "DE-HH",
+     "DE-NI",
+     "EW"
+    ],
+    [
+     "DE-NW",
+     "DE-ST",
+     "NS"
+    ],
+    [
+     "DE-RP",
+     "DE-SN",
+     "NS"
+    ]
+   ],
+   "claim": "no connected layout on a 4x5 canvas with at most 3 flips has a smaller neighbour error"
+  },
+  {
+   "canvas": [
+    4,
+    5
+   ],
+   "flip_cap": 6,
+   "ties": 30,
+   "n_optimal_layouts": 3,
+   "search_nodes": 2957276,
+   "search_seconds": 10.24,
+   "grid": {
+    "DE-BB": [
+     1,
+     4
+    ],
+    "DE-BE": [
+     0,
+     4
+    ],
+    "DE-BW": [
+     3,
+     2
+    ],
+    "DE-BY": [
+     3,
+     3
+    ],
+    "DE-HB": [
+     0,
+     0
+    ],
+    "DE-HE": [
+     2,
+     2
+    ],
+    "DE-HH": [
+     0,
+     1
+    ],
+    "DE-MV": [
+     0,
+     3
+    ],
+    "DE-NI": [
+     1,
+     2
+    ],
+    "DE-NW": [
+     2,
+     1
+    ],
+    "DE-RP": [
+     3,
+     1
+    ],
+    "DE-SH": [
+     0,
+     2
+    ],
+    "DE-SL": [
+     3,
+     0
+    ],
+    "DE-SN": [
+     3,
+     4
+    ],
+    "DE-ST": [
+     2,
+     4
+    ],
+    "DE-TH": [
+     2,
+     3
+    ]
+   },
+   "error_half_points": 25,
+   "neighbours_edge": 17,
+   "neighbours_corner": 8,
+   "neighbours_lost": 4,
+   "false_edge": 2,
+   "false_corner": 5,
+   "flips": 6,
+   "flip_list": [
+    [
+     "DE-BW",
+     "DE-HH",
+     "EW"
+    ],
+    [
+     "DE-HB",
+     "DE-NW",
+     "EW"
+    ],
+    [
+     "DE-HB",
+     "DE-RP",
+     "EW"
+    ],
+    [
+     "DE-HE",
+     "DE-HH",
+     "EW"
+    ],
+    [
+     "DE-HH",
+     "DE-NI",
+     "EW"
+    ],
+    [
+     "DE-MV",
+     "DE-ST",
+     "EW"
+    ]
+   ],
+   "claim": "no connected layout on a 4x5 canvas with at most 6 flips has a smaller neighbour error"
+  },
+  {
+   "canvas": [
+    5,
+    5
+   ],
+   "flip_cap": 0,
+   "ties": 20,
+   "n_optimal_layouts": 2,
+   "search_nodes": 48490,
+   "search_seconds": 0.11,
+   "grid": {
+    "DE-BB": [
+     2,
+     4
+    ],
+    "DE-BE": [
+     1,
+     4
+    ],
+    "DE-BW": [
+     4,
+     2
+    ],
+    "DE-BY": [
+     4,
+     3
+    ],
+    "DE-HB": [
+     1,
+     1
+    ],
+    "DE-HE": [
+     3,
+     2
+    ],
+    "DE-HH": [
+     1,
+     2
+    ],
+    "DE-MV": [
+     0,
+     3
+    ],
+    "DE-NI": [
+     2,
+     2
+    ],
+    "DE-NW": [
+     3,
+     1
+    ],
+    "DE-RP": [
+     4,
+     1
+    ],
+    "DE-SH": [
+     0,
+     2
+    ],
+    "DE-SL": [
+     4,
+     0
+    ],
+    "DE-SN": [
+     3,
+     4
+    ],
+    "DE-ST": [
+     2,
+     3
+    ],
+    "DE-TH": [
+     3,
+     3
+    ]
+   },
+   "error_half_points": 27,
+   "neighbours_edge": 18,
+   "neighbours_corner": 7,
+   "neighbours_lost": 4,
+   "false_edge": 1,
+   "false_corner": 10,
+   "flips": 0,
+   "flip_list": [],
+   "claim": "no connected layout on a 5x5 canvas with at most 0 flips has a smaller neighbour error"
+  },
+  {
+   "canvas": [
+    5,
+    5
+   ],
+   "flip_cap": 1,
+   "ties": 28,
+   "n_optimal_layouts": 1,
+   "search_nodes": 143444,
+   "search_seconds": 0.47,
+   "grid": {
+    "DE-BB": [
+     2,
+     4
+    ],
+    "DE-BE": [
+     1,
+     4
+    ],
+    "DE-BW": [
+     3,
+     1
+    ],
+    "DE-BY": [
+     3,
+     2
+    ],
+    "DE-HB": [
+     0,
+     0
+    ],
+    "DE-HE": [
+     2,
+     1
+    ],
+    "DE-HH": [
+     0,
+     1
+    ],
+    "DE-MV": [
+     0,
+     3
+    ],
+    "DE-NI": [
+     1,
+     1
+    ],
+    "DE-NW": [
+     2,
+     0
+    ],
+    "DE-RP": [
+     3,
+     0
+    ],
+    "DE-SH": [
+     0,
+     2
+    ],
+    "DE-SL": [
+     4,
+     0
+    ],
+    "DE-SN": [
+     3,
+     3
+    ],
+    "DE-ST": [
+     2,
+     3
+    ],
+    "DE-TH": [
+     2,
+     2
+    ]
+   },
+   "error_half_points": 24,
+   "neighbours_edge": 17,
+   "neighbours_corner": 8,
+   "neighbours_lost": 4,
+   "false_edge": 1,
+   "false_corner": 6,
+   "flips": 1,
+   "flip_list": [
+    [
+     "DE-BW",
+     "DE-SL",
+     "NS"
+    ]
+   ],
+   "claim": "no connected layout on a 5x5 canvas with at most 1 flips has a smaller neighbour error"
+  },
+  {
+   "canvas": [
+    5,
+    5
+   ],
+   "flip_cap": 2,
+   "ties": 27,
+   "n_optimal_layouts": 1,
+   "search_nodes": 534915,
+   "search_seconds": 2.26,
+   "grid": {
+    "DE-BB": [
+     1,
+     3
+    ],
+    "DE-BE": [
+     1,
+     4
+    ],
+    "DE-BW": [
+     3,
+     1
+    ],
+    "DE-BY": [
+     3,
+     2
+    ],
+    "DE-HB": [
+     0,
+     0
+    ],
+    "DE-HE": [
+     2,
+     1
+    ],
+    "DE-HH": [
+     0,
+     1
+    ],
+    "DE-MV": [
+     0,
+     3
+    ],
+    "DE-NI": [
+     1,
+     2
+    ],
+    "DE-NW": [
+     2,
+     0
+    ],
+    "DE-RP": [
+     3,
+     0
+    ],
+    "DE-SH": [
+     0,
+     2
+    ],
+    "DE-SL": [
+     4,
+     0
+    ],
+    "DE-SN": [
+     3,
+     3
+    ],
+    "DE-ST": [
+     2,
+     3
+    ],
+    "DE-TH": [
+     2,
+     2
+    ]
+   },
+   "error_half_points": 23,
+   "neighbours_edge": 19,
+   "neighbours_corner": 7,
+   "neighbours_lost": 3,
+   "false_edge": 1,
+   "false_corner": 8,
+   "flips": 2,
+   "flip_list": [
+    [
+     "DE-BW",
+     "DE-SL",
+     "NS"
+    ],
+    [
+     "DE-HH",
+     "DE-NI",
+     "EW"
+    ]
+   ],
+   "claim": "no connected layout on a 5x5 canvas with at most 2 flips has a smaller neighbour error"
+  },
+  {
+   "canvas": [
+    6,
+    4
+   ],
+   "flip_cap": 0,
+   "ties": 26,
+   "n_optimal_layouts": 1,
+   "search_nodes": 40205,
+   "search_seconds": 0.17,
+   "grid": {
+    "DE-BB": [
+     2,
+     2
+    ],
+    "DE-BE": [
+     2,
+     3
+    ],
+    "DE-BW": [
+     5,
+     1
+    ],
+    "DE-BY": [
+     5,
+     2
+    ],
+    "DE-HB": [
+     1,
+     0
+    ],
+    "DE-HE": [
+     4,
+     1
+    ],
+    "DE-HH": [
+     0,
+     1
+    ],
+    "DE-MV": [
+     1,
+     2
+    ],
+    "DE-NI": [
+     1,
+     1
+    ],
+    "DE-NW": [
+     3,
+     0
+    ],
+    "DE-RP": [
+     4,
+     0
+    ],
+    "DE-SH": [
+     0,
+     2
+    ],
+    "DE-SL": [
+     5,
+     0
+    ],
+    "DE-SN": [
+     4,
+     3
+    ],
+    "DE-ST": [
+     3,
+     2
+    ],
+    "DE-TH": [
+     4,
+     2
+    ]
+   },
+   "error_half_points": 26,
+   "neighbours_edge": 17,
+   "neighbours_corner": 7,
+   "neighbours_lost": 5,
+   "false_edge": 1,
+   "false_corner": 7,
+   "flips": 0,
+   "flip_list": [],
+   "claim": "no connected layout on a 6x4 canvas with at most 0 flips has a smaller neighbour error"
+  },
+  {
+   "canvas": [
+    6,
+    4
+   ],
+   "flip_cap": 4,
+   "ties": 23,
+   "n_optimal_layouts": 2,
+   "search_nodes": 4111016,
+   "search_seconds": 15.58,
+   "grid": {
+    "DE-BB": [
+     1,
+     2
+    ],
+    "DE-BE": [
+     1,
+     3
+    ],
+    "DE-BW": [
+     4,
+     1
+    ],
+    "DE-BY": [
+     4,
+     2
+    ],
+    "DE-HB": [
+     1,
+     0
+    ],
+    "DE-HE": [
+     3,
+     1
+    ],
+    "DE-HH": [
+     0,
+     0
+    ],
+    "DE-MV": [
+     0,
+     2
+    ],
+    "DE-NI": [
+     1,
+     1
+    ],
+    "DE-NW": [
+     3,
+     0
+    ],
+    "DE-RP": [
+     4,
+     0
+    ],
+    "DE-SH": [
+     0,
+     1
+    ],
+    "DE-SL": [
+     5,
+     0
+    ],
+    "DE-SN": [
+     3,
+     3
+    ],
+    "DE-ST": [
+     2,
+     2
+    ],
+    "DE-TH": [
+     3,
+     2
+    ]
+   },
+   "error_half_points": 25,
+   "neighbours_edge": 18,
+   "neighbours_corner": 7,
+   "neighbours_lost": 4,
+   "false_edge": 1,
+   "false_corner": 8,
+   "flips": 4,
+   "flip_list": [
+    [
+     "DE-BW",
+     "DE-HH",
+     "EW"
+    ],
+    [
+     "DE-BW",
+     "DE-SL",
+     "NS"
+    ],
+    [
+     "DE-HE",
+     "DE-HH",
+     "EW"
+    ],
+    [
+     "DE-HH",
+     "DE-NI",
+     "EW"
+    ]
+   ],
+   "claim": "no connected layout on a 6x4 canvas with at most 4 flips has a smaller neighbour error"
+  },
+  {
+   "canvas": [
+    4,
+    6
+   ],
+   "flip_cap": 0,
+   "ties": 30,
+   "n_optimal_layouts": 1,
+   "search_nodes": 16233,
+   "search_seconds": 0.08,
+   "grid": {
+    "DE-BB": [
+     2,
+     5
+    ],
+    "DE-BE": [
+     1,
+     5
+    ],
+    "DE-BW": [
+     3,
+     2
+    ],
+    "DE-BY": [
+     3,
+     3
+    ],
+    "DE-HB": [
+     0,
+     1
+    ],
+    "DE-HE": [
+     2,
+     2
+    ],
+    "DE-HH": [
+     0,
+     2
+    ],
+    "DE-MV": [
+     0,
+     4
+    ],
+    "DE-NI": [
+     1,
+     2
+    ],
+    "DE-NW": [
+     2,
+     1
+    ],
+    "DE-RP": [
+     3,
+     1
+    ],
+    "DE-SH": [
+     0,
+     3
+    ],
+    "DE-SL": [
+     3,
+     0
+    ],
+    "DE-SN": [
+     3,
+     4
+    ],
+    "DE-ST": [
+     2,
+     4
+    ],
+    "DE-TH": [
+     2,
+     3
+    ]
+   },
+   "error_half_points": 24,
+   "neighbours_edge": 17,
+   "neighbours_corner": 8,
+   "neighbours_lost": 4,
+   "false_edge": 1,
+   "false_corner": 6,
+   "flips": 0,
+   "flip_list": [],
+   "claim": "no connected layout on a 4x6 canvas with at most 0 flips has a smaller neighbour error"
+  },
+  {
+   "canvas": [
+    4,
+    6
+   ],
+   "flip_cap": 1,
+   "ties": 29,
+   "n_optimal_layouts": 1,
+   "search_nodes": 79200,
+   "search_seconds": 0.4,
+   "grid": {
+    "DE-BB": [
+     1,
+     4
+    ],
+    "DE-BE": [
+     1,
+     5
+    ],
+    "DE-BW": [
+     3,
+     2
+    ],
+    "DE-BY": [
+     3,
+     3
+    ],
+    "DE-HB": [
+     0,
+     1
+    ],
+    "DE-HE": [
+     2,
+     2
+    ],
+    "DE-HH": [
+     0,
+     2
+    ],
+    "DE-MV": [
+     0,
+     4
+    ],
+    "DE-NI": [
+     1,
+     3
+    ],
+    "DE-NW": [
+     2,
+     1
+    ],
+    "DE-RP": [
+     3,
+     1
+    ],
+    "DE-SH": [
+     0,
+     3
+    ],
+    "DE-SL": [
+     3,
+     0
+    ],
+    "DE-SN": [
+     3,
+     4
+    ],
+    "DE-ST": [
+     2,
+     4
+    ],
+    "DE-TH": [
+     2,
+     3
+    ]
+   },
+   "error_half_points": 23,
+   "neighbours_edge": 19,
+   "neighbours_corner": 7,
+   "neighbours_lost": 3,
+   "false_edge": 1,
+   "false_corner": 8,
+   "flips": 1,
+   "flip_list": [
+    [
+     "DE-HH",
+     "DE-NI",
+     "EW"
+    ]
+   ],
+   "claim": "no connected layout on a 4x6 canvas with at most 1 flips has a smaller neighbour error"
+  },
+  {
+   "canvas": [
+    6,
+    5
+   ],
+   "flip_cap": 0,
+   "ties": 26,
+   "n_optimal_layouts": 2,
+   "search_nodes": 162651,
+   "search_seconds": 0.76,
+   "grid": {
+    "DE-BB": [
+     2,
+     3
+    ],
+    "DE-BE": [
+     2,
+     4
+    ],
+    "DE-BW": [
+     5,
+     2
+    ],
+    "DE-BY": [
+     5,
+     3
+    ],
+    "DE-HB": [
+     1,
+     1
+    ],
+    "DE-HE": [
+     4,
+     2
+    ],
+    "DE-HH": [
+     0,
+     2
+    ],
+    "DE-MV": [
+     1,
+     3
+    ],
+    "DE-NI": [
+     1,
+     2
+    ],
+    "DE-NW": [
+     4,
+     1
+    ],
+    "DE-RP": [
+     5,
+     1
+    ],
+    "DE-SH": [
+     0,
+     3
+    ],
+    "DE-SL": [
+     5,
+     0
+    ],
+    "DE-SN": [
+     4,
+     4
+    ],
+    "DE-ST": [
+     3,
+     3
+    ],
+    "DE-TH": [
+     4,
+     3
+    ]
+   },
+   "error_half_points": 24,
+   "neighbours_edge": 18,
+   "neighbours_corner": 6,
+   "neighbours_lost": 5,
+   "false_edge": 0,
+   "false_corner": 8,
+   "flips": 0,
+   "flip_list": [],
+   "claim": "no connected layout on a 6x5 canvas with at most 0 flips has a smaller neighbour error"
+  },
+  {
+   "canvas": [
+    6,
+    5
+   ],
+   "flip_cap": 2,
+   "ties": 27,
+   "n_optimal_layouts": 1,
+   "search_nodes": 2168003,
+   "search_seconds": 9.61,
+   "grid": {
+    "DE-BB": [
+     1,
+     3
+    ],
+    "DE-BE": [
+     1,
+     4
+    ],
+    "DE-BW": [
+     3,
+     1
+    ],
+    "DE-BY": [
+     3,
+     2
+    ],
+    "DE-HB": [
+     0,
+     0
+    ],
+    "DE-HE": [
+     2,
+     1
+    ],
+    "DE-HH": [
+     0,
+     1
+    ],
+    "DE-MV": [
+     0,
+     3
+    ],
+    "DE-NI": [
+     1,
+     2
+    ],
+    "DE-NW": [
+     2,
+     0
+    ],
+    "DE-RP": [
+     3,
+     0
+    ],
+    "DE-SH": [
+     0,
+     2
+    ],
+    "DE-SL": [
+     4,
+     0
+    ],
+    "DE-SN": [
+     3,
+     3
+    ],
+    "DE-ST": [
+     2,
+     3
+    ],
+    "DE-TH": [
+     2,
+     2
+    ]
+   },
+   "error_half_points": 23,
+   "neighbours_edge": 19,
+   "neighbours_corner": 7,
+   "neighbours_lost": 3,
+   "false_edge": 1,
+   "false_corner": 8,
+   "flips": 2,
+   "flip_list": [
+    [
+     "DE-BW",
+     "DE-SL",
+     "NS"
+    ],
+    [
+     "DE-HH",
+     "DE-NI",
+     "EW"
+    ]
+   ],
+   "claim": "no connected layout on a 6x5 canvas with at most 2 flips has a smaller neighbour error"
+  },
+  {
+   "canvas": [
+    7,
+    4
+   ],
+   "flip_cap": 0,
+   "ties": 26,
+   "n_optimal_layouts": 1,
+   "search_nodes": 125353,
+   "search_seconds": 0.35,
+   "grid": {
+    "DE-BB": [
+     2,
+     2
+    ],
+    "DE-BE": [
+     2,
+     3
+    ],
+    "DE-BW": [
+     6,
+     1
+    ],
+    "DE-BY": [
+     5,
+     2
+    ],
+    "DE-HB": [
+     1,
+     0
+    ],
+    "DE-HE": [
+     5,
+     1
+    ],
+    "DE-HH": [
+     0,
+     1
+    ],
+    "DE-MV": [
+     1,
+     2
+    ],
+    "DE-NI": [
+     1,
+     1
+    ],
+    "DE-NW": [
+     4,
+     0
+    ],
+    "DE-RP": [
+     5,
+     0
+    ],
+    "DE-SH": [
+     0,
+     2
+    ],
+    "DE-SL": [
+     6,
+     0
+    ],
+    "DE-SN": [
+     4,
+     3
+    ],
+    "DE-ST": [
+     3,
+     2
+    ],
+    "DE-TH": [
+     4,
+     2
+    ]
+   },
+   "error_half_points": 25,
+   "neighbours_edge": 16,
+   "neighbours_corner": 8,
+   "neighbours_lost": 5,
+   "false_edge": 1,
+   "false_corner": 5,
+   "flips": 0,
+   "flip_list": [],
+   "claim": "no connected layout on a 7x4 canvas with at most 0 flips has a smaller neighbour error"
+  },
+  {
+   "canvas": [
+    7,
+    4
+   ],
+   "flip_cap": 1,
+   "ties": 25,
+   "n_optimal_layouts": 2,
+   "search_nodes": 393417,
+   "search_seconds": 1.47,
+   "grid": {
+    "DE-BB": [
+     2,
+     2
+    ],
+    "DE-BE": [
+     2,
+     3
+    ],
+    "DE-BW": [
+     5,
+     1
+    ],
+    "DE-BY": [
+     5,
+     2
+    ],
+    "DE-HB": [
+     1,
+     0
+    ],
+    "DE-HE": [
+     4,
+     1
+    ],
+    "DE-HH": [
+     0,
+     1
+    ],
+    "DE-MV": [
+     1,
+     2
+    ],
+    "DE-NI": [
+     1,
+     1
+    ],
+    "DE-NW": [
+     4,
+     0
+    ],
+    "DE-RP": [
+     5,
+     0
+    ],
+    "DE-SH": [
+     0,
+     2
+    ],
+    "DE-SL": [
+     6,
+     0
+    ],
+    "DE-SN": [
+     4,
+     3
+    ],
+    "DE-ST": [
+     3,
+     2
+    ],
+    "DE-TH": [
+     4,
+     2
+    ]
+   },
+   "error_half_points": 24,
+   "neighbours_edge": 18,
+   "neighbours_corner": 6,
+   "neighbours_lost": 5,
+   "false_edge": 0,
+   "false_corner": 8,
+   "flips": 1,
+   "flip_list": [
+    [
+     "DE-BW",
+     "DE-SL",
+     "NS"
+    ]
+   ],
+   "claim": "no connected layout on a 7x4 canvas with at most 1 flips has a smaller neighbour error"
+  },
+  {
+   "canvas": [
+    7,
+    4
+   ],
+   "flip_cap": 6,
+   "ties": 32,
+   "n_optimal_layouts": 1,
+   "search_nodes": 35361999,
+   "search_seconds": 159.06,
+   "grid": {
+    "DE-BB": [
+     2,
+     2
+    ],
+    "DE-BE": [
+     2,
+     3
+    ],
+    "DE-BW": [
+     5,
+     1
+    ],
+    "DE-BY": [
+     4,
+     2
+    ],
+    "DE-HB": [
+     1,
+     0
+    ],
+    "DE-HE": [
+     4,
+     1
+    ],
+    "DE-HH": [
+     0,
+     1
+    ],
+    "DE-MV": [
+     1,
+     2
+    ],
+    "DE-NI": [
+     1,
+     1
+    ],
+    "DE-NW": [
+     4,
+     0
+    ],
+    "DE-RP": [
+     5,
+     0
+    ],
+    "DE-SH": [
+     0,
+     2
+    ],
+    "DE-SL": [
+     6,
+     0
+    ],
+    "DE-SN": [
+     3,
+     2
+    ],
+    "DE-ST": [
+     2,
+     1
+    ],
+    "DE-TH": [
+     3,
+     1
+    ]
+   },
+   "error_half_points": 23,
+   "neighbours_edge": 20,
+   "neighbours_corner": 6,
+   "neighbours_lost": 3,
+   "false_edge": 0,
+   "false_corner": 11,
+   "flips": 5,
+   "flip_list": [
+    [
+     "DE-BW",
+     "DE-SL",
+     "NS"
+    ],
+    [
+     "DE-BY",
+     "DE-RP",
+     "NS"
+    ],
+    [
+     "DE-NW",
+     "DE-TH",
+     "NS"
+    ],
+    [
+     "DE-SH",
+     "DE-ST",
+     "EW"
+    ],
+    [
+     "DE-SH",
+     "DE-TH",
+     "EW"
+    ]
+   ],
+   "claim": "no connected layout on a 7x4 canvas with at most 5 flips has a smaller neighbour error"
+  }
+ ],
+ "no_improvement_proofs": [
+  {
+   "canvas": [
+    4,
+    4
+   ],
+   "flip_cap": 0,
+   "no_layout_with_error_at_most_half_points": 80,
+   "nodes": 884,
+   "seconds": 0.0
+  },
+  {
+   "canvas": [
+    4,
+    4
+   ],
+   "flip_cap": 1,
+   "no_layout_with_error_at_most_half_points": 80,
+   "nodes": 9279,
+   "seconds": 0.02
+  },
+  {
+   "canvas": [
+    4,
+    4
+   ],
+   "flip_cap": 2,
+   "no_layout_with_error_at_most_half_points": 80,
+   "nodes": 48311,
+   "seconds": 0.1
+  },
+  {
+   "canvas": [
+    4,
+    4
+   ],
+   "flip_cap": 4,
+   "no_layout_with_error_at_most_half_points": 37,
+   "nodes": 355568,
+   "seconds": 0.63
+  },
+  {
+   "canvas": [
+    5,
+    4
+   ],
+   "flip_cap": 1,
+   "no_layout_with_error_at_most_half_points": 30,
+   "nodes": 55400,
+   "seconds": 0.12
+  },
+  {
+   "canvas": [
+    5,
+    4
+   ],
+   "flip_cap": 4,
+   "no_layout_with_error_at_most_half_points": 27,
+   "nodes": 1135958,
+   "seconds": 3.57
+  },
+  {
+   "canvas": [
+    4,
+    5
+   ],
+   "flip_cap": 1,
+   "no_layout_with_error_at_most_half_points": 30,
+   "nodes": 46436,
+   "seconds": 0.1
+  },
+  {
+   "canvas": [
+    4,
+    5
+   ],
+   "flip_cap": 4,
+   "no_layout_with_error_at_most_half_points": 27,
+   "nodes": 1124111,
+   "seconds": 3.89
+  },
+  {
+   "canvas": [
+    5,
+    5
+   ],
+   "flip_cap": 3,
+   "no_layout_with_error_at_most_half_points": 22,
+   "nodes": 1171964,
+   "seconds": 5.08
+  },
+  {
+   "canvas": [
+    5,
+    5
+   ],
+   "flip_cap": 4,
+   "no_layout_with_error_at_most_half_points": 22,
+   "nodes": 2821314,
+   "seconds": 11.89
+  },
+  {
+   "canvas": [
+    5,
+    5
+   ],
+   "flip_cap": 6,
+   "no_layout_with_error_at_most_half_points": 22,
+   "nodes": 10049119,
+   "seconds": 41.84
+  },
+  {
+   "canvas": [
+    6,
+    4
+   ],
+   "flip_cap": 1,
+   "no_layout_with_error_at_most_half_points": 25,
+   "nodes": 144295,
+   "seconds": 0.56
+  },
+  {
+   "canvas": [
+    6,
+    4
+   ],
+   "flip_cap": 2,
+   "no_layout_with_error_at_most_half_points": 25,
+   "nodes": 585517,
+   "seconds": 2.0
+  },
+  {
+   "canvas": [
+    6,
+    4
+   ],
+   "flip_cap": 3,
+   "no_layout_with_error_at_most_half_points": 25,
+   "nodes": 1685671,
+   "seconds": 6.26
+  },
+  {
+   "canvas": [
+    6,
+    4
+   ],
+   "flip_cap": 6,
+   "no_layout_with_error_at_most_half_points": 24,
+   "nodes": 12255406,
+   "seconds": 47.21
+  },
+  {
+   "canvas": [
+    4,
+    6
+   ],
+   "flip_cap": 2,
+   "no_layout_with_error_at_most_half_points": 22,
+   "nodes": 294986,
+   "seconds": 1.18
+  },
+  {
+   "canvas": [
+    4,
+    6
+   ],
+   "flip_cap": 3,
+   "no_layout_with_error_at_most_half_points": 22,
+   "nodes": 836897,
+   "seconds": 3.69
+  },
+  {
+   "canvas": [
+    4,
+    6
+   ],
+   "flip_cap": 4,
+   "no_layout_with_error_at_most_half_points": 22,
+   "nodes": 2035714,
+   "seconds": 8.7
+  },
+  {
+   "canvas": [
+    4,
+    6
+   ],
+   "flip_cap": 6,
+   "no_layout_with_error_at_most_half_points": 22,
+   "nodes": 7219708,
+   "seconds": 30.11
+  },
+  {
+   "canvas": [
+    6,
+    5
+   ],
+   "flip_cap": 1,
+   "no_layout_with_error_at_most_half_points": 23,
+   "nodes": 493292,
+   "seconds": 2.49
+  },
+  {
+   "canvas": [
+    6,
+    5
+   ],
+   "flip_cap": 3,
+   "no_layout_with_error_at_most_half_points": 22,
+   "nodes": 4776994,
+   "seconds": 22.82
+  },
+  {
+   "canvas": [
+    6,
+    5
+   ],
+   "flip_cap": 4,
+   "no_layout_with_error_at_most_half_points": 22,
+   "nodes": 11754397,
+   "seconds": 57.74
+  },
+  {
+   "canvas": [
+    6,
+    5
+   ],
+   "flip_cap": 6,
+   "no_layout_with_error_at_most_half_points": 22,
+   "nodes": 45126679,
+   "seconds": 219.97
+  },
+  {
+   "canvas": [
+    7,
+    4
+   ],
+   "flip_cap": 2,
+   "no_layout_with_error_at_most_half_points": 23,
+   "nodes": 1223996,
+   "seconds": 5.22
+  },
+  {
+   "canvas": [
+    7,
+    4
+   ],
+   "flip_cap": 3,
+   "no_layout_with_error_at_most_half_points": 23,
+   "nodes": 3669367,
+   "seconds": 16.35
+  },
+  {
+   "canvas": [
+    7,
+    4
+   ],
+   "flip_cap": 4,
+   "no_layout_with_error_at_most_half_points": 23,
+   "nodes": 8994019,
+   "seconds": 40.48
+  }
+ ],
+ "selftest": {
+  "codes": [
+   "DE-BW",
+   "DE-BY",
+   "DE-HE",
+   "DE-RP",
+   "DE-SL",
+   "DE-TH"
+  ],
+  "canvas": [
+   3,
+   3
+  ],
+  "max_flips": 0,
+  "min_error_half_points": 5
+ },
+ "global_5x5": {
+  "finished": true,
+  "min_error_half_points": 23,
+  "claim": "on a 5x5 canvas no connected layout has a neighbour error of 11.0 or less, whatever the number of flips; 11.5 is attained with 2 flips",
+  "method": "bnb2 5 5 999 22, root branches split over two processes (0-9 and 9-25)",
+  "nodes": 393216363,
+  "seconds_per_process": [
+   472.42,
+   510.32
+  ],
+  "independently_reproved": false,
+  "note": "this bound rests on bnb2.cpp alone; the zero-flip optima are re-proven by verify.py, and the flips<=6 bound was also obtained with the older bnb.cpp (weaker bound, 38,352,560 nodes)"
+ },
+ "strict_variants": [
+  {
+   "canvas": [
+    5,
+    5
+   ],
+   "threshold_km": 150,
+   "grid": {
+    "DE-BB": [
+     2,
+     3
+    ],
+    "DE-BE": [
+     2,
+     4
+    ],
+    "DE-BW": [
+     4,
+     1
+    ],
+    "DE-BY": [
+     4,
+     2
+    ],
+    "DE-HB": [
+     1,
+     0
+    ],
+    "DE-HE": [
+     3,
+     1
+    ],
+    "DE-HH": [
+     0,
+     1
+    ],
+    "DE-MV": [
+     0,
+     3
+    ],
+    "DE-NI": [
+     1,
+     1
+    ],
+    "DE-NW": [
+     2,
+     0
+    ],
+    "DE-RP": [
+     3,
+     0
+    ],
+    "DE-SH": [
+     0,
+     2
+    ],
+    "DE-SL": [
+     4,
+     0
+    ],
+    "DE-SN": [
+     3,
+     3
+    ],
+    "DE-ST": [
+     2,
+     2
+    ],
+    "DE-TH": [
+     3,
+     2
+    ]
+   },
+   "error_half_points": 28,
+   "neighbours_edge": 16,
+   "neighbours_corner": 8,
+   "neighbours_lost": 5,
+   "false_edge": 2,
+   "false_corner": 6,
+   "flips": 0,
+   "ties": 21,
+   "rule": "zero flips, and a state whose centroid lies more than 150 km further north must be in a strictly higher row"
+  },
+  {
+   "canvas": [
+    5,
+    5
+   ],
+   "threshold_km": 120,
+   "grid": {
+    "DE-BB": [
+     1,
+     3
+    ],
+    "DE-BE": [
+     1,
+     4
+    ],
+    "DE-BW": [
+     4,
+     1
+    ],
+    "DE-BY": [
+     4,
+     2
+    ],
+    "DE-HB": [
+     0,
+     0
+    ],
+    "DE-HE": [
+     3,
+     1
+    ],
+    "DE-HH": [
+     0,
+     1
+    ],
+    "DE-MV": [
+     0,
+     3
+    ],
+    "DE-NI": [
+     1,
+     1
+    ],
+    "DE-NW": [
+     2,
+     0
+    ],
+    "DE-RP": [
+     3,
+     0
+    ],
+    "DE-SH": [
+     0,
+     2
+    ],
+    "DE-SL": [
+     4,
+     0
+    ],
+    "DE-SN": [
+     2,
+     3
+    ],
+    "DE-ST": [
+     2,
+     2
+    ],
+    "DE-TH": [
+     3,
+     2
+    ]
+   },
+   "error_half_points": 29,
+   "neighbours_edge": 15,
+   "neighbours_corner": 9,
+   "neighbours_lost": 5,
+   "false_edge": 2,
+   "false_corner": 6,
+   "flips": 0,
+   "ties": 19,
+   "rule": "zero flips, and a state whose centroid lies more than 120 km further north must be in a strictly higher row"
+  },
+  {
+   "canvas": [
+    5,
+    5
+   ],
+   "threshold_km": 100,
+   "grid": null,
+   "rule": "no layout satisfies the strict rule at 100 km on this canvas"
+  },
+  {
+   "canvas": [
+    6,
+    5
+   ],
+   "threshold_km": 100,
+   "grid": {
+    "DE-BB": [
+     2,
+     3
+    ],
+    "DE-BE": [
+     2,
+     4
+    ],
+    "DE-BW": [
+     5,
+     1
+    ],
+    "DE-BY": [
+     5,
+     2
+    ],
+    "DE-HB": [
+     1,
+     1
+    ],
+    "DE-HE": [
+     3,
+     1
+    ],
+    "DE-HH": [
+     0,
+     1
+    ],
+    "DE-MV": [
+     0,
+     3
+    ],
+    "DE-NI": [
+     2,
+     1
+    ],
+    "DE-NW": [
+     3,
+     0
+    ],
+    "DE-RP": [
+     4,
+     0
+    ],
+    "DE-SH": [
+     0,
+     2
+    ],
+    "DE-SL": [
+     5,
+     0
+    ],
+    "DE-SN": [
+     3,
+     3
+    ],
+    "DE-ST": [
+     2,
+     2
+    ],
+    "DE-TH": [
+     3,
+     2
+    ]
+   },
+   "error_half_points": 32,
+   "neighbours_edge": 15,
+   "neighbours_corner": 5,
+   "neighbours_lost": 9,
+   "false_edge": 2,
+   "false_corner": 5,
+   "flips": 0,
+   "ties": 16,
+   "rule": "zero flips, and a state whose centroid lies more than 100 km further north must be in a strictly higher row"
+  },
+  {
+   "canvas": [
+    7,
+    4
+   ],
+   "threshold_km": 100,
+   "grid": {
+    "DE-BB": [
+     2,
+     2
+    ],
+    "DE-BE": [
+     2,
+     3
+    ],
+    "DE-BW": [
+     6,
+     1
+    ],
+    "DE-BY": [
+     6,
+     2
+    ],
+    "DE-HB": [
+     2,
+     0
+    ],
+    "DE-HE": [
+     4,
+     1
+    ],
+    "DE-HH": [
+     0,
+     1
+    ],
+    "DE-MV": [
+     1,
+     2
+    ],
+    "DE-NI": [
+     2,
+     1
+    ],
+    "DE-NW": [
+     4,
+     0
+    ],
+    "DE-RP": [
+     5,
+     0
+    ],
+    "DE-SH": [
+     0,
+     2
+    ],
+    "DE-SL": [
+     6,
+     0
+    ],
+    "DE-SN": [
+     4,
+     3
+    ],
+    "DE-ST": [
+     3,
+     2
+    ],
+    "DE-TH": [
+     4,
+     2
+    ]
+   },
+   "error_half_points": 31,
+   "neighbours_edge": 14,
+   "neighbours_corner": 5,
+   "neighbours_lost": 10,
+   "false_edge": 1,
+   "false_corner": 4,
+   "flips": 0,
+   "ties": 24,
+   "rule": "zero flips, and a state whose centroid lies more than 100 km further north must be in a strictly higher row"
+  }
+ ],
+ "caps_searched": "flips <= 0,1,2,3,4,6 per canvas; unlimited flips only for 5x5 (see global_5x5)"
+}

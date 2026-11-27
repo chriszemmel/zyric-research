@@ -1,0 +1,102 @@
+# espanso match file. Put it into espanso/match/. Type the code, then space or punctuation.
+matches:
+  - trigger: "nt"
+    replace: "nicht"
+    word: true
+    propagate_case: true
+  - trigger: "di"
+    replace: "die"
+    word: true
+    propagate_case: true
+  - trigger: "dr"
+    replace: "der"
+    word: true
+    propagate_case: true
+  - trigger: "ud"
+    replace: "und"
+    word: true
+    propagate_case: true
+  - trigger: "ds"
+    replace: "das"
+    word: true
+    propagate_case: true
+  - trigger: "ee"
+    replace: "eine"
+    word: true
+    propagate_case: true
+  - trigger: "wn"
+    replace: "werden"
+    word: true
+    propagate_case: true
+  - trigger: "sh"
+    replace: "sich"
+    word: true
+    propagate_case: true
+  - trigger: "ih"
+    replace: "ich"
+    word: true
+    propagate_case: true
+  - trigger: "ac"
+    replace: "auch"
+    word: true
+    propagate_case: true
+  - trigger: "it"
+    replace: "ist"
+    word: true
+    propagate_case: true
+  - trigger: "dn"
+    replace: "den"
+    word: true
+    propagate_case: true
+  - trigger: "vn"
+    replace: "von"
+    word: true
+    propagate_case: true
+  - trigger: "mt"
+    replace: "mit"
+    word: true
+    propagate_case: true
+  - trigger: "ei"
+    replace: "einen"
+    word: true
+    propagate_case: true
+  - trigger: "ae"
+    replace: "aber"
+    word: true
+    propagate_case: true
+  - trigger: "hn"
+    replace: "haben"
+    word: true
+    propagate_case: true
+  - trigger: "sd"
+    replace: "sind"
+    word: true
+    propagate_case: true
+  - trigger: "af"
+    replace: "auf"
+    word: true
+    propagate_case: true
+  - trigger: "fü"
+    replace: "für"
+    word: true
+    propagate_case: true
+  - trigger: "en"
+    replace: "ein"
+    word: true
+    propagate_case: true
+  - trigger: "nh"
+    replace: "nach"
+    word: true
+    propagate_case: true
+  - trigger: "nc"
+    replace: "noch"
+    word: true
+    propagate_case: true
+  - trigger: "sn"
+    replace: "schon"
+    word: true
+    propagate_case: true
+  - trigger: "em"
+    replace: "einem"
+    word: true
+    propagate_case: true

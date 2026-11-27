@@ -1,0 +1,2002 @@
+# espanso match file. Put it into espanso/match/. Type the code, then space or punctuation.
+matches:
+  - trigger: "nt"
+    replace: "nicht"
+    word: true
+    propagate_case: true
+  - trigger: "di"
+    replace: "die"
+    word: true
+    propagate_case: true
+  - trigger: "dr"
+    replace: "der"
+    word: true
+    propagate_case: true
+  - trigger: "ud"
+    replace: "und"
+    word: true
+    propagate_case: true
+  - trigger: "ds"
+    replace: "das"
+    word: true
+    propagate_case: true
+  - trigger: "ee"
+    replace: "eine"
+    word: true
+    propagate_case: true
+  - trigger: "sh"
+    replace: "sich"
+    word: true
+    propagate_case: true
+  - trigger: "we"
+    replace: "werden"
+    word: true
+    propagate_case: true
+  - trigger: "ic"
+    replace: "ich"
+    word: true
+    propagate_case: true
+  - trigger: "ac"
+    replace: "auch"
+    word: true
+    propagate_case: true
+  - trigger: "it"
+    replace: "ist"
+    word: true
+    propagate_case: true
+  - trigger: "dn"
+    replace: "den"
+    word: true
+    propagate_case: true
+  - trigger: "vo"
+    replace: "von"
+    word: true
+    propagate_case: true
+  - trigger: "mt"
+    replace: "mit"
+    word: true
+    propagate_case: true
+  - trigger: "ei"
+    replace: "einen"
+    word: true
+    propagate_case: true
+  - trigger: "ar"
+    replace: "aber"
+    word: true
+    propagate_case: true
+  - trigger: "hn"
+    replace: "haben"
+    word: true
+    propagate_case: true
+  - trigger: "sd"
+    replace: "sind"
+    word: true
+    propagate_case: true
+  - trigger: "af"
+    replace: "auf"
+    word: true
+    propagate_case: true
+  - trigger: "fü"
+    replace: "für"
+    word: true
+    propagate_case: true
+  - trigger: "en"
+    replace: "ein"
+    word: true
+    propagate_case: true
+  - trigger: "nh"
+    replace: "nach"
+    word: true
+    propagate_case: true
+  - trigger: "nc"
+    replace: "noch"
+    word: true
+    propagate_case: true
+  - trigger: "wn"
+    replace: "wenn"
+    word: true
+    propagate_case: true
+  - trigger: "em"
+    replace: "einem"
+    word: true
+    propagate_case: true
+  - trigger: "si"
+    replace: "sie"
+    word: true
+    propagate_case: true
+  - trigger: "wd"
+    replace: "wird"
+    word: true
+    propagate_case: true
+  - trigger: "od"
+    replace: "oder"
+    word: true
+    propagate_case: true
+  - trigger: "sc"
+    replace: "schon"
+    word: true
+    propagate_case: true
+  - trigger: "dd"
+    replace: "deutschland"
+    word: true
+    propagate_case: true
+  - trigger: "dh"
+    replace: "durch"
+    word: true
+    propagate_case: true
+  - trigger: "dm"
+    replace: "dem"
+    word: true
+    propagate_case: true
+  - trigger: "enr"
+    replace: "einer"
+    word: true
+    propagate_case: true
+  - trigger: "kn"
+    replace: "können"
+    word: true
+    propagate_case: true
+  - trigger: "ka"
+    replace: "kann"
+    word: true
+    propagate_case: true
+  - trigger: "üe"
+    replace: "über"
+    word: true
+    propagate_case: true
+  - trigger: "dss"
+    replace: "dass"
+    word: true
+    propagate_case: true
+  - trigger: "jz"
+    replace: "jetzt"
+    word: true
+    propagate_case: true
+  - trigger: "ir"
+    replace: "immer"
+    word: true
+    propagate_case: true
+  - trigger: "as"
+    replace: "als"
+    word: true
+    propagate_case: true
+  - trigger: "wu"
+    replace: "wurde"
+    word: true
+    propagate_case: true
+  - trigger: "wde"
+    replace: "wieder"
+    word: true
+    propagate_case: true
+  - trigger: "ms"
+    replace: "menschen"
+    word: true
+    propagate_case: true
+  - trigger: "bi"
+    replace: "bei"
+    word: true
+    propagate_case: true
+  - trigger: "ef"
+    replace: "einfach"
+    word: true
+    propagate_case: true
+  - trigger: "wi"
+    replace: "wie"
+    word: true
+    propagate_case: true
+  - trigger: "hb"
+    replace: "habe"
+    word: true
+    propagate_case: true
+  - trigger: "ki"
+    replace: "keine"
+    word: true
+    propagate_case: true
+  - trigger: "vt"
+    replace: "vielleicht"
+    word: true
+    propagate_case: true
+  - trigger: "sn"
+    replace: "sein"
+    word: true
+    propagate_case: true
+  - trigger: "zc"
+    replace: "zwischen"
+    word: true
+    propagate_case: true
+  - trigger: "mr"
+    replace: "mehr"
+    word: true
+    propagate_case: true
+  - trigger: "ht"
+    replace: "hat"
+    word: true
+    propagate_case: true
+  - trigger: "ut"
+    replace: "unter"
+    word: true
+    propagate_case: true
+  - trigger: "mc"
+    replace: "machen"
+    word: true
+    propagate_case: true
+  - trigger: "au"
+    replace: "aus"
+    word: true
+    propagate_case: true
+  - trigger: "mh"
+    replace: "mich"
+    word: true
+    propagate_case: true
+  - trigger: "hr"
+    replace: "hier"
+    word: true
+    propagate_case: true
+  - trigger: "wr"
+    replace: "wir"
+    word: true
+    propagate_case: true
+  - trigger: "wk"
+    replace: "wirklich"
+    word: true
+    propagate_case: true
+  - trigger: "dsr"
+    replace: "dieser"
+    word: true
+    propagate_case: true
+  - trigger: "wa"
+    replace: "war"
+    word: true
+    propagate_case: true
+  - trigger: "ad"
+    replace: "anderen"
+    word: true
+    propagate_case: true
+  - trigger: "nu"
+    replace: "nur"
+    word: true
+    propagate_case: true
+  - trigger: "he"
+    replace: "hatte"
+    word: true
+    propagate_case: true
+  - trigger: "dse"
+    replace: "diese"
+    word: true
+    propagate_case: true
+  - trigger: "sb"
+    replace: "selbst"
+    word: true
+    propagate_case: true
+  - trigger: "ws"
+    replace: "was"
+    word: true
+    propagate_case: true
+  - trigger: "gg"
+    replace: "gegen"
+    word: true
+    propagate_case: true
+  - trigger: "ni"
+    replace: "nichts"
+    word: true
+    propagate_case: true
+  - trigger: "do"
+    replace: "doch"
+    word: true
+    propagate_case: true
+  - trigger: "se"
+    replace: "seine"
+    word: true
+    propagate_case: true
+  - trigger: "nü"
+    replace: "natürlich"
+    word: true
+    propagate_case: true
+  - trigger: "dhn"
+    replace: "deutschen"
+    word: true
+    propagate_case: true
+  - trigger: "ae"
+    replace: "alle"
+    word: true
+    propagate_case: true
+  - trigger: "el"
+    replace: "eigentlich"
+    word: true
+    propagate_case: true
+  - trigger: "jn"
+    replace: "jahren"
+    word: true
+    propagate_case: true
+  - trigger: "sr"
+    replace: "sehr"
+    word: true
+    propagate_case: true
+  - trigger: "mu"
+    replace: "muss"
+    word: true
+    propagate_case: true
+  - trigger: "ew"
+    replace: "etwas"
+    word: true
+    propagate_case: true
+  - trigger: "dt"
+    replace: "damit"
+    word: true
+    propagate_case: true
+  - trigger: "zm"
+    replace: "zum"
+    word: true
+    propagate_case: true
+  - trigger: "al"
+    replace: "alles"
+    word: true
+    propagate_case: true
+  - trigger: "mü"
+    replace: "müssen"
+    word: true
+    propagate_case: true
+  - trigger: "ma"
+    replace: "man"
+    word: true
+    propagate_case: true
+  - trigger: "me"
+    replace: "meine"
+    word: true
+    propagate_case: true
+  - trigger: "sde"
+    replace: "sondern"
+    word: true
+    propagate_case: true
+  - trigger: "gd"
+    replace: "gerade"
+    word: true
+    propagate_case: true
+  - trigger: "ls"
+    replace: "lassen"
+    word: true
+    propagate_case: true
+  - trigger: "gi"
+    replace: "gibt"
+    word: true
+    propagate_case: true
+  - trigger: "aei"
+    replace: "allerdings"
+    word: true
+    propagate_case: true
+  - trigger: "ie"
+    replace: "ihre"
+    word: true
+    propagate_case: true
+  - trigger: "kt"
+    replace: "kommt"
+    word: true
+    propagate_case: true
+  - trigger: "wt"
+    replace: "weiter"
+    word: true
+    propagate_case: true
+  - trigger: "gc"
+    replace: "geschichte"
+    word: true
+    propagate_case: true
+  - trigger: "hu"
+    replace: "heute"
+    word: true
+    propagate_case: true
+  - trigger: "wü"
+    replace: "würde"
+    word: true
+    propagate_case: true
+  - trigger: "gm"
+    replace: "gemacht"
+    word: true
+    propagate_case: true
+  - trigger: "br"
+    replace: "bereits"
+    word: true
+    propagate_case: true
+  - trigger: "lb"
+    replace: "leben"
+    word: true
+    propagate_case: true
+  - trigger: "zs"
+    replace: "zusammen"
+    word: true
+    propagate_case: true
+  - trigger: "uh"
+    replace: "unternehmen"
+    word: true
+    propagate_case: true
+  - trigger: "dan"
+    replace: "dann"
+    word: true
+    propagate_case: true
+  - trigger: "sne"
+    replace: "seiner"
+    word: true
+    propagate_case: true
+  - trigger: "ve"
+    replace: "viele"
+    word: true
+    propagate_case: true
+  - trigger: "ko"
+    replace: "kommen"
+    word: true
+    propagate_case: true
+  - trigger: "vl"
+    replace: "viel"
+    word: true
+    propagate_case: true
+  - trigger: "ao"
+    replace: "also"
+    word: true
+    propagate_case: true
+  - trigger: "vr"
+    replace: "vor"
+    word: true
+    propagate_case: true
+  - trigger: "kö"
+    replace: "könnte"
+    word: true
+    propagate_case: true
+  - trigger: "wud"
+    replace: "wurden"
+    word: true
+    propagate_case: true
+  - trigger: "mi"
+    replace: "mir"
+    word: true
+    propagate_case: true
+  - trigger: "gt"
+    replace: "geht"
+    word: true
+    propagate_case: true
+  - trigger: "dim"
+    replace: "diesem"
+    word: true
+    propagate_case: true
+  - trigger: "ze"
+    replace: "zeit"
+    word: true
+    propagate_case: true
+  - trigger: "wäd"
+    replace: "während"
+    word: true
+    propagate_case: true
+  - trigger: "bo"
+    replace: "besonders"
+    word: true
+    propagate_case: true
+  - trigger: "dis"
+    replace: "dieses"
+    word: true
+    propagate_case: true
+  - trigger: "gz"
+    replace: "ganz"
+    word: true
+    propagate_case: true
+  - trigger: "jh"
+    replace: "jahre"
+    word: true
+    propagate_case: true
+  - trigger: "rg"
+    replace: "richtig"
+    word: true
+    propagate_case: true
+  - trigger: "dce"
+    replace: "deutsche"
+    word: true
+    propagate_case: true
+  - trigger: "zr"
+    replace: "zur"
+    word: true
+    propagate_case: true
+  - trigger: "bl"
+    replace: "berlin"
+    word: true
+    propagate_case: true
+  - trigger: "ml"
+    replace: "mal"
+    word: true
+    propagate_case: true
+  - trigger: "wl"
+    replace: "will"
+    word: true
+    propagate_case: true
+  - trigger: "de"
+    replace: "des"
+    word: true
+    propagate_case: true
+  - trigger: "oe"
+    replace: "ohne"
+    word: true
+    propagate_case: true
+  - trigger: "ea"
+    replace: "einmal"
+    word: true
+    propagate_case: true
+  - trigger: "wrn"
+    replace: "waren"
+    word: true
+    propagate_case: true
+  - trigger: "etn"
+    replace: "ersten"
+    word: true
+    propagate_case: true
+  - trigger: "zi"
+    replace: "zwei"
+    word: true
+    propagate_case: true
+  - trigger: "sot"
+    replace: "sollte"
+    word: true
+    propagate_case: true
+  - trigger: "bm"
+    replace: "beim"
+    word: true
+    propagate_case: true
+  - trigger: "db"
+    replace: "dabei"
+    word: true
+    propagate_case: true
+  - trigger: "ghf"
+    replace: "gesellschaft"
+    word: true
+    propagate_case: true
+  - trigger: "ue"
+    replace: "unsere"
+    word: true
+    propagate_case: true
+  - trigger: "aee"
+    replace: "andere"
+    word: true
+    propagate_case: true
+  - trigger: "bs"
+    replace: "bis"
+    word: true
+    propagate_case: true
+  - trigger: "mn"
+    replace: "mein"
+    word: true
+    propagate_case: true
+  - trigger: "sm"
+    replace: "seinem"
+    word: true
+    propagate_case: true
+  - trigger: "ees"
+    replace: "eines"
+    word: true
+    propagate_case: true
+  - trigger: "ih"
+    replace: "ihr"
+    word: true
+    propagate_case: true
+  - trigger: "ln"
+    replace: "letzten"
+    word: true
+    propagate_case: true
+  - trigger: "ke"
+    replace: "kein"
+    word: true
+    propagate_case: true
+  - trigger: "sl"
+    replace: "soll"
+    word: true
+    propagate_case: true
+  - trigger: "kd"
+    replace: "kinder"
+    word: true
+    propagate_case: true
+  - trigger: "snn"
+    replace: "seinen"
+    word: true
+    propagate_case: true
+  - trigger: "gr"
+    replace: "grossen"
+    word: true
+    propagate_case: true
+  - trigger: "bk"
+    replace: "bekommen"
+    word: true
+    propagate_case: true
+  - trigger: "vd"
+    replace: "verschiedenen"
+    word: true
+    propagate_case: true
+  - trigger: "wln"
+    replace: "wollen"
+    word: true
+    propagate_case: true
+  - trigger: "dsn"
+    replace: "diesen"
+    word: true
+    propagate_case: true
+  - trigger: "üp"
+    replace: "überhaupt"
+    word: true
+    propagate_case: true
+  - trigger: "shh"
+    replace: "schliesslich"
+    word: true
+    propagate_case: true
+  - trigger: "fi"
+    replace: "finden"
+    word: true
+    propagate_case: true
+  - trigger: "gl"
+    replace: "gleich"
+    word: true
+    propagate_case: true
+  - trigger: "zü"
+    replace: "zurück"
+    word: true
+    propagate_case: true
+  - trigger: "dc"
+    replace: "dich"
+    word: true
+    propagate_case: true
+  - trigger: "bt"
+    replace: "bitte"
+    word: true
+    propagate_case: true
+  - trigger: "whh"
+    replace: "wahrscheinlich"
+    word: true
+    propagate_case: true
+  - trigger: "eb"
+    replace: "ebenfalls"
+    word: true
+    propagate_case: true
+  - trigger: "jc"
+    replace: "jedoch"
+    word: true
+    propagate_case: true
+  - trigger: "ase"
+    replace: "ausserdem"
+    word: true
+    propagate_case: true
+  - trigger: "dü"
+    replace: "dafür"
+    word: true
+    propagate_case: true
+  - trigger: "mht"
+    replace: "macht"
+    word: true
+    propagate_case: true
+  - trigger: "ai"
+    replace: "arbeit"
+    word: true
+    propagate_case: true
+  - trigger: "sw"
+    replace: "sowie"
+    word: true
+    propagate_case: true
+  - trigger: "hä"
+    replace: "hätte"
+    word: true
+    propagate_case: true
+  - trigger: "wc"
+    replace: "welche"
+    word: true
+    propagate_case: true
+  - trigger: "bss"
+    replace: "besser"
+    word: true
+    propagate_case: true
+  - trigger: "ks"
+    replace: "kannst"
+    word: true
+    propagate_case: true
+  - trigger: "ek"
+    replace: "entwicklung"
+    word: true
+    propagate_case: true
+  - trigger: "gh"
+    replace: "gehen"
+    word: true
+    propagate_case: true
+  - trigger: "jr"
+    replace: "jahr"
+    word: true
+    propagate_case: true
+  - trigger: "wä"
+    replace: "wäre"
+    word: true
+    propagate_case: true
+  - trigger: "fn"
+    replace: "frauen"
+    word: true
+    propagate_case: true
+  - trigger: "vn"
+    replace: "vielen"
+    word: true
+    propagate_case: true
+  - trigger: "df"
+    replace: "darauf"
+    word: true
+    propagate_case: true
+  - trigger: "kte"
+    replace: "konnte"
+    word: true
+    propagate_case: true
+  - trigger: "bp"
+    replace: "beispiel"
+    word: true
+    propagate_case: true
+  - trigger: "gü"
+    replace: "gegenüber"
+    word: true
+    propagate_case: true
+  - trigger: "snl"
+    replace: "schnell"
+    word: true
+    propagate_case: true
+  - trigger: "dk"
+    replace: "danke"
+    word: true
+    propagate_case: true
+  - trigger: "wg"
+    replace: "wegen"
+    word: true
+    propagate_case: true
+  - trigger: "io"
+    replace: "insbesondere"
+    word: true
+    propagate_case: true
+  - trigger: "öc"
+    replace: "österreich"
+    word: true
+    propagate_case: true
+  - trigger: "sg"
+    replace: "sagen"
+    word: true
+    propagate_case: true
+  - trigger: "sä"
+    replace: "später"
+    word: true
+    propagate_case: true
+  - trigger: "jm"
+    replace: "jemand"
+    word: true
+    propagate_case: true
+  - trigger: "aie"
+    replace: "arbeiten"
+    word: true
+    propagate_case: true
+  - trigger: "nn"
+    replace: "neuen"
+    word: true
+    propagate_case: true
+  - trigger: "bn"
+    replace: "bin"
+    word: true
+    propagate_case: true
+  - trigger: "fm"
+    replace: "familie"
+    word: true
+    propagate_case: true
+  - trigger: "vm"
+    replace: "vom"
+    word: true
+    propagate_case: true
+  - trigger: "jd"
+    replace: "jeder"
+    word: true
+    propagate_case: true
+  - trigger: "wm"
+    replace: "warum"
+    word: true
+    propagate_case: true
+  - trigger: "lu"
+    replace: "leute"
+    word: true
+    propagate_case: true
+  - trigger: "wtr"
+    replace: "weitere"
+    word: true
+    propagate_case: true
+  - trigger: "eg"
+    replace: "einige"
+    word: true
+    propagate_case: true
+  - trigger: "mö"
+    replace: "möchte"
+    word: true
+    propagate_case: true
+  - trigger: "gu"
+    replace: "gut"
+    word: true
+    propagate_case: true
+  - trigger: "rh"
+    replace: "recht"
+    word: true
+    propagate_case: true
+  - trigger: "gw"
+    replace: "gewesen"
+    word: true
+    propagate_case: true
+  - trigger: "dl"
+    replace: "deshalb"
+    word: true
+    propagate_case: true
+  - trigger: "nä"
+    replace: "nächsten"
+    word: true
+    propagate_case: true
+  - trigger: "bd"
+    replace: "beiden"
+    word: true
+    propagate_case: true
+  - trigger: "kne"
+    replace: "keinen"
+    word: true
+    propagate_case: true
+  - trigger: "rr"
+    replace: "regierung"
+    word: true
+    propagate_case: true
+  - trigger: "ge"
+    replace: "genau"
+    word: true
+    propagate_case: true
+  - trigger: "go"
+    replace: "grosse"
+    word: true
+    propagate_case: true
+  - trigger: "tä"
+    replace: "tatsächlich"
+    word: true
+    propagate_case: true
+  - trigger: "fg"
+    replace: "fragen"
+    word: true
+    propagate_case: true
+  - trigger: "gö"
+    replace: "gehört"
+    word: true
+    propagate_case: true
+  - trigger: "ihe"
+    replace: "ihrer"
+    word: true
+    propagate_case: true
+  - trigger: "gf"
+    replace: "gefunden"
+    word: true
+    propagate_case: true
+  - trigger: "pi"
+    replace: "polizei"
+    word: true
+    propagate_case: true
+  - trigger: "sa"
+    replace: "stadt"
+    word: true
+    propagate_case: true
+  - trigger: "dv"
+    replace: "davon"
+    word: true
+    propagate_case: true
+  - trigger: "wss"
+    replace: "weiss"
+    word: true
+    propagate_case: true
+  - trigger: "mg"
+    replace: "möglich"
+    word: true
+    propagate_case: true
+  - trigger: "mnr"
+    replace: "meiner"
+    word: true
+    propagate_case: true
+  - trigger: "gcz"
+    replace: "gleichzeitig"
+    word: true
+    propagate_case: true
+  - trigger: "daü"
+    replace: "darüber"
+    word: true
+    propagate_case: true
+  - trigger: "vc"
+    replace: "verschiedene"
+    word: true
+    propagate_case: true
+  - trigger: "irn"
+    replace: "ihren"
+    word: true
+    propagate_case: true
+  - trigger: "ien"
+    replace: "ihnen"
+    word: true
+    propagate_case: true
+  - trigger: "pm"
+    replace: "problem"
+    word: true
+    propagate_case: true
+  - trigger: "nm"
+    replace: "nehmen"
+    word: true
+    propagate_case: true
+  - trigger: "bpe"
+    replace: "beispielsweise"
+    word: true
+    propagate_case: true
+  - trigger: "hs"
+    replace: "hast"
+    word: true
+    propagate_case: true
+  - trigger: "mlo"
+    replace: "millionen"
+    word: true
+    propagate_case: true
+  - trigger: "sbn"
+    replace: "schreiben"
+    word: true
+    propagate_case: true
+  - trigger: "wsn"
+    replace: "wissen"
+    word: true
+    propagate_case: true
+  - trigger: "su"
+    replace: "stunden"
+    word: true
+    propagate_case: true
+  - trigger: "mk"
+    replace: "möglichkeit"
+    word: true
+    propagate_case: true
+  - trigger: "wh"
+    replace: "wohl"
+    word: true
+    propagate_case: true
+  - trigger: "wne"
+    replace: "weniger"
+    word: true
+    propagate_case: true
+  - trigger: "ghn"
+    replace: "gesehen"
+    word: true
+    propagate_case: true
+  - trigger: "spl"
+    replace: "spielen"
+    word: true
+    propagate_case: true
+  - trigger: "td"
+    replace: "trotzdem"
+    word: true
+    propagate_case: true
+  - trigger: "gb"
+    replace: "geben"
+    word: true
+    propagate_case: true
+  - trigger: "zä"
+    replace: "zunächst"
+    word: true
+    propagate_case: true
+  - trigger: "shr"
+    replace: "sicher"
+    word: true
+    propagate_case: true
+  - trigger: "gs"
+    replace: "gesagt"
+    word: true
+    propagate_case: true
+  - trigger: "vh"
+    replace: "verstehen"
+    word: true
+    propagate_case: true
+  - trigger: "slt"
+    replace: "sollten"
+    word: true
+    propagate_case: true
+  - trigger: "iio"
+    replace: "informationen"
+    word: true
+    propagate_case: true
+  - trigger: "eal"
+    replace: "erhalten"
+    word: true
+    propagate_case: true
+  - trigger: "lg"
+    replace: "lange"
+    word: true
+    propagate_case: true
+  - trigger: "fa"
+    replace: "frage"
+    word: true
+    propagate_case: true
+  - trigger: "egn"
+    replace: "eigenen"
+    word: true
+    propagate_case: true
+  - trigger: "ru"
+    replace: "richtung"
+    word: true
+    propagate_case: true
+  - trigger: "kl"
+    replace: "kleine"
+    word: true
+    propagate_case: true
+  - trigger: "dli"
+    replace: "deutlich"
+    word: true
+    propagate_case: true
+  - trigger: "dz"
+    replace: "dazu"
+    word: true
+    propagate_case: true
+  - trigger: "ia"
+    replace: "insgesamt"
+    word: true
+    propagate_case: true
+  - trigger: "wdn"
+    replace: "worden"
+    word: true
+    propagate_case: true
+  - trigger: "htn"
+    replace: "hatten"
+    word: true
+    propagate_case: true
+  - trigger: "mnn"
+    replace: "meinen"
+    word: true
+    propagate_case: true
+  - trigger: "zw"
+    replace: "zweiten"
+    word: true
+    propagate_case: true
+  - trigger: "sö"
+    replace: "schön"
+    word: true
+    propagate_case: true
+  - trigger: "vf"
+    replace: "veröffentlicht"
+    word: true
+    propagate_case: true
+  - trigger: "mo"
+    replace: "morgen"
+    word: true
+    propagate_case: true
+  - trigger: "pe"
+    replace: "personen"
+    word: true
+    propagate_case: true
+  - trigger: "mnt"
+    replace: "minuten"
+    word: true
+    propagate_case: true
+  - trigger: "shn"
+    replace: "sehen"
+    word: true
+    propagate_case: true
+  - trigger: "lt"
+    replace: "liegt"
+    word: true
+    propagate_case: true
+  - trigger: "iw"
+    replace: "irgendwie"
+    word: true
+    propagate_case: true
+  - trigger: "mb"
+    replace: "mitarbeiter"
+    word: true
+    propagate_case: true
+  - trigger: "uu"
+    replace: "unterstützung"
+    word: true
+    propagate_case: true
+  - trigger: "sln"
+    replace: "sollen"
+    word: true
+    propagate_case: true
+  - trigger: "ib"
+    replace: "innerhalb"
+    word: true
+    propagate_case: true
+  - trigger: "eeu"
+    replace: "entscheidung"
+    word: true
+    propagate_case: true
+  - trigger: "bc"
+    replace: "bisschen"
+    word: true
+    propagate_case: true
+  - trigger: "bg"
+    replace: "bringen"
+    word: true
+    propagate_case: true
+  - trigger: "sll"
+    replace: "stellen"
+    word: true
+    propagate_case: true
+  - trigger: "sht"
+    replace: "steht"
+    word: true
+    propagate_case: true
+  - trigger: "eä"
+    replace: "europäischen"
+    word: true
+    propagate_case: true
+  - trigger: "ec"
+    replace: "euch"
+    word: true
+    propagate_case: true
+  - trigger: "ld"
+    replace: "leider"
+    word: true
+    propagate_case: true
+  - trigger: "wte"
+    replace: "wollte"
+    word: true
+    propagate_case: true
+  - trigger: "sth"
+    replace: "stehen"
+    word: true
+    propagate_case: true
+  - trigger: "bb"
+    replace: "bleibt"
+    word: true
+    propagate_case: true
+  - trigger: "oi"
+    replace: "online"
+    word: true
+    propagate_case: true
+  - trigger: "mw"
+    replace: "mittlerweile"
+    word: true
+    propagate_case: true
+  - trigger: "bbn"
+    replace: "bleiben"
+    word: true
+    propagate_case: true
+  - trigger: "nd"
+    replace: "nachdem"
+    word: true
+    propagate_case: true
+  - trigger: "dnn"
+    replace: "denn"
+    word: true
+    propagate_case: true
+  - trigger: "vg"
+    replace: "vergessen"
+    word: true
+    propagate_case: true
+  - trigger: "pt"
+    replace: "passiert"
+    word: true
+    propagate_case: true
+  - trigger: "ft"
+    replace: "findet"
+    word: true
+    propagate_case: true
+  - trigger: "gn"
+    replace: "gerne"
+    word: true
+    propagate_case: true
+  - trigger: "zl"
+    replace: "ziemlich"
+    word: true
+    propagate_case: true
+  - trigger: "hst"
+    replace: "heisst"
+    word: true
+    propagate_case: true
+  - trigger: "bö"
+    replace: "bevölkerung"
+    word: true
+    propagate_case: true
+  - trigger: "sbe"
+    replace: "september"
+    word: true
+    propagate_case: true
+  - trigger: "wel"
+    replace: "weil"
+    word: true
+    propagate_case: true
+  - trigger: "fk"
+    replace: "frankfurt"
+    word: true
+    propagate_case: true
+  - trigger: "tn"
+    replace: "treffen"
+    word: true
+    propagate_case: true
+  - trigger: "kln"
+    replace: "kleinen"
+    word: true
+    propagate_case: true
+  - trigger: "ga"
+    replace: "ganze"
+    word: true
+    propagate_case: true
+  - trigger: "öe"
+    replace: "öffentlichen"
+    word: true
+    propagate_case: true
+  - trigger: "nb"
+    replace: "neben"
+    word: true
+    propagate_case: true
+  - trigger: "bmm"
+    replace: "bestimmt"
+    word: true
+    propagate_case: true
+  - trigger: "pb"
+    replace: "probleme"
+    word: true
+    propagate_case: true
+  - trigger: "lä"
+    replace: "lässt"
+    word: true
+    propagate_case: true
+  - trigger: "bu"
+    replace: "braucht"
+    word: true
+    propagate_case: true
+  - trigger: "itr"
+    replace: "internet"
+    word: true
+    propagate_case: true
+  - trigger: "fnt"
+    replace: "funktioniert"
+    word: true
+    propagate_case: true
+  - trigger: "pk"
+    replace: "politik"
+    word: true
+    propagate_case: true
+  - trigger: "müc"
+    replace: "münchen"
+    word: true
+    propagate_case: true
+  - trigger: "gk"
+    replace: "gekommen"
+    word: true
+    propagate_case: true
+  - trigger: "iln"
+    replace: "internationalen"
+    word: true
+    propagate_case: true
+  - trigger: "gdn"
+    replace: "geworden"
+    word: true
+    propagate_case: true
+  - trigger: "fu"
+    replace: "frau"
+    word: true
+    propagate_case: true
+  - trigger: "pz"
+    replace: "prozent"
+    word: true
+    propagate_case: true
+  - trigger: "zd"
+    replace: "zumindest"
+    word: true
+    propagate_case: true
+  - trigger: "pl"
+    replace: "platz"
+    word: true
+    propagate_case: true
+  - trigger: "wf"
+    replace: "wirtschaft"
+    word: true
+    propagate_case: true
+  - trigger: "mnm"
+    replace: "meinem"
+    word: true
+    propagate_case: true
+  - trigger: "ba"
+    replace: "bekannt"
+    word: true
+    propagate_case: true
+  - trigger: "mdn"
+    replace: "mindestens"
+    word: true
+    propagate_case: true
+  - trigger: "sct"
+    replace: "sicherheit"
+    word: true
+    propagate_case: true
+  - trigger: "nrh"
+    replace: "nachrichten"
+    word: true
+    propagate_case: true
+  - trigger: "gci"
+    replace: "geschrieben"
+    word: true
+    propagate_case: true
+  - trigger: "uee"
+    replace: "unserer"
+    word: true
+    propagate_case: true
+  - trigger: "zf"
+    replace: "zukunft"
+    word: true
+    propagate_case: true
+  - trigger: "mä"
+    replace: "männer"
+    word: true
+    propagate_case: true
+  - trigger: "wre"
+    replace: "werde"
+    word: true
+    propagate_case: true
+  - trigger: "lr"
+    replace: "lieber"
+    word: true
+    propagate_case: true
+  - trigger: "sit"
+    replace: "seit"
+    word: true
+    propagate_case: true
+  - trigger: "nv"
+    replace: "november"
+    word: true
+    propagate_case: true
+  - trigger: "md"
+    replace: "mädchen"
+    word: true
+    propagate_case: true
+  - trigger: "elh"
+    replace: "endlich"
+    word: true
+    propagate_case: true
+  - trigger: "wcg"
+    replace: "wichtig"
+    word: true
+    propagate_case: true
+  - trigger: "zn"
+    replace: "zeigen"
+    word: true
+    propagate_case: true
+  - trigger: "mnc"
+    replace: "manchmal"
+    word: true
+    propagate_case: true
+  - trigger: "sf"
+    replace: "sofort"
+    word: true
+    propagate_case: true
+  - trigger: "ak"
+    replace: "artikel"
+    word: true
+    propagate_case: true
+  - trigger: "sp"
+    replace: "spiel"
+    word: true
+    propagate_case: true
+  - trigger: "aem"
+    replace: "allem"
+    word: true
+    propagate_case: true
+  - trigger: "wtn"
+    replace: "weiteren"
+    word: true
+    propagate_case: true
+  - trigger: "fh"
+    replace: "frankreich"
+    word: true
+    propagate_case: true
+  - trigger: "gmn"
+    replace: "gemeinsam"
+    word: true
+    propagate_case: true
+  - trigger: "hl"
+    replace: "halten"
+    word: true
+    propagate_case: true
+  - trigger: "li"
+    replace: "liebe"
+    word: true
+    propagate_case: true
+  - trigger: "lz"
+    replace: "letzte"
+    word: true
+    propagate_case: true
+  - trigger: "fd"
+    replace: "freunde"
+    word: true
+    propagate_case: true
+  - trigger: "plh"
+    replace: "politischen"
+    word: true
+    propagate_case: true
+  - trigger: "vb"
+    replace: "verbindung"
+    word: true
+    propagate_case: true
+  - trigger: "sre"
+    replace: "strasse"
+    word: true
+    propagate_case: true
+  - trigger: "ete"
+    replace: "erste"
+    word: true
+    propagate_case: true
+  - trigger: "sih"
+    replace: "sieht"
+    word: true
+    propagate_case: true
+  - trigger: "dne"
+    replace: "denen"
+    word: true
+    propagate_case: true
+  - trigger: "pn"
+    replace: "person"
+    word: true
+    propagate_case: true
+  - trigger: "aih"
+    replace: "ausschliesslich"
+    word: true
+    propagate_case: true
+  - trigger: "gae"
+    replace: "glaube"
+    word: true
+    propagate_case: true
+  - trigger: "ed"
+    replace: "ende"
+    word: true
+    propagate_case: true
+  - trigger: "fs"
+    replace: "fast"
+    word: true
+    propagate_case: true
+  - trigger: "vu"
+    replace: "versucht"
+    word: true
+    propagate_case: true
+  - trigger: "ti"
+    replace: "teil"
+    word: true
+    propagate_case: true
+  - trigger: "ez"
+    replace: "einzige"
+    word: true
+    propagate_case: true
+  - trigger: "zh"
+    replace: "zusammenhang"
+    word: true
+    propagate_case: true
+  - trigger: "bhn"
+    replace: "brauchen"
+    word: true
+    propagate_case: true
+  - trigger: "auu"
+    replace: "aufgrund"
+    word: true
+    propagate_case: true
+  - trigger: "eo"
+    replace: "europa"
+    word: true
+    propagate_case: true
+  - trigger: "gzn"
+    replace: "ganzen"
+    word: true
+    propagate_case: true
+  - trigger: "wüe"
+    replace: "würden"
+    word: true
+    propagate_case: true
+  - trigger: "mue"
+    replace: "musste"
+    word: true
+    propagate_case: true
+  - trigger: "sbä"
+    replace: "selbstverständlich"
+    word: true
+    propagate_case: true
+  - trigger: "pö"
+    replace: "plötzlich"
+    word: true
+    propagate_case: true
+  - trigger: "ph"
+    replace: "politische"
+    word: true
+    propagate_case: true
+  - trigger: "uä"
+    replace: "universität"
+    word: true
+    propagate_case: true
+  - trigger: "mte"
+    replace: "meisten"
+    word: true
+    propagate_case: true
+  - trigger: "zt"
+    replace: "zusammenarbeit"
+    word: true
+    propagate_case: true
+  - trigger: "üi"
+    replace: "übrigens"
+    word: true
+    propagate_case: true
+  - trigger: "iz"
+    replace: "inzwischen"
+    word: true
+    propagate_case: true
+  - trigger: "ur"
+    replace: "unser"
+    word: true
+    propagate_case: true
+  - trigger: "btn"
+    replace: "besten"
+    word: true
+    propagate_case: true
+  - trigger: "mge"
+    replace: "mitglieder"
+    word: true
+    propagate_case: true
+  - trigger: "un"
+    replace: "uns"
+    word: true
+    propagate_case: true
+  - trigger: "nmn"
+    replace: "niemand"
+    word: true
+    propagate_case: true
+  - trigger: "mhr"
+    replace: "mehrere"
+    word: true
+    propagate_case: true
+  - trigger: "snt"
+    replace: "scheint"
+    word: true
+    propagate_case: true
+  - trigger: "dch"
+    replace: "deutsch"
+    word: true
+    propagate_case: true
+  - trigger: "aa"
+    replace: "anfang"
+    word: true
+    propagate_case: true
+  - trigger: "dee"
+    replace: "deine"
+    word: true
+    propagate_case: true
+  - trigger: "kr"
+    replace: "klar"
+    word: true
+    propagate_case: true
+  - trigger: "aiu"
+    replace: "ausbildung"
+    word: true
+    propagate_case: true
+  - trigger: "gp"
+    replace: "gruppe"
+    word: true
+    propagate_case: true
+  - trigger: "irm"
+    replace: "ihrem"
+    word: true
+    propagate_case: true
+  - trigger: "acn"
+    replace: "anschliessend"
+    word: true
+    propagate_case: true
+  - trigger: "lh"
+    replace: "leicht"
+    word: true
+    propagate_case: true
+  - trigger: "srn"
+    replace: "sprechen"
+    word: true
+    propagate_case: true
+  - trigger: "shc"
+    replace: "schlecht"
+    word: true
+    propagate_case: true
+  - trigger: "whn"
+    replace: "weiterhin"
+    word: true
+    propagate_case: true
+  - trigger: "dg"
+    replace: "dagegen"
+    word: true
+    propagate_case: true
+  - trigger: "tw"
+    replace: "teilweise"
+    word: true
+    propagate_case: true
+  - trigger: "wni"
+    replace: "wenigstens"
+    word: true
+    propagate_case: true
+  - trigger: "bh"
+    replace: "bisher"
+    word: true
+    propagate_case: true
+  - trigger: "iei"
+    replace: "interessiert"
+    word: true
+    propagate_case: true
+  - trigger: "rä"
+    replace: "regelmässig"
+    word: true
+    propagate_case: true
+  - trigger: "mf"
+    replace: "mannschaft"
+    word: true
+    propagate_case: true
+  - trigger: "uw"
+    replace: "unterwegs"
+    word: true
+    propagate_case: true
+  - trigger: "vnh"
+    replace: "verantwortlich"
+    word: true
+    propagate_case: true
+  - trigger: "aln"
+    replace: "allen"
+    word: true
+    propagate_case: true
+  - trigger: "sga"
+    replace: "sogar"
+    word: true
+    propagate_case: true
+  - trigger: "vhn"
+    replace: "versuchen"
+    word: true
+    propagate_case: true
+  - trigger: "vli"
+    replace: "vergleich"
+    word: true
+    propagate_case: true
+  - trigger: "shs"
+    replace: "scheisse"
+    word: true
+    propagate_case: true
+  - trigger: "tm"
+    replace: "thema"
+    word: true
+    propagate_case: true
+  - trigger: "slh"
+    replace: "solche"
+    word: true
+    propagate_case: true
+  - trigger: "dkt"
+    replace: "direkt"
+    word: true
+    propagate_case: true
+  - trigger: "shl"
+    replace: "schule"
+    word: true
+    propagate_case: true
+  - trigger: "aen"
+    replace: "allein"
+    word: true
+    propagate_case: true
+  - trigger: "pä"
+    replace: "präsident"
+    word: true
+    propagate_case: true
+  - trigger: "ug"
+    replace: "unbedingt"
+    word: true
+    propagate_case: true
+  - trigger: "zg"
+    replace: "zeigt"
+    word: true
+    propagate_case: true
+  - trigger: "enh"
+    replace: "entscheiden"
+    word: true
+    propagate_case: true
+  - trigger: "fl"
+    replace: "fall"
+    word: true
+    propagate_case: true
+  - trigger: "bht"
+    replace: "besteht"
+    word: true
+    propagate_case: true
+  - trigger: "brc"
+    replace: "bereich"
+    word: true
+    propagate_case: true
+  - trigger: "gä"
+    replace: "grundsätzlich"
+    word: true
+    propagate_case: true
+  - trigger: "bz"
+    replace: "bezeichnet"
+    word: true
+    propagate_case: true
+  - trigger: "hg"
+    replace: "hamburg"
+    word: true
+    propagate_case: true
+  - trigger: "jl"
+    replace: "jedenfalls"
+    word: true
+    propagate_case: true
+  - trigger: "za"
+    replace: "zwar"
+    word: true
+    propagate_case: true
+  - trigger: "fo"
+    replace: "folgenden"
+    word: true
+    propagate_case: true
+  - trigger: "sug"
+    replace: "stuttgart"
+    word: true
+    propagate_case: true
+  - trigger: "anr"
+    replace: "anders"
+    word: true
+    propagate_case: true
+  - trigger: "pa"
+    replace: "paar"
+    word: true
+    propagate_case: true
+  - trigger: "wce"
+    replace: "wochenende"
+    word: true
+    propagate_case: true
+  - trigger: "ehd"
+    replace: "entsprechend"
+    word: true
+    propagate_case: true
+  - trigger: "fne"
+    replace: "flüchtlinge"
+    word: true
+    propagate_case: true
+  - trigger: "uz"
+    replace: "unterstützt"
+    word: true
+    propagate_case: true
+  - trigger: "jde"
+    replace: "jeden"
+    word: true
+    propagate_case: true
+  - trigger: "möe"
+    replace: "möglichkeiten"
+    word: true
+    propagate_case: true
+  - trigger: "eih"
+    replace: "erreicht"
+    word: true
+    propagate_case: true
+  - trigger: "sfn"
+    replace: "schaffen"
+    word: true
+    propagate_case: true
+  - trigger: "iee"
+    replace: "interesse"
+    word: true
+    propagate_case: true
+  - trigger: "oc"
+    replace: "offensichtlich"
+    word: true
+    propagate_case: true
+  - trigger: "hnr"
+    replace: "hinter"
+    word: true
+    propagate_case: true
+  - trigger: "wse"
+    replace: "wasser"
+    word: true
+    propagate_case: true
+  - trigger: "vü"
+    replace: "verfügung"
+    word: true
+    propagate_case: true
+  - trigger: "ll"
+    replace: "lediglich"
+    word: true
+    propagate_case: true
+  - trigger: "gbn"
+    replace: "gegeben"
+    word: true
+    propagate_case: true
+  - trigger: "wng"
+    replace: "wenig"
+    word: true
+    propagate_case: true
+  - trigger: "vhi"
+    replace: "vergangenheit"
+    word: true
+    propagate_case: true
+  - trigger: "uc"
+    replace: "unterschied"
+    word: true
+    propagate_case: true
+  - trigger: "vtn"
+    replace: "veranstaltungen"
+    word: true
+    propagate_case: true
+  - trigger: "bue"
+    replace: "bedeutet"
+    word: true
+    propagate_case: true
+  - trigger: "eei"
+    replace: "erreichen"
+    word: true
+    propagate_case: true
+  - trigger: "sut"
+    replace: "situation"
+    word: true
+    propagate_case: true
+  - trigger: "fe"
+    replace: "früher"
+    word: true
+    propagate_case: true
+  - trigger: "köe"
+    replace: "könnten"
+    word: true
+    propagate_case: true
+  - trigger: "drt"
+    replace: "dort"
+    word: true
+    propagate_case: true
+  - trigger: "gno"
+    replace: "genommen"
+    word: true
+    propagate_case: true
+  - trigger: "vwt"
+    replace: "verwendet"
+    word: true
+    propagate_case: true
+  - trigger: "sae"
+    replace: "sagte"
+    word: true
+    propagate_case: true
+  - trigger: "dhr"
+    replace: "deutscher"
+    word: true
+    propagate_case: true
+  - trigger: "ste"
+    replace: "seite"
+    word: true
+    propagate_case: true
+  - trigger: "dnh"
+    replace: "danach"
+    word: true
+    propagate_case: true
+  - trigger: "vmh"
+    replace: "vermutlich"
+    word: true
+    propagate_case: true
+  - trigger: "oo"
+    replace: "oktober"
+    word: true
+    propagate_case: true
+  - trigger: "ow"
+    replace: "obwohl"
+    word: true
+    propagate_case: true
+  - trigger: "eoh"
+    replace: "erfolgreich"
+    word: true
+    propagate_case: true
+  - trigger: "va"
+    replace: "verstanden"
+    word: true
+    propagate_case: true
+  - trigger: "drh"
+    replace: "dadurch"
+    word: true
+    propagate_case: true
+  - trigger: "nl"
+    replace: "nämlich"
+    word: true
+    propagate_case: true
+  - trigger: "stt"
+    replace: "statt"
+    word: true
+    propagate_case: true
+  - trigger: "oa"
+    replace: "organisation"
+    word: true
+    propagate_case: true
+  - trigger: "öt"
+    replace: "öffentlichkeit"
+    word: true
+    propagate_case: true
+  - trigger: "nue"
+    replace: "neue"
+    word: true
+    propagate_case: true
+  - trigger: "vrl"
+    replace: "verloren"
+    word: true
+    propagate_case: true
+  - trigger: "bü"
+    replace: "bürgermeister"
+    word: true
+    propagate_case: true
+  - trigger: "plk"
+    replace: "politiker"
+    word: true
+    propagate_case: true
+  - trigger: "ri"
+    replace: "richtige"
+    word: true
+    propagate_case: true
+  - trigger: "dml"
+    replace: "damals"
+    word: true
+    propagate_case: true
+  - trigger: "jt"
+    replace: "jahrhundert"
+    word: true
+    propagate_case: true
+  - trigger: "shw"
+    replace: "schwer"
+    word: true
+    propagate_case: true
+  - trigger: "ewc"
+    replace: "entwickelt"
+    word: true
+    propagate_case: true
+  - trigger: "dln"
+    replace: "deutschlands"
+    word: true
+    propagate_case: true
+  - trigger: "hf"
+    replace: "helfen"
+    word: true
+    propagate_case: true
+  - trigger: "knt"
+    replace: "konnten"
+    word: true
+    propagate_case: true
+  - trigger: "uü"
+    replace: "unterstützen"
+    word: true
+    propagate_case: true
+  - trigger: "grh"
+    replace: "gebracht"
+    word: true
+    propagate_case: true
+  - trigger: "vö"
+    replace: "völlig"
+    word: true
+    propagate_case: true
+  - trigger: "bdt"
+    replace: "bedeutung"
+    word: true
+    propagate_case: true
+  - trigger: "ert"
+    replace: "erst"
+    word: true
+    propagate_case: true
+  - trigger: "bä"
+    replace: "beschäftigt"
+    word: true
+    propagate_case: true
+  - trigger: "htd"
+    replace: "hintergrund"
+    word: true
+    propagate_case: true
+  - trigger: "tc"
+    replace: "tochter"
+    word: true
+    propagate_case: true
+  - trigger: "gtn"
+    replace: "gestern"
+    word: true
+    propagate_case: true
+  - trigger: "iil"
+    replace: "internationale"
+    word: true
+    propagate_case: true
+  - trigger: "üa"
+    replace: "überall"
+    word: true
+    propagate_case: true
+  - trigger: "gih"
+    replace: "gleichen"
+    word: true
+    propagate_case: true
+  - trigger: "efn"
+    replace: "erfahrung"
+    word: true
+    propagate_case: true
+  - trigger: "pg"
+    replace: "programm"
+    word: true
+    propagate_case: true
+  - trigger: "rd"
+    replace: "russland"
+    word: true
+    propagate_case: true

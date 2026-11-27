@@ -1,0 +1,102 @@
+# espanso match file. Put it into espanso/match/. Type the code, then space or punctuation.
+matches:
+  - trigger: "te"
+    replace: "the"
+    word: true
+    propagate_case: true
+  - trigger: "ad"
+    replace: "and"
+    word: true
+    propagate_case: true
+  - trigger: "tt"
+    replace: "that"
+    word: true
+    propagate_case: true
+  - trigger: "wt"
+    replace: "with"
+    word: true
+    propagate_case: true
+  - trigger: "ts"
+    replace: "this"
+    word: true
+    propagate_case: true
+  - trigger: "hv"
+    replace: "have"
+    word: true
+    propagate_case: true
+  - trigger: "fo"
+    replace: "for"
+    word: true
+    propagate_case: true
+  - trigger: "yu"
+    replace: "you"
+    word: true
+    propagate_case: true
+  - trigger: "fm"
+    replace: "from"
+    word: true
+    propagate_case: true
+  - trigger: "ao"
+    replace: "about"
+    word: true
+    propagate_case: true
+  - trigger: "pe"
+    replace: "people"
+    word: true
+    propagate_case: true
+  - trigger: "yr"
+    replace: "your"
+    word: true
+    propagate_case: true
+  - trigger: "ws"
+    replace: "was"
+    word: true
+    propagate_case: true
+  - trigger: "ti"
+    replace: "their"
+    word: true
+    propagate_case: true
+  - trigger: "ty"
+    replace: "they"
+    word: true
+    propagate_case: true
+  - trigger: "tr"
+    replace: "there"
+    word: true
+    propagate_case: true
+  - trigger: "wc"
+    replace: "which"
+    word: true
+    propagate_case: true
+  - trigger: "wl"
+    replace: "will"
+    word: true
+    propagate_case: true
+  - trigger: "wd"
+    replace: "would"
+    word: true
+    propagate_case: true
+  - trigger: "ae"
+    replace: "are"
+    word: true
+    propagate_case: true
+  - trigger: "jt"
+    replace: "just"
+    word: true
+    propagate_case: true
+  - trigger: "bu"
+    replace: "because"
+    word: true
+    propagate_case: true
+  - trigger: "lk"
+    replace: "like"
+    word: true
+    propagate_case: true
+  - trigger: "nt"
+    replace: "not"
+    word: true
+    propagate_case: true
+  - trigger: "wh"
+    replace: "what"
+    word: true
+    propagate_case: true

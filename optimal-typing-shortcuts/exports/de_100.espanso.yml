@@ -1,0 +1,402 @@
+# espanso match file. Put it into espanso/match/. Type the code, then space or punctuation.
+matches:
+  - trigger: "nt"
+    replace: "nicht"
+    word: true
+    propagate_case: true
+  - trigger: "di"
+    replace: "die"
+    word: true
+    propagate_case: true
+  - trigger: "dr"
+    replace: "der"
+    word: true
+    propagate_case: true
+  - trigger: "ud"
+    replace: "und"
+    word: true
+    propagate_case: true
+  - trigger: "ds"
+    replace: "das"
+    word: true
+    propagate_case: true
+  - trigger: "ee"
+    replace: "eine"
+    word: true
+    propagate_case: true
+  - trigger: "sh"
+    replace: "sich"
+    word: true
+    propagate_case: true
+  - trigger: "we"
+    replace: "werden"
+    word: true
+    propagate_case: true
+  - trigger: "ih"
+    replace: "ich"
+    word: true
+    propagate_case: true
+  - trigger: "ac"
+    replace: "auch"
+    word: true
+    propagate_case: true
+  - trigger: "it"
+    replace: "ist"
+    word: true
+    propagate_case: true
+  - trigger: "dn"
+    replace: "den"
+    word: true
+    propagate_case: true
+  - trigger: "vn"
+    replace: "von"
+    word: true
+    propagate_case: true
+  - trigger: "mt"
+    replace: "mit"
+    word: true
+    propagate_case: true
+  - trigger: "ei"
+    replace: "einen"
+    word: true
+    propagate_case: true
+  - trigger: "ar"
+    replace: "aber"
+    word: true
+    propagate_case: true
+  - trigger: "hn"
+    replace: "haben"
+    word: true
+    propagate_case: true
+  - trigger: "sd"
+    replace: "sind"
+    word: true
+    propagate_case: true
+  - trigger: "af"
+    replace: "auf"
+    word: true
+    propagate_case: true
+  - trigger: "fü"
+    replace: "für"
+    word: true
+    propagate_case: true
+  - trigger: "en"
+    replace: "ein"
+    word: true
+    propagate_case: true
+  - trigger: "nh"
+    replace: "nach"
+    word: true
+    propagate_case: true
+  - trigger: "nc"
+    replace: "noch"
+    word: true
+    propagate_case: true
+  - trigger: "wn"
+    replace: "wenn"
+    word: true
+    propagate_case: true
+  - trigger: "em"
+    replace: "einem"
+    word: true
+    propagate_case: true
+  - trigger: "si"
+    replace: "sie"
+    word: true
+    propagate_case: true
+  - trigger: "wd"
+    replace: "wird"
+    word: true
+    propagate_case: true
+  - trigger: "oe"
+    replace: "oder"
+    word: true
+    propagate_case: true
+  - trigger: "sc"
+    replace: "schon"
+    word: true
+    propagate_case: true
+  - trigger: "dl"
+    replace: "deutschland"
+    word: true
+    propagate_case: true
+  - trigger: "wr"
+    replace: "wieder"
+    word: true
+    propagate_case: true
+  - trigger: "dh"
+    replace: "durch"
+    word: true
+    propagate_case: true
+  - trigger: "dm"
+    replace: "dem"
+    word: true
+    propagate_case: true
+  - trigger: "kö"
+    replace: "können"
+    word: true
+    propagate_case: true
+  - trigger: "enr"
+    replace: "einer"
+    word: true
+    propagate_case: true
+  - trigger: "kn"
+    replace: "kann"
+    word: true
+    propagate_case: true
+  - trigger: "üe"
+    replace: "über"
+    word: true
+    propagate_case: true
+  - trigger: "dss"
+    replace: "dass"
+    word: true
+    propagate_case: true
+  - trigger: "jt"
+    replace: "jetzt"
+    word: true
+    propagate_case: true
+  - trigger: "ir"
+    replace: "immer"
+    word: true
+    propagate_case: true
+  - trigger: "as"
+    replace: "als"
+    word: true
+    propagate_case: true
+  - trigger: "wu"
+    replace: "wurde"
+    word: true
+    propagate_case: true
+  - trigger: "ms"
+    replace: "menschen"
+    word: true
+    propagate_case: true
+  - trigger: "bi"
+    replace: "bei"
+    word: true
+    propagate_case: true
+  - trigger: "ef"
+    replace: "einfach"
+    word: true
+    propagate_case: true
+  - trigger: "wi"
+    replace: "wie"
+    word: true
+    propagate_case: true
+  - trigger: "ke"
+    replace: "keine"
+    word: true
+    propagate_case: true
+  - trigger: "hb"
+    replace: "habe"
+    word: true
+    propagate_case: true
+  - trigger: "vh"
+    replace: "vielleicht"
+    word: true
+    propagate_case: true
+  - trigger: "sn"
+    replace: "sein"
+    word: true
+    propagate_case: true
+  - trigger: "zc"
+    replace: "zwischen"
+    word: true
+    propagate_case: true
+  - trigger: "mr"
+    replace: "mehr"
+    word: true
+    propagate_case: true
+  - trigger: "ht"
+    replace: "hat"
+    word: true
+    propagate_case: true
+  - trigger: "ue"
+    replace: "unter"
+    word: true
+    propagate_case: true
+  - trigger: "mc"
+    replace: "machen"
+    word: true
+    propagate_case: true
+  - trigger: "au"
+    replace: "aus"
+    word: true
+    propagate_case: true
+  - trigger: "mh"
+    replace: "mich"
+    word: true
+    propagate_case: true
+  - trigger: "hr"
+    replace: "hier"
+    word: true
+    propagate_case: true
+  - trigger: "wl"
+    replace: "wirklich"
+    word: true
+    propagate_case: true
+  - trigger: "dsr"
+    replace: "dieser"
+    word: true
+    propagate_case: true
+  - trigger: "wa"
+    replace: "war"
+    word: true
+    propagate_case: true
+  - trigger: "ad"
+    replace: "anderen"
+    word: true
+    propagate_case: true
+  - trigger: "nu"
+    replace: "nur"
+    word: true
+    propagate_case: true
+  - trigger: "he"
+    replace: "hatte"
+    word: true
+    propagate_case: true
+  - trigger: "gn"
+    replace: "gegen"
+    word: true
+    propagate_case: true
+  - trigger: "dc"
+    replace: "deutschen"
+    word: true
+    propagate_case: true
+  - trigger: "dse"
+    replace: "diese"
+    word: true
+    propagate_case: true
+  - trigger: "sb"
+    replace: "selbst"
+    word: true
+    propagate_case: true
+  - trigger: "ae"
+    replace: "alles"
+    word: true
+    propagate_case: true
+  - trigger: "ws"
+    replace: "was"
+    word: true
+    propagate_case: true
+  - trigger: "ni"
+    replace: "nichts"
+    word: true
+    propagate_case: true
+  - trigger: "ec"
+    replace: "eigentlich"
+    word: true
+    propagate_case: true
+  - trigger: "do"
+    replace: "doch"
+    word: true
+    propagate_case: true
+  - trigger: "se"
+    replace: "seine"
+    word: true
+    propagate_case: true
+  - trigger: "nü"
+    replace: "natürlich"
+    word: true
+    propagate_case: true
+  - trigger: "mn"
+    replace: "man"
+    word: true
+    propagate_case: true
+  - trigger: "jn"
+    replace: "jahren"
+    word: true
+    propagate_case: true
+  - trigger: "sr"
+    replace: "sehr"
+    word: true
+    propagate_case: true
+  - trigger: "mi"
+    replace: "meine"
+    word: true
+    propagate_case: true
+  - trigger: "mu"
+    replace: "muss"
+    word: true
+    propagate_case: true
+  - trigger: "ew"
+    replace: "etwas"
+    word: true
+    propagate_case: true
+  - trigger: "dt"
+    replace: "damit"
+    word: true
+    propagate_case: true
+  - trigger: "zm"
+    replace: "zum"
+    word: true
+    propagate_case: true
+  - trigger: "ai"
+    replace: "allerdings"
+    word: true
+    propagate_case: true
+  - trigger: "mü"
+    replace: "müssen"
+    word: true
+    propagate_case: true
+  - trigger: "wä"
+    replace: "während"
+    word: true
+    propagate_case: true
+  - trigger: "srn"
+    replace: "sondern"
+    word: true
+    propagate_case: true
+  - trigger: "gd"
+    replace: "gerade"
+    word: true
+    propagate_case: true
+  - trigger: "bs"
+    replace: "bereits"
+    word: true
+    propagate_case: true
+  - trigger: "ls"
+    replace: "lassen"
+    word: true
+    propagate_case: true
+  - trigger: "gi"
+    replace: "gibt"
+    word: true
+    propagate_case: true
+  - trigger: "sl"
+    replace: "sollte"
+    word: true
+    propagate_case: true
+  - trigger: "ie"
+    replace: "ihre"
+    word: true
+    propagate_case: true
+  - trigger: "kt"
+    replace: "kommt"
+    word: true
+    propagate_case: true
+  - trigger: "gh"
+    replace: "geschichte"
+    word: true
+    propagate_case: true
+  - trigger: "wt"
+    replace: "weiter"
+    word: true
+    propagate_case: true
+  - trigger: "dnn"
+    replace: "dann"
+    word: true
+    propagate_case: true
+  - trigger: "hu"
+    replace: "heute"
+    word: true
+    propagate_case: true
+  - trigger: "wü"
+    replace: "würde"
+    word: true
+    propagate_case: true
+  - trigger: "gc"
+    replace: "gemacht"
+    word: true
+    propagate_case: true

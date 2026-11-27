@@ -1,0 +1,402 @@
+# espanso match file. Put it into espanso/match/. Type the code, then space or punctuation.
+matches:
+  - trigger: "te"
+    replace: "the"
+    word: true
+    propagate_case: true
+  - trigger: "ad"
+    replace: "and"
+    word: true
+    propagate_case: true
+  - trigger: "tt"
+    replace: "that"
+    word: true
+    propagate_case: true
+  - trigger: "wi"
+    replace: "with"
+    word: true
+    propagate_case: true
+  - trigger: "ts"
+    replace: "this"
+    word: true
+    propagate_case: true
+  - trigger: "hv"
+    replace: "have"
+    word: true
+    propagate_case: true
+  - trigger: "fo"
+    replace: "for"
+    word: true
+    propagate_case: true
+  - trigger: "yu"
+    replace: "you"
+    word: true
+    propagate_case: true
+  - trigger: "fm"
+    replace: "from"
+    word: true
+    propagate_case: true
+  - trigger: "ab"
+    replace: "about"
+    word: true
+    propagate_case: true
+  - trigger: "pe"
+    replace: "people"
+    word: true
+    propagate_case: true
+  - trigger: "yr"
+    replace: "your"
+    word: true
+    propagate_case: true
+  - trigger: "ws"
+    replace: "was"
+    word: true
+    propagate_case: true
+  - trigger: "tr"
+    replace: "their"
+    word: true
+    propagate_case: true
+  - trigger: "ty"
+    replace: "they"
+    word: true
+    propagate_case: true
+  - trigger: "th"
+    replace: "there"
+    word: true
+    propagate_case: true
+  - trigger: "wc"
+    replace: "which"
+    word: true
+    propagate_case: true
+  - trigger: "wl"
+    replace: "will"
+    word: true
+    propagate_case: true
+  - trigger: "wd"
+    replace: "would"
+    word: true
+    propagate_case: true
+  - trigger: "ae"
+    replace: "are"
+    word: true
+    propagate_case: true
+  - trigger: "jt"
+    replace: "just"
+    word: true
+    propagate_case: true
+  - trigger: "bs"
+    replace: "because"
+    word: true
+    propagate_case: true
+  - trigger: "lk"
+    replace: "like"
+    word: true
+    propagate_case: true
+  - trigger: "nt"
+    replace: "not"
+    word: true
+    propagate_case: true
+  - trigger: "wt"
+    replace: "what"
+    word: true
+    propagate_case: true
+  - trigger: "wn"
+    replace: "when"
+    word: true
+    propagate_case: true
+  - trigger: "sg"
+    replace: "something"
+    word: true
+    propagate_case: true
+  - trigger: "mo"
+    replace: "more"
+    word: true
+    propagate_case: true
+  - trigger: "wr"
+    replace: "were"
+    word: true
+    propagate_case: true
+  - trigger: "ot"
+    replace: "other"
+    word: true
+    propagate_case: true
+  - trigger: "bt"
+    replace: "but"
+    word: true
+    propagate_case: true
+  - trigger: "fs"
+    replace: "first"
+    word: true
+    propagate_case: true
+  - trigger: "ti"
+    replace: "time"
+    word: true
+    propagate_case: true
+  - trigger: "su"
+    replace: "should"
+    word: true
+    propagate_case: true
+  - trigger: "af"
+    replace: "after"
+    word: true
+    propagate_case: true
+  - trigger: "ry"
+    replace: "really"
+    word: true
+    propagate_case: true
+  - trigger: "bn"
+    replace: "been"
+    word: true
+    propagate_case: true
+  - trigger: "tu"
+    replace: "through"
+    word: true
+    propagate_case: true
+  - trigger: "tk"
+    replace: "think"
+    word: true
+    propagate_case: true
+  - trigger: "cu"
+    replace: "could"
+    word: true
+    propagate_case: true
+  - trigger: "bf"
+    replace: "before"
+    word: true
+    propagate_case: true
+  - trigger: "hs"
+    replace: "his"
+    word: true
+    propagate_case: true
+  - trigger: "sm"
+    replace: "some"
+    word: true
+    propagate_case: true
+  - trigger: "ao"
+    replace: "also"
+    word: true
+    propagate_case: true
+  - trigger: "tm"
+    replace: "them"
+    word: true
+    propagate_case: true
+  - trigger: "gv"
+    replace: "government"
+    word: true
+    propagate_case: true
+  - trigger: "wh"
+    replace: "where"
+    word: true
+    propagate_case: true
+  - trigger: "oe"
+    replace: "one"
+    word: true
+    propagate_case: true
+  - trigger: "bw"
+    replace: "between"
+    word: true
+    propagate_case: true
+  - trigger: "cn"
+    replace: "can"
+    word: true
+    propagate_case: true
+  - trigger: "ei"
+    replace: "everything"
+    word: true
+    propagate_case: true
+  - trigger: "ys"
+    replace: "years"
+    word: true
+    propagate_case: true
+  - trigger: "rg"
+    replace: "right"
+    word: true
+    propagate_case: true
+  - trigger: "dn"
+    replace: "different"
+    word: true
+    propagate_case: true
+  - trigger: "bg"
+    replace: "being"
+    word: true
+    propagate_case: true
+  - trigger: "ar"
+    replace: "another"
+    word: true
+    propagate_case: true
+  - trigger: "oy"
+    replace: "only"
+    word: true
+    propagate_case: true
+  - trigger: "gd"
+    replace: "good"
+    word: true
+    propagate_case: true
+  - trigger: "gn"
+    replace: "going"
+    word: true
+    propagate_case: true
+  - trigger: "ta"
+    replace: "than"
+    word: true
+    propagate_case: true
+  - trigger: "io"
+    replace: "into"
+    word: true
+    propagate_case: true
+  - trigger: "kn"
+    replace: "know"
+    word: true
+    propagate_case: true
+  - trigger: "ir"
+    replace: "international"
+    word: true
+    propagate_case: true
+  - trigger: "sl"
+    replace: "still"
+    word: true
+    propagate_case: true
+  - trigger: "nr"
+    replace: "never"
+    word: true
+    propagate_case: true
+  - trigger: "ov"
+    replace: "over"
+    word: true
+    propagate_case: true
+  - trigger: "wu"
+    replace: "without"
+    word: true
+    propagate_case: true
+  - trigger: "ia"
+    replace: "information"
+    word: true
+    propagate_case: true
+  - trigger: "mk"
+    replace: "make"
+    word: true
+    propagate_case: true
+  - trigger: "ou"
+    replace: "out"
+    word: true
+    propagate_case: true
+  - trigger: "ag"
+    replace: "against"
+    word: true
+    propagate_case: true
+  - trigger: "tn"
+    replace: "then"
+    word: true
+    propagate_case: true
+  - trigger: "iu"
+    replace: "including"
+    word: true
+    propagate_case: true
+  - trigger: "wo"
+    replace: "world"
+    word: true
+    propagate_case: true
+  - trigger: "au"
+    replace: "around"
+    word: true
+    propagate_case: true
+  - trigger: "gr"
+    replace: "great"
+    word: true
+    propagate_case: true
+  - trigger: "br"
+    replace: "better"
+    word: true
+    propagate_case: true
+  - trigger: "aa"
+    replace: "always"
+    word: true
+    propagate_case: true
+  - trigger: "ths"
+    replace: "these"
+    word: true
+    propagate_case: true
+  - trigger: "tg"
+    replace: "things"
+    word: true
+    propagate_case: true
+  - trigger: "bk"
+    replace: "back"
+    word: true
+    propagate_case: true
+  - trigger: "bu"
+    replace: "business"
+    word: true
+    propagate_case: true
+  - trigger: "sn"
+    replace: "someone"
+    word: true
+    propagate_case: true
+  - trigger: "lt"
+    replace: "little"
+    word: true
+    propagate_case: true
+  - trigger: "ay"
+    replace: "anything"
+    word: true
+    propagate_case: true
+  - trigger: "dg"
+    replace: "during"
+    word: true
+    propagate_case: true
+  - trigger: "wa"
+    replace: "want"
+    word: true
+    propagate_case: true
+  - trigger: "fw"
+    replace: "following"
+    word: true
+    propagate_case: true
+  - trigger: "vy"
+    replace: "very"
+    word: true
+    propagate_case: true
+  - trigger: "mh"
+    replace: "much"
+    word: true
+    propagate_case: true
+  - trigger: "sh"
+    replace: "school"
+    word: true
+    propagate_case: true
+  - trigger: "sd"
+    replace: "said"
+    word: true
+    propagate_case: true
+  - trigger: "cy"
+    replace: "company"
+    word: true
+    propagate_case: true
+  - trigger: "pn"
+    replace: "president"
+    word: true
+    propagate_case: true
+  - trigger: "ha"
+    replace: "has"
+    word: true
+    propagate_case: true
+  - trigger: "uy"
+    replace: "university"
+    word: true
+    propagate_case: true
+  - trigger: "hd"
+    replace: "had"
+    word: true
+    propagate_case: true
+  - trigger: "nn"
+    replace: "national"
+    word: true
+    propagate_case: true
+  - trigger: "ee"
+    replace: "even"
+    word: true
+    propagate_case: true
+  - trigger: "hw"
+    replace: "however"
+    word: true
+    propagate_case: true

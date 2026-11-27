@@ -8,7 +8,14 @@ Each entry is explained for a general audience at <https://zyric.de/research>.
 
 | Date | Entry | Classification | Folder |
 |---|---|---|---|
+| 2026-11-27 | **Bridge Days 2027**: with 28 vacation days, 57 to 60 days off in breaks of nine days or more in every German state, solved exactly and proven; the figure usually quoted is 54 | New record, proven | [`bridge-days/`](bridge-days/) |
 | 2026-11-27 | **Colors for All Eyes**: chart palettes that stay distinguishable with color vision deficiency, up to 27 % better than the best known candidates under exactly the same rules | New record, narrowly defined | [`colors-for-all-eyes/`](colors-for-all-eyes/) |
+| 2026-11-27 | **The Best Tile Map of Germany**: a 5 × 5 tile map of the 16 states with neighbour error 13.5 and no flips, proven optimal under the measure defined there; the geofacet template scores 19 | New record, proven | [`germany-tile-map/`](germany-tile-map/) |
+| 2026-11-27 | **Der, Die, Das: The Best Ending Rules**: ten ending rules get the article right for 71.9 % of 86,710 German nouns, a hundred for 84.8 %, and no list of the same length does better | New question, first results | [`german-article-rules/`](german-article-rules/) |
+| 2026-11-27 | **The Best Typing Shortcuts**: 100 two- and three-letter shortcuts save 10.0 % of keystrokes in German and 9.1 % in English under a word-frequency model, with a certificate of optimality | New question, first results | [`optimal-typing-shortcuts/`](optimal-typing-shortcuts/) |
+| 2026-11-27 | **The Smallest Resistor Kit**: 9 of the 24 E24 values per decade make every other value with two resistors; 8 provably cannot | New question, first results | [`minimal-resistor-kit/`](minimal-resistor-kit/) |
+| 2026-11-27 | **Why Every Number Ends at VIER**: every German number below 10^24 reaches four after at most five steps; 613 is the smallest that needs five | Confirmed, known result | [`number-word-chain/`](number-word-chain/) |
+| 2026-11-27 | **Pokémon Type Coverage**: 7 attack types hit every single type super-effectively, 10 hit all 171 single and dual typings | Confirmed, known result | [`pokemon-type-coverage/`](pokemon-type-coverage/) |
 
 ## How an entry is built
 
@@ -23,4 +30,4 @@ Folder names match the pages on zyric.de: `colors-for-all-eyes/` is explained at
 
 ## License
 
-Code: MIT, see [`LICENSE`](LICENSE). Results and data may be used freely; a link back is appreciated.
+Code: MIT, see [`LICENSE`](LICENSE) and each folder's `LICENSE`. Results and data may be used freely, except where a folder's `DATA_LICENSE.md` says otherwise (word lists derived from Wiktionary and wordfreq are CC BY-SA 4.0); a link back is appreciated.
